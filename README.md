@@ -14,7 +14,7 @@
 - `CONSISTENCY_AUDIT.md` — 正文、独立卡片、小程序三端一致性审查
 - `CONSISTENCY_MATRIX.csv` — 249 个知识点三端映射矩阵
 - `CONSISTENCY_ISSUES.csv` — 一致性问题与处理记录
-- `exam/SOURCE_AUDIT.md` — 竞赛/测评资料来源审计（18份资料、482题，官方原始来源认证状态）
+- `exam/SOURCE_AUDIT.md` — 竞赛/测评资料来源审计（19份资料、497题，官方原始来源认证状态）
 - `exam/SOURCE_REGISTER.csv` — 逐份资料来源证据登记
 - `content/` — 唯一数据源：知识点 Markdown（YAML 元数据 + 讲解 + 例题）+ `curriculum.yaml` 课程大纲
 - `templates/` — 新知识点模板

@@ -4356,7 +4356,7 @@
    "id": "oc-last-three",
    "module": "奥数-计算",
    "moduleDir": "06-奥数-计算",
-   "title": "末三位估算"
+   "title": "末三位与模运算"
   }
  ],
  "幂的末位周期定位": [
@@ -4487,13 +4487,13 @@
  ],
  "平方不变末三位的分类构造": [
   {
-   "example": "例4",
-   "exampleTitle": "例4：自乘后末三位不变的全部构造（★★★★★）",
+   "example": "例3",
+   "exampleTitle": "例3：拆成模 $8$ 与模 $125$ 再拼合（★★★★）",
    "file": "content/06-奥数-计算/末三位估算.md",
    "id": "oc-last-three",
    "module": "奥数-计算",
    "moduleDir": "06-奥数-计算",
-   "title": "末三位估算"
+   "title": "末三位与模运算"
   }
  ],
  "平方千米和公顷的换算": [
@@ -5564,6 +5564,17 @@
    "title": "分类与整理"
   }
  ],
+ "按数位统计数字出现次数": [
+  {
+   "example": "例3",
+   "exampleTitle": "例3：数字1和0分别出现几次（★★★★）",
+   "file": "content/12-奥数-应用题/页码问题.md",
+   "id": "app-page-number",
+   "module": "奥数-应用题",
+   "moduleDir": "12-奥数-应用题",
+   "title": "页码问题"
+  }
+ ],
  "按时刻画时针和分针": [
   {
    "example": "例2",
@@ -5714,6 +5725,17 @@
    "title": "统筹优化"
   }
  ],
+ "排除前导零并检查边界": [
+  {
+   "example": "例3",
+   "exampleTitle": "例3：数字1和0分别出现几次（★★★★）",
+   "file": "content/12-奥数-应用题/页码问题.md",
+   "id": "app-page-number",
+   "module": "奥数-应用题",
+   "moduleDir": "12-奥数-应用题",
+   "title": "页码问题"
+  }
+ ],
  "排除法": [
   {
    "example": "例1",
@@ -5842,6 +5864,26 @@
    "module": "数与计算",
    "moduleDir": "01-数与计算",
    "title": "万以内数的认识"
+  }
+ ],
+ "数位分段计算总数码": [
+  {
+   "example": "例1",
+   "exampleTitle": "例1：从第1页编到第120页（★★）",
+   "file": "content/12-奥数-应用题/页码问题.md",
+   "id": "app-page-number",
+   "module": "奥数-应用题",
+   "moduleDir": "12-奥数-应用题",
+   "title": "页码问题"
+  },
+  {
+   "example": "例4",
+   "exampleTitle": "例4：三位数段不写满（★★★）",
+   "file": "content/12-奥数-应用题/页码问题.md",
+   "id": "app-page-number",
+   "module": "奥数-应用题",
+   "moduleDir": "12-奥数-应用题",
+   "title": "页码问题"
   }
  ],
  "数出图形平移的方向和格数": [
@@ -6412,7 +6454,7 @@
    "id": "oc-last-three",
    "module": "奥数-计算",
    "moduleDir": "06-奥数-计算",
-   "title": "末三位估算"
+   "title": "末三位与模运算"
   }
  ],
  "末三位锁定与数字和联立": [
@@ -6665,16 +6707,7 @@
    "id": "oc-last-three",
    "module": "奥数-计算",
    "moduleDir": "06-奥数-计算",
-   "title": "末三位估算"
-  },
-  {
-   "example": "例4",
-   "exampleTitle": "例4：自乘后末三位不变的全部构造（★★★★★）",
-   "file": "content/06-奥数-计算/末三位估算.md",
-   "id": "oc-last-three",
-   "module": "奥数-计算",
-   "moduleDir": "06-奥数-计算",
-   "title": "末三位估算"
+   "title": "末三位与模运算"
   }
  ],
  "横式数字谜的位值展开与整除分类": [
@@ -7647,6 +7680,17 @@
    "module": "统计与概率",
    "moduleDir": "04-统计与概率",
    "title": "平均数"
+  }
+ ],
+ "由总数码反求页码": [
+  {
+   "example": "例2",
+   "exampleTitle": "例2：由数码总数反求末页（★★★）",
+   "file": "content/12-奥数-应用题/页码问题.md",
+   "id": "app-page-number",
+   "module": "奥数-应用题",
+   "moduleDir": "12-奥数-应用题",
+   "title": "页码问题"
   }
  ],
  "由百分比求部分量": [
