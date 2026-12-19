@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 .kp img{display:block;margin:14px auto}
 .answer-ref{color:#999;font-size:.85em}
@@ -48,15 +51,32 @@ $$1\le h_{ij}\le \min(c_j,r_i)\quad(\text{有方块的格子}).$$</p>
 <li>错：算出最大值就认为体积唯一。正：中间值往往也搭得出，要给出构造。为什么：上界不必每格都取到。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2025 秋·走美 第 12 题</strong>：俯视图定位、左视图定层数；表面积=上下底面积+底面周长×高（★★★★）</li>
-<li><strong>第 30 届 WMO 第 6 题</strong>：下界估计（每块每视图只贡献 1 格）+ 构造（★★★★）</li>
-<li><strong>第 34 届 WMO 第 4 题</strong>：三视图还原（透明能看穿）+ 试摆验证（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 34 题</strong>：三视图还原几何体（源题待核）（★★★★）</li>
-<li><strong>2026 春·走美 第 11 题</strong>：按生成树顺序贴块，每块最多新增2个投影格，得 3+19×2=41 并构造达到（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 秋·走美 第 12 题（★★★★）</h3>
+<p><strong>题目</strong>：一个由若干个棱长为 $1$ 厘米的小正方体组合而成的几何体，如图所示为左视图和俯视图。那么，要组合成这样一个几何体，最多需要______个小正方体。此时，这个几何体的表面积是______平方厘米。<br />
+（图：左视图为 $3$ 列 $\times2$ 行共 $6$ 个小正方形全部涂满；俯视图为 $4$ 个小正方形组成的&quot;阶梯形&quot;，占 $2$ 列 $\times3$ 行，从上到下三行依次是&quot;左 $1$ 格、左 $1$+右 $1$、右 $1$&quot;。）</p>
+<p><strong>思路与点评</strong>：俯视图定位、左视图定层数；表面积=上下底面积+底面周长×高</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025a-zoumei.html#q12">查看完整解答 →</a></p>
+<h3>真题 2｜2026 春·走美 第 11 题（★★★★★）</h3>
+<p><strong>题目</strong>：将 $20$ 个棱长为 $1$ 的小正方体，通过面与面完全贴合的方式拼接成一个任意形状的立体形状，则该立体形状在正前方、正上方、正左方的三个正交平面上的投影面积之和的最大值是______。</p>
+<p><strong>思路与点评</strong>：按生成树顺序贴块，每块最多新增2个投影格，得 3+19×2=41 并构造达到</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2026s-zoumei.html#q11">查看完整解答 →</a></p>
+<h3>真题 3｜第 30 届 WMO 第 6 题（★★★★）</h3>
+<p><strong>题目</strong>：用大小相同的灰色积木和透明积木搭成 $3\times3\times3$ 的正方体，要使主视图、俯视图、左视图都如下图所示（一个 $3\times3$ 全灰的正方形），至少需要 ________ 块灰色积木。</p>
+<p><strong>思路与点评</strong>：下界估计（每块每视图只贡献 1 格）+ 构造</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-30.html#q6">查看完整解答 →</a></p>
+<h3>真题 4｜第 34 届 WMO 第 4 题（★★★★）</h3>
+<p><strong>题目</strong>：几个灰色小正方体和几个透明小正方体叠放在一起，形成了一个由 8 个小正方体组成的大正方体。大正方体从前面看、从上面看和从右面看的结果如右图所示（三个视图都只有左上角一格是白色，其余三格是灰色），那么灰色小正方体有 ________ 个。</p>
+<p><strong>思路与点评</strong>：三视图还原（透明能看穿）+ 试摆验证</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-34.html#q4">查看完整解答 →</a></p>
+<h3>真题 5｜2024 IHC 6 培训 第 34 题（★★★★）</h3>
+<p><strong>题目</strong>：下图是某个几何体的三视图，根据图中数据计算：该几何体的体积是______。（π 取 3）（主视图：底部高 10、顶部高 50；左视图：底宽 40；俯视图：60×? 矩形内直径 20 的圆）</p>
+<p><strong>思路与点评</strong>：三视图还原几何体（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q34">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -88,11 +108,36 @@ $$1\le h_{ij}\le \min(c_j,r_i)\quad(\text{有方块的格子}).$$</p>
 <!-- /card:auto -->
 <h2 class="ex-h">例题</h2>
 <div class="example"><h3>例1：由两张视图反推标数表再求体积（★★）<span class="covers">覆盖点：俯视图标数法求体积</span></h3><div class="problem"><p>用棱长 $2$ 厘米的小正方体搭成一个几何体，俯视图是 $3$ 排 $3$ 列，$9$ 个位置都放了方块。各位置摞的个数如下表，其中两格看不清，记作 $x,y$：</p>
-<p>| | 左列 | 中列 | 右列 |<br />
-|---|---|---|---|<br />
-| 前排 | 2 | 1 | 2 |<br />
-| 中排 | 1 | $x$ | 1 |<br />
-| 后排 | 3 | 1 | $y$ |</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>左列</th>
+<th>中列</th>
+<th>右列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前排</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>中排</td>
+<td>1</td>
+<td>$x$</td>
+<td>1</td>
+</tr>
+<tr>
+<td>后排</td>
+<td>3</td>
+<td>1</td>
+<td>$y$</td>
+</tr>
+</tbody>
+</table>
 <p>已知主视图从左到右三列的高度是 $3,4,2$；左视图从左到右三列（依次对应后排、中排、前排）的高度是 $3,4,2$；并且一共用了 $17$ 个小正方体。求 $x,y$ 和这个几何体的体积。</p>
 </div><div class="answer-ref">（解析与答案见页末答案区）</div></div>
 <div class="example"><h3>例2：俯视图缺两格时的最多与最少（★★★）<span class="covers">覆盖点：三视图下小正方体个数的最值与构造</span></h3><div class="problem"><p>一个几何体由同样大小的小正方体搭成，俯视图是 $3$ 排 $3$ 列，但只有 $7$ 个位置有方块——中排右列、后排中列是空的。主视图从左到右三列高度为 $3,2,2$；左视图从左到右三列（依次对应后排、中排、前排）高度为 $2,3,2$。求这个几何体最多、最少各用多少个小正方体。</p>
@@ -151,13 +196,23 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li><strong>高看错、面积比写反</strong>。错：钝角三角形把斜边当高。对：高是顶点到对边所在直线的垂线段，可能落在形外；写面积比时大底配大面积。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2024 IHC 6 培训 第 28 题</strong>：对角线 $BD$ 被 $E,F$ 三等分，$EF=\frac13BD$，于是 $\triangle AEF$、$\triangle CEF$ 分别与 $\triangle ABD$、$\triangle CBD$ 同高，面积各为 $\frac13$，四边形 $AECF$ 恰是原四边形的三分之一，$15\times3=45$——把不规则四边形换成“同高的两块”，正是本节等积转化的起手式（★★★）</li>
-<li><strong>2024 IHC D-6 第 25 题</strong>：连对角线分三块，两个直角三角形和50，证△ACE面积恒为50（★★★★）</li>
-<li><strong>2025 春·走美 第 5 题</strong>：七块板的面积比固定为 $4,4,2,1,1,2,2$，拼新正方形时“面积不变”先筛出 $s^2$ 只能是 $2,4,8,16$，再逐块验证拼法，边长 $3$ 因无法由 $\sqrt2,2,2\sqrt2,4$ 凑出而排除——等积变换管住面积，边长清单管住可能（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 春·走美 第 5 题（★★★★★）</h3>
+<p><strong>题目</strong>：七巧板是一种智力游戏，是由七块板组成的。由于等积变换，所以这七块板可拼成许多图形（千种以上），如图所示。如果七块板组成的正方形边长是 4，那么除此之外，用这些七巧板还可以拼出的正方形边长可能有______种情况。</p>
+<p><strong>思路与点评</strong>：七块板的面积比固定为 $4,4,2,1,1,2,2$，拼新正方形时“面积不变”先筛出 $s^2$ 只能是 $2,4,8,16$，再逐块验证拼法，边长 $3$ 因无法由 $\sqrt2,2,2\sqrt2,4$ 凑出而排除——等积变换管住面积，边长清单管住可能</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q5">查看完整解答 →</a></p>
+<h3>真题 2｜2024 IHC 6 培训 第 28 题（★★★）</h3>
+<p><strong>题目</strong>：四边形 ABCD 的对角线 BD 被 E、F 两点三等分，且四边形 AECF 的面积为 15 平方厘米。四边形 ABCD 的面积是______平方厘米。</p>
+<p><strong>思路与点评</strong>：对角线 $BD$ 被 $E,F$ 三等分，$EF=\frac13BD$，于是 $\triangle AEF$、$\triangle CEF$ 分别与 $\triangle ABD$、$\triangle CBD$ 同高，面积各为 $\frac13$，四边形 $AECF$ 恰是原四边形的三分之一，$15\times3=45$——把不规则四边形换成“同高的两块”，正是本节等积转化的起手式</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q28">查看完整解答 →</a></p>
+<h3>真题 3｜2024 IHC D-6 第 25 题（★★★★）</h3>
+<p><strong>题目</strong>：如图，五边形 $ABCDE$ 的三条边 $AE$、$CB$、$CD$ 的长均为 10 厘米，$AB$ 与 $DE$ 的长度之和也是 10。如果 $\angle ABC=\angle CDE=90^\circ$，则五边形 $ABCDE$ 的面积是 ________ 平方厘米。</p>
+<p><strong>思路与点评</strong>：连对角线分三块，两个直角三角形和50，证△ACE面积恒为50</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q25">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -247,13 +302,23 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li><strong>求斜边上的高时用错底</strong>。错：6、8、10 的三角形，斜边上的高直接写 $6$。对：先用 $\frac{6\times8}{2}=24$ 求面积，再由 $\frac{10h}{2}=24$ 得 $h=4.8$。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2024 IHC 6 培训 第 20 题</strong>：坐标/割补法求面积（★★★★）</li>
-<li><strong>2026 春·走美 第 2 题</strong>：边长 $10$ 的正方形对角线由勾股得 $AC=10\sqrt2$，再用三角形中线公式 $PA^2+PC^2=2\big(PO^2+(\frac{AC}{2})^2\big)$ 把“绕 $P$ 旋转时 $A$、$C$ 各走多远”换成中心到 $P$ 的距离，$PO=12$——勾股定理在这里不直接求斜边，而是作为中线公式的根（★★★★）</li>
-<li><strong>2024 IHC C-6 第 8 题</strong>：设 AC=AB=a、DE=DF=e 建坐标求交点G，列 GC、GE 方程解 a,e，再用梯形面积（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2026 春·走美 第 2 题（★★★★）</h3>
+<p><strong>题目</strong>：一个面积为 $100$ 平方厘米的正方形 $ABCD$ 绕着平面内某一点 $P$ 顺时针旋转了 $90^\circ$ 变成了正方形 $A'B'C'D'$。已知点 $A$ 移动的路径长为 $4\pi$ 厘米，点 $C$ 移动的路径长为 $9\pi$ 厘米。那么这个正方形的中心点 $O$ 在这次旋转中移动的路径长度为______$\pi$ 厘米。</p>
+<p><strong>思路与点评</strong>：边长 $10$ 的正方形对角线由勾股得 $AC=10\sqrt2$，再用三角形中线公式 $PA^2+PC^2=2\big(PO^2+(\frac{AC}{2})^2\big)$ 把“绕 $P$ 旋转时 $A$、$C$ 各走多远”换成中心到 $P$ 的距离，$PO=12$——勾股定理在这里不直接求斜边，而是作为中线公式的根</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2026s-zoumei.html#q2">查看完整解答 →</a></p>
+<h3>真题 2｜2024 IHC 6 培训 第 20 题（★★★★）</h3>
+<p><strong>题目</strong>：在直角△ABC 的两个直角边 AC、BC 上分别作正方形 ACDE 和 CBFG。若 AC=14，BC=28，则△BEG 的面积是______。</p>
+<p><strong>思路与点评</strong>：坐标/割补法求面积</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q20">查看完整解答 →</a></p>
+<h3>真题 3｜2024 IHC C-6 第 8 题（★★★★★）</h3>
+<p><strong>题目</strong>：将两个等腰直角三角形纸片放置如下图，顶点 $B$，$F$ 都在 $AD$ 上，且 $B$ 是 $AD$ 的中点。若 $GC=9$，$GE=11$，则四边形 $ACED$ 的面积是______。</p>
+<p><strong>思路与点评</strong>：设 AC=AB=a、DE=DF=e 建坐标求交点G，列 GC、GE 方程解 a,e，再用梯形面积</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-c.html#q8">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -326,13 +391,23 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li>单位写错，把周长答成&quot;平方厘米&quot;。正确：周长用厘米。为什么：平方厘米量面，不量线。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2024 IHC 6 培训 第 27 题</strong>：直角梯形只给周长 40、高 8、斜腰 10，先用&quot;周长减去两条腰&quot;求出上下底之和，再乘高除以 2——与例1「铁丝改围，先抓长宽和」同构（★★）</li>
-<li><strong>考前 60 题 第 19 题</strong>：绳子围成的三角形周长为 22 cm，改围长方形后&quot;长＋宽&quot;固定为 11，再按&quot;去掉哪个顶点、哪条边当长&quot;分类枚举面积——与例1、例4「周长一定，长宽和一定」同构（★★★★）</li>
-<li><strong>2025 秋·走美 第 10 题</strong>：面积为 150、长宽都是整数的长方形逐一验算能裁成什么样，最后用 $2\times($长＋宽$)$ 报出可能的周长——与例3「拼合后由边长关系反求周长」同路（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 秋·走美 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：一个面积为 $150$ 的长方形，其长和宽均为整数。现将它裁剪成若干个边长为整数的小正方形，要求裁剪出的正方形至少有两种不同的大小，且每种大小的正方形数量都相同。那么最多可以裁剪成______个正方形。此时，长方形的周长可能是______。</p>
+<p><strong>思路与点评</strong>：面积为 150、长宽都是整数的长方形逐一验算能裁成什么样，最后用 $2\times($长＋宽$)$ 报出可能的周长——与例3「拼合后由边长关系反求周长」同路</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025a-zoumei.html#q10">查看完整解答 →</a></p>
+<h3>真题 2｜2024 IHC 6 培训 第 27 题（★★）</h3>
+<p><strong>题目</strong>：直角梯形的周长是 40cm，两条直角边（高）为 8cm，斜腰为 10cm，它的面积是______cm²。</p>
+<p><strong>思路与点评</strong>：直角梯形只给周长 40、高 8、斜腰 10，先用&quot;周长减去两条腰&quot;求出上下底之和，再乘高除以 2——与例1「铁丝改围，先抓长宽和」同构</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q27">查看完整解答 →</a></p>
+<h3>真题 3｜考前 60 题 第 19 题（★★★★）</h3>
+<p><strong>题目</strong>：绳子和三个钉子围成三角形（边长 8 cm、10 cm、4 cm）。去掉一个顶点处的钉子，用这根绳子围成长方形，面积可能是多少？</p>
+<p><strong>思路与点评</strong>：绳子围成的三角形周长为 22 cm，改围长方形后&quot;长＋宽&quot;固定为 11，再按&quot;去掉哪个顶点、哪条边当长&quot;分类枚举面积——与例1、例4「周长一定，长宽和一定」同构</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/kaoqian-60.html#q19">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -414,25 +489,79 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li><strong>内滚与外滚混淆</strong>。错：外滚、内滚都用“直边 $+$ 圆弧”算圆心轨迹。对：外滚有转角圆弧；凸多边形内滚时，圆心沿各边向内偏移后的折线运动，转角处是偏移线段的交点，不是外滚的圆弧。两者的扫过面积也要用不同分解。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>第 34 届 WMO 第 10 题</strong>：割补法（大圆 − 三角形 + 两个半圆）（★★）</li>
-<li><strong>考前 60 题 第 8 题</strong>：面积差（环形模型）（★★★）</li>
-<li><strong>2024 IHC A-6 第 23 题</strong>：方中圆（内切圆）面积 + 图形割补（★★★）</li>
-<li><strong>2024 秋·走美 第 5 题</strong>：割补法（面积加减）（★★★★）</li>
-<li><strong>2026 春·走美 第 2 题</strong>：90°弧长反求旋转半径，再用三角形中线公式求 PO（★★★★）</li>
-<li><strong>第 28 届 WMO 第 11 题</strong>：半圆面积减两个空白三角形（并用弓形+正方形互检）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 19 题</strong>：等积变换（源题待核）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 22 题</strong>：滚动+转角（无滑动）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 29 题</strong>：等积代换+圆的面积（源题待核）（★★★★）</li>
-<li><strong>2024 IHC D-6 第 16 题</strong>：扫过面积=周长×2r+角上扇形拼成整圆（★★★★）</li>
-<li><strong>2025 思维能力测评 第 5 题</strong>：容斥/割补（花瓣+月牙）（源题待核）（★★★★）</li>
-<li><strong>2025 思维能力测评 第 13 题</strong>：对称性 + 透镜面积（4花瓣=4π−8）（★★★★）</li>
-<li><strong>2024.1 世少赛 第 10 题</strong>：两片月牙面积之和=直角三角形面积=100；两条90°弓形=2(25π-50)=50π-100；合计50π（源题待核）（★★★★★）</li>
-<li><strong>第 30 届 WMO 第 8 题</strong>：割补 + 整体代换：两眼睛合为一整小圆，π 抵消（★★★★★★）</li>
-<li><strong>第 32 届 WMO 第 10 题</strong>：弧长公式 + 按块分解（6个外花瓣+6个内花瓣），60°弧长为2cm（★★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2024 秋·走美 第 5 题（★★★★）</h3>
+<p><strong>题目</strong>：如下图所示，已知两个同心圆中，大圆的半径 $R=3$，小圆的半径 $r=2$，则阴影部分的面积为 ________（圆周率用 $\pi$ 表示）。</p>
+<blockquote>
+<p>图形说明（按页面图片）：两个同心圆半径 $R=3$、$r=2$。阴影由三块拼成（两加一减）——<br />
+① 大圆的<strong>上半圆</strong>（上半部分整块都是阴影，含内部）；<br />
+② 小圆的<strong>下半圆</strong>；<br />
+③ 在水平直径的左右两端，各以&quot;从小圆到大圆的那一段（长为 $R-r=1$）&quot;为直径、向<strong>上</strong>鼓出一个小半圆，这两个小半圆是<strong>空白</strong>的（要从①里挖掉）。</p>
+</blockquote>
+<p><strong>思路与点评</strong>：割补法（面积加减）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2024a-zoumei.html#q5">查看完整解答 →</a></p>
+<h3>真题 2｜2026 春·走美 第 2 题（★★★★）</h3>
+<p><strong>题目</strong>：一个面积为 $100$ 平方厘米的正方形 $ABCD$ 绕着平面内某一点 $P$ 顺时针旋转了 $90^\circ$ 变成了正方形 $A'B'C'D'$。已知点 $A$ 移动的路径长为 $4\pi$ 厘米，点 $C$ 移动的路径长为 $9\pi$ 厘米。那么这个正方形的中心点 $O$ 在这次旋转中移动的路径长度为______$\pi$ 厘米。</p>
+<p><strong>思路与点评</strong>：90°弧长反求旋转半径，再用三角形中线公式求 PO</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2026s-zoumei.html#q2">查看完整解答 →</a></p>
+<h3>真题 3｜第 28 届 WMO 第 11 题（★★★★）</h3>
+<p><strong>题目</strong>：在圆上，$BC$ 是直径，长 20 厘米，$ABDC$ 是一个正方形，那么阴影部分的面积是 ____ 平方厘米。（$\pi$ 取 3.14）</p>
+<p>（图中 $O$ 为圆心，$BC$ 为水平直径、$AD$ 为竖直直径；$P$、$Q$ 分别是 $AB$、$AC$ 的中点，连接 $PO$、$QO$，两个白色三角形为 $\triangle PBO$、$\triangle QCO$，其余位于上半圆内的部分为阴影。）</p>
+<p><strong>思路与点评</strong>：半圆面积减两个空白三角形（并用弓形+正方形互检）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-28.html#q11">查看完整解答 →</a></p>
+<h3>真题 4｜第 30 届 WMO 第 8 题（★★★★★★）</h3>
+<p><strong>题目</strong>：小泉设计了一款机器人，下图是这款机器人的某种表情图片。这个表情里面包含了很多数学图形：有四个小正方形，一个大正方形，两个小圆，一个大圆，一个三角形。若小正方形的边长为 1，大、小各圆都过其所在正方形 4 条边的中点，那么图中阴影部分的总面积是 ________。</p>
+<p><strong>思路与点评</strong>：割补 + 整体代换：两眼睛合为一整小圆，π 抵消</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-30.html#q8">查看完整解答 →</a></p>
+<h3>真题 5｜第 32 届 WMO 第 10 题（★★★★★★）</h3>
+<p><strong>题目</strong>：2023 年 9 月 23 日，第 19 届亚运会开幕式在杭州奥体中心体育场盛大开幕……欧欧也以莲花为原型设计了一个平面图案（如图 2）……已知这个图案中正六边形的边长为 2 cm，分别以正六边形的每个顶点为圆心，边长为半径作圆，各圆交于正六边形的中心。则阴影部分的周长为__________cm。（$\pi$ 取 3）</p>
+<p><strong>思路与点评</strong>：弧长公式 + 按块分解（6个外花瓣+6个内花瓣），60°弧长为2cm</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-32.html#q10">查看完整解答 →</a></p>
+<h3>真题 6｜第 34 届 WMO 第 10 题（★★）</h3>
+<p><strong>题目</strong>：图中的三角形是一个等腰三角形，底边和高都是 6 米，大圆的直径为三角形高，两个半圆的直径均为底的一半长，则阴影部分的面积是 ________ 平方米。（$\pi$ 取 3）</p>
+<p><strong>思路与点评</strong>：割补法（大圆 − 三角形 + 两个半圆）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-34.html#q10">查看完整解答 →</a></p>
+<h3>真题 7｜2024 IHC 6 培训 第 19 题（★★★★）</h3>
+<p><strong>题目</strong>：大圆的直径是小圆的 5 倍，大圆内的&quot;S&quot;形曲线由两段半圆弧组成。已知阴影部分面积等于 4，那么图中空白部分的面积等于______。</p>
+<p><strong>思路与点评</strong>：等积变换（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q19">查看完整解答 →</a></p>
+<h3>真题 8｜2024 IHC 6 培训 第 22 题（★★★★）</h3>
+<p><strong>题目</strong>：一周长为 1 的圆顺时针方向绕一边长为 1 的等边三角形转动。如果此圆绕该三角形的三边转动时没有出现滑动，则该圆最少要转动______圈才能回到原来的位置。</p>
+<p><strong>思路与点评</strong>：滚动+转角（无滑动）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q22">查看完整解答 →</a></p>
+<h3>真题 9｜2024 IHC 6 培训 第 29 题（★★★★）</h3>
+<p><strong>题目</strong>：两圆半径都是 1 厘米，且图中两个阴影部分的面积相等。长方形 $ABO_1O$ 的面积是______平方厘米。（π 取 3.14）</p>
+<p><strong>思路与点评</strong>：等积代换+圆的面积（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q29">查看完整解答 →</a></p>
+<h3>真题 10｜2024 IHC A-6 第 23 题（★★★）</h3>
+<p><strong>题目</strong>：如图，一大一小两个正方形组成了一枚&quot;铜钱&quot;的形状。若小正方形的面积为 8，且大正方形的边长为小正方形边长的 3 倍，则阴影部分的面积为（　　）。（$\pi$ 取 3.14）<br />
+A.42.24　B.43.96　C.48.52　D.50.24　E.53.38</p>
+<p><strong>思路与点评</strong>：方中圆（内切圆）面积 + 图形割补</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-a.html#q23">查看完整解答 →</a></p>
+<h3>真题 11｜2024 IHC D-6 第 16 题（★★★★）</h3>
+<p><strong>题目</strong>：如下图所示，已知平行四边形周长是 2024 厘米，一个半径为 1 厘米的圆沿着平行四边形四边外侧滚动一周。那么圆滚动扫过的面积是 ________ 平方厘米。（$\pi$ 取 3）</p>
+<p><strong>思路与点评</strong>：扫过面积=周长×2r+角上扇形拼成整圆</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q16">查看完整解答 →</a></p>
+<h3>真题 12｜2024.1 世少赛 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：图中阴影部分的面积是 ________ 平方厘米。（图中圆上标注&quot;20 厘米&quot;；圆周上一条水平直径 $AB$，从 $A$、$B$ 向圆的最低点 $P$ 引两条弦，$P$ 处标有直角符号；圆外上方左右各有一片由圆弧围成的&quot;月牙&quot;，圆内下方两条弦与圆弧之间各有一条弓形，均为阴影。）</p>
+<p><strong>思路与点评</strong>：两片月牙面积之和=直角三角形面积=100；两条90°弓形=2(25π-50)=50π-100；合计50π（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2024-01.html#q10">查看完整解答 →</a></p>
+<h3>真题 13｜2025 思维能力测评 第 5 题（★★★★）</h3>
+<p><strong>题目</strong>：一个半径为 5 米的圆形花坛，花坛内有 4 个大小相同的小圆形装饰区域，小圆形相互交错，形成如图图案，则图中涂色部分的面积为 ______ 平方米。</p>
+<p><strong>思路与点评</strong>：容斥/割补（花瓣+月牙）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2025.html#q5">查看完整解答 →</a></p>
+<h3>真题 14｜2025 思维能力测评 第 13 题（★★★★）</h3>
+<p><strong>题目</strong>：正方形 $ABCD$ 中，$AC=4$，分别以 $A$、$B$、$C$、$D$ 为圆心、2 为半径画弧，得到如图所示图形，求涂色部分的面积。（$\pi$ 取 3.14）</p>
+<p><strong>思路与点评</strong>：对称性 + 透镜面积（4花瓣=4π−8）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2025.html#q13">查看完整解答 →</a></p>
+<h3>真题 15｜考前 60 题 第 8 题（★★★）</h3>
+<p><strong>题目</strong>：日偏食照片中两圆半径分别为 50 cm、40 cm，求两个阴影部分的面积差（π 取 3.14）。</p>
+<p><strong>思路与点评</strong>：面积差（环形模型）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/kaoqian-60.html#q8">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -506,13 +635,24 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li>单位写成面积单位。错误做法：周长答成&quot;$38$ 平方厘米&quot;。正确做法：周长是长度，单位写厘米。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2025 秋·走美 第 12 题</strong>：阶梯形底面由 4 个小正方形拼成，3 段公共边各扣两次，周长 $=4\times4-2\times3$——正是例2「拼接重叠的公共边还原」（★★★★）</li>
-<li><strong>考前 60 题 第 19 题</strong>：绳子和三个钉子围成边长 $8,10,4$ 的三角形，去掉一个顶点处的钉子后，用同一根绳围成长方形——绳长 $=22$ 不变，且长方形的一边恰是被去掉顶点所对的那条边，按去掉的是哪个顶点分三种情形得面积 $24$、$28$、$10$。绳长守恒＋分类列举，正是本节“周长不变、形状在变”的入门版（★★★★）</li>
-<li><strong>第 32 届 WMO 第 10 题</strong>：弧长公式 + 按块分解（6个外花瓣+6个内花瓣），60°弧长为2cm（★★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 秋·走美 第 12 题（★★★★）</h3>
+<p><strong>题目</strong>：一个由若干个棱长为 $1$ 厘米的小正方体组合而成的几何体，如图所示为左视图和俯视图。那么，要组合成这样一个几何体，最多需要______个小正方体。此时，这个几何体的表面积是______平方厘米。<br />
+（图：左视图为 $3$ 列 $\times2$ 行共 $6$ 个小正方形全部涂满；俯视图为 $4$ 个小正方形组成的&quot;阶梯形&quot;，占 $2$ 列 $\times3$ 行，从上到下三行依次是&quot;左 $1$ 格、左 $1$+右 $1$、右 $1$&quot;。）</p>
+<p><strong>思路与点评</strong>：阶梯形底面由 4 个小正方形拼成，3 段公共边各扣两次，周长 $=4\times4-2\times3$——正是例2「拼接重叠的公共边还原」</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025a-zoumei.html#q12">查看完整解答 →</a></p>
+<h3>真题 2｜第 32 届 WMO 第 10 题（★★★★★★）</h3>
+<p><strong>题目</strong>：2023 年 9 月 23 日，第 19 届亚运会开幕式在杭州奥体中心体育场盛大开幕……欧欧也以莲花为原型设计了一个平面图案（如图 2）……已知这个图案中正六边形的边长为 2 cm，分别以正六边形的每个顶点为圆心，边长为半径作圆，各圆交于正六边形的中心。则阴影部分的周长为__________cm。（$\pi$ 取 3）</p>
+<p><strong>思路与点评</strong>：弧长公式 + 按块分解（6个外花瓣+6个内花瓣），60°弧长为2cm</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-32.html#q10">查看完整解答 →</a></p>
+<h3>真题 3｜考前 60 题 第 19 题（★★★★）</h3>
+<p><strong>题目</strong>：绳子和三个钉子围成三角形（边长 8 cm、10 cm、4 cm）。去掉一个顶点处的钉子，用这根绳子围成长方形，面积可能是多少？</p>
+<p><strong>思路与点评</strong>：绳子和三个钉子围成边长 $8,10,4$ 的三角形，去掉一个顶点处的钉子后，用同一根绳围成长方形——绳长 $=22$ 不变，且长方形的一边恰是被去掉顶点所对的那条边，按去掉的是哪个顶点分三种情形得面积 $24$、$28$、$10$。绳长守恒＋分类列举，正是本节“周长不变、形状在变”的入门版</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/kaoqian-60.html#q19">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -598,13 +738,23 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li><strong>面积比当成高之比</strong>。错：两个三角形不同底也直接比面积。对：先找公共的高或公共的底，再写比例。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>考前 60 题 第 7 题</strong>：斜边上的高 $CH$ 与中线 $CM$ 把直角三等分，用&quot;同一个三角形两种底高写法&quot;（等面积法）求出两条直角边的比例，再回代求面积——与例1「底高配对与等面积法」同构（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 20 题</strong>：两条直角边上各向外作一个正方形，求斜放的 $\triangle BEG$ 面积，要先把图形补成规则图形再相减——与例2「长方形外一点连出的斜三角形」同构（★★★★）</li>
-<li><strong>2026 IHC S-6 第 14 题</strong>：三个等腰直角三角形套叠，已知两块斜三角形面积为 18 与 63，用&quot;整体减空白&quot;求出 $\triangle ADE$——与例2「补形割补」同路（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2024 IHC 6 培训 第 20 题（★★★★）</h3>
+<p><strong>题目</strong>：在直角△ABC 的两个直角边 AC、BC 上分别作正方形 ACDE 和 CBFG。若 AC=14，BC=28，则△BEG 的面积是______。</p>
+<p><strong>思路与点评</strong>：两条直角边上各向外作一个正方形，求斜放的 $\triangle BEG$ 面积，要先把图形补成规则图形再相减——与例2「长方形外一点连出的斜三角形」同构</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q20">查看完整解答 →</a></p>
+<h3>真题 2｜2026 IHC S-6 第 14 题（★★★★★）</h3>
+<p><strong>题目</strong>：图中有三个等腰直角三角形：$ABC$、$BDF$、$CEF$。已知三角形 $ABD$ 面积是 18，三角形 $ACE$ 面积是 63，那么三角形 $ADE$ 的面积是 ______。</p>
+<p><strong>思路与点评</strong>：三个等腰直角三角形套叠，已知两块斜三角形面积为 18 与 63，用&quot;整体减空白&quot;求出 $\triangle ADE$——与例2「补形割补」同路</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2026-s.html#q14">查看完整解答 →</a></p>
+<h3>真题 3｜考前 60 题 第 7 题（★★★★）</h3>
+<p><strong>题目</strong>：Rt△ABC 中 ∠ACB=90°，斜边 AB 上的高 CH 与中线 CM 三等分 ∠ACB；$S_{\triangle CHM}=24$，求 $S_{\triangle ABC}$。</p>
+<p><strong>思路与点评</strong>：斜边上的高 $CH$ 与中线 $CM$ 把直角三等分，用&quot;同一个三角形两种底高写法&quot;（等面积法）求出两条直角边的比例，再回代求面积——与例1「底高配对与等面积法」同构</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/kaoqian-60.html#q7">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -694,14 +844,27 @@ $$(a+b)^2+(a-b)^2=2c^2 .$$<br />
 <li><strong>放缩时只放大图形不放大格点</strong>。错：以为面积乘 $k$ 就 $B'=kB$。对：必须三个顶点坐标同乘 $k$，$B'=kB$、$S'=k^2S$ 才成立。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2026 秋·走美 A 第 9 题</strong>：皮克定理：I≥2、B≥3 ⇒ A≥2.5；三角形 (0,0),(3,1),(1,2) 达到（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 14 题</strong>：分类枚举（格点三角形）（★★★★★）</li>
-<li><strong>2024 IHC D-6 第 13 题</strong>：构造边与格线平行的15×15；斜放比较取小（★★★★）</li>
-<li><strong>考前 60 题 第 26 题</strong>：格点面积公式＋分类枚举（★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2026 秋·走美 A 第 9 题（★★★★）</h3>
+<p><strong>题目</strong>：在一个 $4\times4$ 的正方形钉子板上（如图），水平和竖直相邻两颗钉子之间的距离均为 $1$。用一根闭合的橡皮筋套在钉子上作为顶点，若要保证橡皮筋内部的区域至少有 $2$ 颗钉子不会碰到橡皮筋，那么这个橡皮筋围成面积的最小值是______。（忽略钉子的大小）</p>
+<p><strong>思路与点评</strong>：皮克定理：I≥2、B≥3 ⇒ A≥2.5；三角形 (0,0),(3,1),(1,2) 达到</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2026a-zoumei-a.html#q9">查看完整解答 →</a></p>
+<h3>真题 2｜2024 IHC 6 培训 第 14 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，在边长为 1 的小正方形组成的网格中，面积为 4 的格点三角形共有______个。</p>
+<p><strong>思路与点评</strong>：分类枚举（格点三角形）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q14">查看完整解答 →</a></p>
+<h3>真题 3｜2024 IHC D-6 第 13 题（★★★★）</h3>
+<p><strong>题目</strong>：如图，下面左图中相邻两个格点间长度为 1，下面右图是对角线 $AB$ 长度为 20 的正方形纸板。在格点足够多的情况下，该纸板最多覆盖 ________ 个格点。</p>
+<p><strong>思路与点评</strong>：构造边与格线平行的15×15；斜放比较取小</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q13">查看完整解答 →</a></p>
+<h3>真题 4｜考前 60 题 第 26 题（★★★★）</h3>
+<p><strong>题目</strong>：长方形网格中小长方形长 2、宽 1，A、B 为格点，点 C 也为格点，使 △ABC 面积为 2 的点 C 有几个？</p>
+<p><strong>思路与点评</strong>：格点面积公式＋分类枚举</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/kaoqian-60.html#q26">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -776,14 +939,28 @@ $$S_{\triangle ABP}=S_{\triangle ABD}-S_{\triangle PBD},\quad S_{\triangle APC}=
 <li>错把四边形 $CDEF$ 直接当成 $\triangle ACD$ 减去 $\triangle AEF$ 以外的东西。正：先沿 $C-D-E-F$ 描一遍边界，确认它是 $\triangle ACD$ 去掉角上的 $\triangle AEF$；为什么：$E$ 在 $AD$ 上、$F$ 在 $AC$ 上，角上那块正好是两者公共的缺口。</li>
 </ul>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2024 IHC 6 培训 第 36 题</strong>：面积比（分点连线）（源题待核）（★★★★）</li>
-<li><strong>2024 IHC A-6 第 5 题</strong>：坐标法求交点 + 面积叉积（★★★★★）</li>
-<li><strong>2024 IHC D-6 第 7 题</strong>：面积比=底边比 + 梅涅劳斯定理定交点（★★★★★）</li>
-<li><strong>2024 IHC D-6 第 10 题</strong>：直角坐标定交点（证O为两线中点）+面积比=底边比（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2024 IHC 6 培训 第 36 题（★★★★）</h3>
+<p><strong>题目</strong>：△ABC 中 BD=2DA，CE=2EB，AF=2FC，那么 △ABC 的面积是阴影三角形面积的______倍。</p>
+<p><strong>思路与点评</strong>：面积比（分点连线）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q36">查看完整解答 →</a></p>
+<h3>真题 2｜2024 IHC A-6 第 5 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，长方形 $ABCD$ 中，$E,F,H$ 分别是 $BC,CD,AB$ 的中点，$AG:GD=2:1$，$HE,EF$ 分别与 $BG,CG$ 交于 $M,N$ 两点。若三角形 $EMN$ 的面积是 9，则长方形 $ABCD$ 的面积是______。</p>
+<p><strong>思路与点评</strong>：坐标法求交点 + 面积叉积</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-a.html#q5">查看完整解答 →</a></p>
+<h3>真题 3｜2024 IHC D-6 第 7 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，$F$ 和 $G$ 是 $\triangle ABC$ 边 $BC$ 上两点，满足 $BF:FG:GC=2:2:1$，连接 $AF$、$AG$，在 $AF$ 上取点 $D$，$CD$ 与 $AG$ 相交于点 $E$，$\triangle DAB$ 与 $\triangle ACE$ 的面积分别是 324 和 243。则 $\triangle ABC$ 的面积是 ________。</p>
+<p>（图：$A$ 在上，$B$、$F$、$G$、$C$ 依次在底边上，$D$ 在 $AF$ 上，$E=CD\cap AG$。）</p>
+<p><strong>思路与点评</strong>：面积比=底边比 + 梅涅劳斯定理定交点</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q7">查看完整解答 →</a></p>
+<h3>真题 4｜2024 IHC D-6 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，$\triangle ABC$ 的三条边满足 $AC:BC:AB=3:4:5$，$E$ 和 $D$ 是 $AC$ 和 $BC$ 上的点，$AE:EC=BD:DC=2:3$，$F$ 和 $G$ 是 $AB$ 上的点，$FG:AB=3:5$，连接 $DF$、$EG$ 相交于点 $O$，则阴影部分（四边形 $AEOF$ 与 $GBDO$）与 $\triangle ABC$ 的面积比是 ________。</p>
+<p><strong>思路与点评</strong>：直角坐标定交点（证O为两线中点）+面积比=底边比</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q10">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -878,13 +1055,27 @@ $$AC^{2}=AD\cdot AB$$</p>
 <li><strong>分类漏解</strong>。求 $AE$ 时只按一种对应算出 $\frac{9}{4}$，忘了另一组对应也能相似，答案可能有两个。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2024 秋·走美 第 8 题</strong>：长方形对折后的小长方形与原长方形长宽比相同（自相似），写&quot;对应边成比例&quot;得 $x^2=2$——&quot;相似比谁比谁&quot;定错的典型，与例1「等角却错位的相似」同构（★★★★）</li>
-<li><strong>2025 春·走美 第 7 题</strong>：两把等腰直角三角尺叠放，$DF\parallel BC$ 构成 A 字型，$AD:AB=8:10$ 得出相似比，由此推出 $GB=6$ 再算梯形面积——正是例1 的 A 字型（★★★★★）</li>
-<li><strong>2024 IHC C-6 第 9 题</strong>：浸没的小圆锥与原圆锥相似，相似比 $\frac23$ 得体积比 $\left(\frac23\right)^3=\frac{8}{27}$——例2「相似比与周长面积换算」升到三维：一维 $k$、二维 $k^2$、三维 $k^3$（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2024 秋·走美 第 8 题（★★★★）</h3>
+<p><strong>题目</strong>：一张长方形纸片 $ABCD$，宽为 1，沿着它的长边折叠成两个小长方形，每个小长方形的长宽之比仍然与原来的长方形的长宽之比相等。如果以这个纸片作为侧面展开图形，围成一个圆柱，使圆柱的高等于长方形纸片的宽，那么，得到的这个圆柱的体积为 ________（圆周率用 $\pi$ 表示）。</p>
+<p><strong>思路与点评</strong>：长方形对折后的小长方形与原长方形长宽比相同（自相似），写&quot;对应边成比例&quot;得 $x^2=2$——&quot;相似比谁比谁&quot;定错的典型，与例1「等角却错位的相似」同构</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2024a-zoumei.html#q8">查看完整解答 →</a></p>
+<h3>真题 2｜2025 春·走美 第 7 题（★★★★★）</h3>
+<p><strong>题目</strong>：有一大一小两个等腰三角形直尺，按照如图方式叠放，已知大三角形的直角边是 10，小三角形的直角边是 8。那么：<br />
+（1）重叠部分 BDFG 的面积是______；<br />
+（2）叠放之后所形成的图形 AEGC 的面积是______。</p>
+<p>（图形：大直角三角尺 ABC 中 AB＝BC＝10，∠B＝90°；小直角三角尺 DEF 中 DF＝DE＝8，∠D＝90°；点 D 在 AB 上，点 F 在大三角形的斜边 AC 上，点 E 在 AB 的延长线上，G 是 EF 与 BC 的交点。）</p>
+<p><strong>思路与点评</strong>：两把等腰直角三角尺叠放，$DF\parallel BC$ 构成 A 字型，$AD:AB=8:10$ 得出相似比，由此推出 $GB=6$ 再算梯形面积——正是例1 的 A 字型</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q7">查看完整解答 →</a></p>
+<h3>真题 3｜2024 IHC C-6 第 9 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，在一个底面积为 $180\text{ cm}^2$，高为 $30\text{ cm}$ 的长方形水箱中装有 $15\text{ cm}$ 高的水。若将一个高为 $12\text{ cm}$ 的圆锥底面向下放入水中，则水面高度会上升 $0.2\text{ cm}$；若取出这个小圆锥，改为放入一个底面半径为原来 $3$ 倍的圆锥，则水面高度刚好为新放入圆锥高度的 $\dfrac23$（且水并未溢出）。那么，新放入的圆锥高是（　　）$\text{cm}$。<br />
+A．$18$　B．$24$　C．$\dfrac{4050}{167}$　D．$\dfrac{3850}{153}$　E．$\dfrac{1350}{47}$</p>
+<p><strong>思路与点评</strong>：浸没的小圆锥与原圆锥相似，相似比 $\frac23$ 得体积比 $\left(\frac23\right)^3=\frac{8}{27}$——例2「相似比与周长面积换算」升到三维：一维 $k$、二维 $k^2$、三维 $k^3$</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-c.html#q9">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -980,20 +1171,53 @@ $$\underbrace{-\pi r^{2}}<em>{\text{洞口}}+\underbrace{2\pi rh}</em>{\text{洞
 <li><strong>展开时忘乘圈数</strong>。错：绕两圈仍按一圈的宽度算。对：水平宽度 $\times k$，再勾股。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>第 28 届 WMO 第 6 题</strong>：按“距离层数”分层计数灰块（★★★）</li>
-<li><strong>第 28 届 WMO 第 15 题</strong>：分段求体积，斜坡段按平均水深（★★★）</li>
-<li><strong>2024 IHC D-6 第 12 题</strong>：圆台体积公式求高，再用勾股定理求斜腰（★★★）</li>
-<li><strong>第 34 届 WMO 第 4 题</strong>：三视图还原（透明能看穿）+ 试摆验证（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 16 题</strong>：容斥计数（打洞）（源题待核）（★★★★）</li>
-<li><strong>2026 春·走美 第 9 题</strong>：按“切面与小正方体有公共点（含只碰到顶点/棱）即算切到”的口径，取平面 x+y+2z=10，数 i+j+2k∈[6,10] 的格子得 61 个被切到（★★★★★）</li>
-<li><strong>2024 IHC A-6 第 25 题</strong>：按两绿面位置关系（相对/共棱/共顶点）分类（★★★★★）</li>
-<li><strong>2025 思维能力测评 第 15 题</strong>：图象分段求注水速率并联立（★★★★★）</li>
-<li><strong>考前 60 题 第 43 题</strong>：补形/挖洞法，注意重叠（★★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 32 题</strong>：容斥+表面积增减（源题待核）（★★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2026 春·走美 第 9 题（★★★★★）</h3>
+<p><strong>题目</strong>：一个由 $5\times5\times5$ 的小正方体无缝堆叠而成的大正方体，现在这个大正方体上切一刀，将大正方体分割成两部分，若再将其拆散，至少还有______个完整未被破坏的小正方体。</p>
+<p><strong>思路与点评</strong>：按“切面与小正方体有公共点（含只碰到顶点/棱）即算切到”的口径，取平面 x+y+2z=10，数 i+j+2k∈[6,10] 的格子得 61 个被切到</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2026s-zoumei.html#q9">查看完整解答 →</a></p>
+<h3>真题 2｜第 28 届 WMO 第 6 题（★★★）</h3>
+<p><strong>题目</strong>：如图，大正方体被切成 64 个小正方体，正好有一个小正方体是灰色的。在第一天，那个灰色小正方体把所有相邻的小正方体变成灰色（如果两个正方体有共同的面，我们称它们相邻）。在第二天，所有灰色小正方体做相同的动作。在第二天结束时，共有 ____ 个灰色小正方体。</p>
+<p>（图中灰色小正方体在大正方体的<strong>上表面中间</strong>，不在任何一条棱上。）</p>
+<p><strong>思路与点评</strong>：按“距离层数”分层计数灰块</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-28.html#q6">查看完整解答 →</a></p>
+<h3>真题 3｜第 28 届 WMO 第 15 题（★★★）</h3>
+<p><strong>题目</strong>：如图所示，是一个有水深 1 米的浅水区和水深 1.5 米的深水区的大型游泳池，两区中间衔接区是一直线斜坡。从游泳池内部量得游泳池的长是 50 米、宽是 30 米，浅水区的长度是 10 米，深水区的长度是 20 米。若将这个大型游泳池注满水，需要水 ____ 立方米。<br />
+（注：上下底面平行且相等、侧棱平行且相等的几何体统称为棱柱，它们的体积等于底面积与高的乘积。）</p>
+<p><strong>思路与点评</strong>：分段求体积，斜坡段按平均水深</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-28.html#q15">查看完整解答 →</a></p>
+<h3>真题 4｜第 34 届 WMO 第 4 题（★★★★）</h3>
+<p><strong>题目</strong>：几个灰色小正方体和几个透明小正方体叠放在一起，形成了一个由 8 个小正方体组成的大正方体。大正方体从前面看、从上面看和从右面看的结果如右图所示（三个视图都只有左上角一格是白色，其余三格是灰色），那么灰色小正方体有 ________ 个。</p>
+<p><strong>思路与点评</strong>：三视图还原（透明能看穿）+ 试摆验证</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-34.html#q4">查看完整解答 →</a></p>
+<h3>真题 5｜2024 IHC 6 培训 第 16 题（★★★★）</h3>
+<p><strong>题目</strong>：图 1 是 5×5×5 的大正方体，从中抽出若干个小正方体把相对的两面打通，图 2 阴影部分是抽空后的状态，则图 2 中正方体还剩______个小正方体。</p>
+<p><strong>思路与点评</strong>：容斥计数（打洞）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q16">查看完整解答 →</a></p>
+<h3>真题 6｜2024 IHC 6 培训 第 32 题（★★★★★★）</h3>
+<p><strong>题目</strong>：在一个正方体的两对侧面的中心各打通一个长方体的洞，在上下底面的中心打通一个圆柱形的洞。正方体棱长 10 厘米，侧面洞口是边长 4 厘米的正方形，上下底面洞口是直径 4 厘米的圆，则此立体图形的表面积是______平方厘米，体积是______立方厘米。（π 取 3.14）</p>
+<p><strong>思路与点评</strong>：容斥+表面积增减（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q32">查看完整解答 →</a></p>
+<h3>真题 7｜2024 IHC A-6 第 25 题（★★★★★）</h3>
+<p><strong>题目</strong>：给一个正八面体表面的 8 个三角形涂上颜色，其中 2 个面涂绿色，其余 6 个面涂蓝色，一共有______种不同的涂色方法。（经过旋转、翻转后相同的算作同一种涂色方法）</p>
+<p><strong>思路与点评</strong>：按两绿面位置关系（相对/共棱/共顶点）分类</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-a.html#q25">查看完整解答 →</a></p>
+<h3>真题 8｜2024 IHC D-6 第 12 题（★★★）</h3>
+<p><strong>题目</strong>：如下图，把一个上底 $AD=10$ 厘米、下底 $BC=5$ 厘米的直角梯形 $ABCD$ 绕 $AB$ 旋转一周，形成一个圆台，然后做成一个纸杯。现有一个底面半径为 30 厘米、高 28 厘米的圆柱形容器，倒满该圆柱形容器需要 36 纸杯水。$CD=$ ________ 厘米。</p>
+<p><strong>思路与点评</strong>：圆台体积公式求高，再用勾股定理求斜腰</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q12">查看完整解答 →</a></p>
+<h3>真题 9｜2025 思维能力测评 第 15 题（★★★★★）</h3>
+<p><strong>题目</strong>：长方体铁块（$a&gt;b&gt;c$）放入正方体水槽，以速度 $v$ 匀速注水至注满。铁块可用三种方式完全放入（图①～③），三种情况下水深 $h$ 与注水时间 $t$ 的图象如图④～⑥（图④拐点 $(12,6)$、$(156,24)$；图⑤拐点 $(108,18)$、$(156,24)$；图⑥为直线 $(0,0)\to(156,24)$）。如果放置 2 块该铁块以同样的速度注水，多少分钟能将水槽注满？</p>
+<p><strong>思路与点评</strong>：图象分段求注水速率并联立</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2025.html#q15">查看完整解答 →</a></p>
+<h3>真题 10｜考前 60 题 第 43 题（★★★★★）</h3>
+<p><strong>题目</strong>：棱长 10 cm 立方体，两对侧面中心各打边长 4 cm 方洞，上、下中心打直径 4 cm 圆洞，求表面积与体积（π=3.14）。</p>
+<p><strong>思路与点评</strong>：补形/挖洞法，注意重叠</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/kaoqian-60.html#q43">查看完整解答（原卷扫描件整理） →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1081,20 +1305,57 @@ $$S_{\triangle AOB}=S_{\triangle COD},\qquad S_{\triangle AOD}:S_{\triangle BOC}
 <li><strong>忽略点的位置</strong>。错：默认交点一定在形内、分点一定在线段上。对：先判断点在线段上还是延长线上，必要时分类讨论，再看答案是否唯一。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>2024 IHC 6 培训 第 28 题</strong>：等底等高面积比（★★★）</li>
-<li><strong>2024 IHC 6 培训 第 19 题</strong>：等积变换（源题待核）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 21 题</strong>：比例+面积公式（正六边形）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 29 题</strong>：等积代换+圆的面积（源题待核）（★★★★）</li>
-<li><strong>2025 春·走美 第 5 题</strong>：等积变换＋分类枚举（凑完全平方面积）（★★★★★）</li>
-<li><strong>2025 春·走美 第 7 题</strong>：图形分割，利用45°找等腰直角三角形（★★★★★）</li>
-<li><strong>2025 春·走美 第 10 题</strong>：等高三角形面积比＋按比例分配（★★★★★）</li>
-<li><strong>2026 IHC S-6 第 14 题</strong>：坐标设参+面积比（★★★★★）</li>
-<li><strong>2025 IHC J-6 第 15 题</strong>：坐标/对称性求阴影四边形，得阴影 = 正八边形的 1/4（★★★★★★）</li>
-<li><strong>2025 IHC J-6 第 20 题</strong>：建系（C 为原点，BC⊥CD），用 ∠CDE=∠E 得 p=24、q=18，面积 = 10p+25q（★★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 春·走美 第 5 题（★★★★★）</h3>
+<p><strong>题目</strong>：七巧板是一种智力游戏，是由七块板组成的。由于等积变换，所以这七块板可拼成许多图形（千种以上），如图所示。如果七块板组成的正方形边长是 4，那么除此之外，用这些七巧板还可以拼出的正方形边长可能有______种情况。</p>
+<p><strong>思路与点评</strong>：等积变换＋分类枚举（凑完全平方面积）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q5">查看完整解答 →</a></p>
+<h3>真题 2｜2025 春·走美 第 7 题（★★★★★）</h3>
+<p><strong>题目</strong>：有一大一小两个等腰三角形直尺，按照如图方式叠放，已知大三角形的直角边是 10，小三角形的直角边是 8。那么：<br />
+（1）重叠部分 BDFG 的面积是______；<br />
+（2）叠放之后所形成的图形 AEGC 的面积是______。</p>
+<p>（图形：大直角三角尺 ABC 中 AB＝BC＝10，∠B＝90°；小直角三角尺 DEF 中 DF＝DE＝8，∠D＝90°；点 D 在 AB 上，点 F 在大三角形的斜边 AC 上，点 E 在 AB 的延长线上，G 是 EF 与 BC 的交点。）</p>
+<p><strong>思路与点评</strong>：图形分割，利用45°找等腰直角三角形</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q7">查看完整解答 →</a></p>
+<h3>真题 3｜2025 春·走美 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：四个孩子分一个 450 克的蛋糕（如图所示为正方形）。小蓝、小绿、小黄、小红各切了一刀，他们把最大的一块 ACD 留给了爸爸妈妈。小绿拿了③，约 63 克；小蓝拿了④，约 27 克。如果，小红拿了①，小黄拿了②。那么，小红的蛋糕为______克，小红与小黄的蛋糕相差了______克。</p>
+<p>（图形：正方形 ABCD，对角线 AC；①＝△AEF、②＝△EBF、③＝△AFC、④＝△FBC，其中 E 在 AB 上，F 在 CE 上。）</p>
+<p><strong>思路与点评</strong>：等高三角形面积比＋按比例分配</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q10">查看完整解答 →</a></p>
+<h3>真题 4｜2024 IHC 6 培训 第 19 题（★★★★）</h3>
+<p><strong>题目</strong>：大圆的直径是小圆的 5 倍，大圆内的&quot;S&quot;形曲线由两段半圆弧组成。已知阴影部分面积等于 4，那么图中空白部分的面积等于______。</p>
+<p><strong>思路与点评</strong>：等积变换（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q19">查看完整解答 →</a></p>
+<h3>真题 5｜2024 IHC 6 培训 第 21 题（★★★★）</h3>
+<p><strong>题目</strong>：正六边形 ABCDEF 中，点 P 是 AB 上一点，已知 $S_{\triangle AFP}=8$，$S_{\triangle CDP}=42$。那么 $S_{\triangle EFP}=______$。</p>
+<p><strong>思路与点评</strong>：比例+面积公式（正六边形）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q21">查看完整解答 →</a></p>
+<h3>真题 6｜2024 IHC 6 培训 第 28 题（★★★）</h3>
+<p><strong>题目</strong>：四边形 ABCD 的对角线 BD 被 E、F 两点三等分，且四边形 AECF 的面积为 15 平方厘米。四边形 ABCD 的面积是______平方厘米。</p>
+<p><strong>思路与点评</strong>：等底等高面积比</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q28">查看完整解答 →</a></p>
+<h3>真题 7｜2024 IHC 6 培训 第 29 题（★★★★）</h3>
+<p><strong>题目</strong>：两圆半径都是 1 厘米，且图中两个阴影部分的面积相等。长方形 $ABO_1O$ 的面积是______平方厘米。（π 取 3.14）</p>
+<p><strong>思路与点评</strong>：等积代换+圆的面积（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q29">查看完整解答 →</a></p>
+<h3>真题 8｜2025 IHC J-6 第 15 题（★★★★★★）</h3>
+<p><strong>题目</strong>：如图，正八边形的面积为 100，那么阴影部分的面积为 ________。<br />
+（图：正八边形，顶点在最上方；连出&quot;左、右两个顶点的水平弦&quot;以及两条斜线，阴影是一个以上顶点为顶点的四边形。）</p>
+<p><strong>思路与点评</strong>：坐标/对称性求阴影四边形，得阴影 = 正八边形的 1/4</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2025-j.html#q15">查看完整解答 →</a></p>
+<h3>真题 9｜2025 IHC J-6 第 20 题（★★★★★★）</h3>
+<p><strong>题目</strong>：下图是某校运动会的会标，图中 $AC\parallel DE$，$BC\perp CD$，$F$ 是 $AD$ 中点，且 $\angle CDE=\angle E$。若 $AC=30$，$BC=20$，$CD=50$，$DE=55$，则图中两个阴影三角形的面积之和是 ________。<br />
+（图：四边形 $ABDC$ 中，$\triangle ABC$ 与 $\triangle ACD$ 为阴影，$\triangle BCD$ 为空白；下方有 $E$、$F$，$F$ 在 $AD$ 上，连 $EF$、$ED$。）</p>
+<p><strong>思路与点评</strong>：建系（C 为原点，BC⊥CD），用 ∠CDE=∠E 得 p=24、q=18，面积 = 10p+25q</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2025-j.html#q20">查看完整解答 →</a></p>
+<h3>真题 10｜2026 IHC S-6 第 14 题（★★★★★）</h3>
+<p><strong>题目</strong>：图中有三个等腰直角三角形：$ABC$、$BDF$、$CEF$。已知三角形 $ABD$ 面积是 18，三角形 $ACE$ 面积是 63，那么三角形 $ADE$ 的面积是 ______。</p>
+<p><strong>思路与点评</strong>：坐标设参+面积比</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2026-s.html#q14">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1167,15 +1428,19 @@ $$a^2:ab:b^2:ab$$<br />
 </ol>
 <h2>竞赛真题中的考察</h2>
 <blockquote>
-<p>本库题库尚无与本节模型完全对应的真题，下列实引均标注卷次，未标卷次的为同类题型描述，不作真题出处引用。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
 </blockquote>
+<h3>真题 1｜2024 IHC 6 培训 第 28 题（★★★）</h3>
+<p><strong>题目</strong>：四边形 ABCD 的对角线 BD 被 E、F 两点三等分，且四边形 AECF 的面积为 15 平方厘米。四边形 ABCD 的面积是______平方厘米。</p>
+<p><strong>思路与点评</strong>：四边形被一条对角线三等分，用&quot;共高 → 面积比＝底比&quot;读出中间两块各占整体的 $\frac13$——蝴蝶乘积式正是这条共高比的直接推论</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q28">查看完整解答 →</a></p>
+<h4>同类题型补充（非单题真题）</h4>
 <ul>
-<li><strong>2024 IHC 6 培训 第 28 题</strong>：四边形被一条对角线三等分，用&quot;共高 → 面积比＝底比&quot;读出中间两块各占整体的 $\frac13$——蝴蝶乘积式正是这条共高比的直接推论（★★★）</li>
 <li><strong>同类题型</strong>：梯形两条对角线交于 $O$，四块面积满足&quot;上×下＝左翅×右翅&quot;，且上下两块面积比等于两底之比的平方，给一块面积就能补全整张图（与例1 同构）（★★）</li>
 <li><strong>同类题型</strong>：只给梯形的&quot;上下面积和&quot;与&quot;两翅面积和&quot;，先反求两底之比、再还原各块面积（与例3 同构）（★★★★）</li>
 </ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1262,15 +1527,19 @@ $$\text{两面}=4(A+B+C),\quad \text{一面}=2(AB+BC+CA),\quad \text{零面}=ABC
 </ol>
 <h2>竞赛真题中的考察</h2>
 <blockquote>
-<p>本库题库尚无与本节模型完全对应的真题，下列实引均标注卷次，未标卷次的为同类题型描述，不作真题出处引用。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
 </blockquote>
+<h3>真题 1｜2024 IHC 6 培训 第 32 题（★★★★★★）</h3>
+<p><strong>题目</strong>：在一个正方体的两对侧面的中心各打通一个长方体的洞，在上下底面的中心打通一个圆柱形的洞。正方体棱长 10 厘米，侧面洞口是边长 4 厘米的正方形，上下底面洞口是直径 4 厘米的圆，则此立体图形的表面积是______平方厘米，体积是______立方厘米。（π 取 3.14）</p>
+<p><strong>思路与点评</strong>：容斥+表面积增减（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q32">查看完整解答 →</a></p>
+<h4>同类题型补充（非单题真题）</h4>
 <ul>
 <li><strong>同类题型</strong>：长方体三条棱长不等时，六面涂色后一面涂色块数为 $2(AB+BC+CA)$、两面为 $4(A+B+C)$（$A=a-2$、$B=b-2$、$C=c-2$），已知其中某一类的块数（常配“三棱长为连续整数”），反求三条棱长再补算其余三类（★★★★）</li>
 <li><strong>同类题型</strong>：两个已涂色的立体拼合后再切块，贴缝处两侧的块红面被夹在内部，必须回到贴缝那一层重新分级，用“红面总数＝六面标准答案＋贴缝增量”作检验（★★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 32 题</strong>：容斥+表面积增减（源题待核）（★★★★★★）</li>
 </ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1357,15 +1626,16 @@ $$\text{两面}=4(A+B+C),\quad \text{一面}=2(AB+BC+CA),\quad \text{零面}=ABC
 </ol>
 <h2>竞赛真题中的考察</h2>
 <blockquote>
-<p>本库题库 18 套六年级卷中未见纯粹的&quot;角度计算&quot;题，下列三条均为同类题型描述，未标卷次，不作真题出处引用。</p>
+<p>本考点在现有六年级竞赛资料中暂无单题标注的真题；以下为同类题型补充。</p>
 </blockquote>
+<h4>同类题型补充（非单题真题）</h4>
 <ul>
 <li><strong>同类题型</strong>：多边形内角和反求边数——给内角和先除以 $180^\circ$ 再加 $2$；给每个外角则用 $360^\circ$ 除，两条路要分清（★★★）</li>
 <li><strong>同类题型</strong>：多个尖角求和（五角星、凹多边形、折线）——用外角定理把分散的角逐个搬进同一个三角形，凑成 $180^\circ$（★★★★）</li>
 <li><strong>同类题型</strong>：折叠求角——先写折痕两侧对应角相等，再用&quot;平角 $180^\circ$&quot;或&quot;三角形内角和&quot;列式，最后用 $\angle 1+\angle 2=2\angle A$ 验算（★★★★★）</li>
 </ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1461,21 +1731,57 @@ $$\frac{S_{ABP}}{S_{BDP}}=\frac{AP}{PD},\qquad \frac{S_{ABP}}{S_{AEP}}=\frac{BP}
 <li><strong>面积比与周长比混用</strong>。错误做法是由面积比 $4:9$ 直接说边长比是 $4:9$；正确做法是先看有没有平行线截出的相似图形，只有这时面积比才等于对应边比的平方，$4:9$ 应对应边长比 $2:3$。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>第 32 届 WMO 第 4 题</strong>：折角（阴影）面积 = 折叠后图形减少的面积（★★★）</li>
-<li><strong>2024 IHC 6 培训 第 28 题</strong>：等底等高面积比（★★★）</li>
-<li><strong>2024 IHC 6 培训 第 21 题</strong>：比例+面积公式（正六边形）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 35 题</strong>：面积比（六角星与正六边形）（源题待核）（★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 36 题</strong>：面积比（分点连线）（源题待核）（★★★★）</li>
-<li><strong>2025 春·走美 第 10 题</strong>：等高三角形面积比＋按比例分配（★★★★★）</li>
-<li><strong>2024 IHC 6 培训 第 33 题</strong>：相似/等积（正六边形拼接）（源题待核）（★★★★★）</li>
-<li><strong>2024 IHC A-6 第 5 题</strong>：坐标法求交点 + 面积叉积（★★★★★）</li>
-<li><strong>2024 IHC A-6 第 14 题</strong>：方格分割+三角形拼补（以14cm定比例）（源题待核）（★★★★★）</li>
-<li><strong>2024 IHC D-6 第 7 题</strong>：面积比=底边比 + 梅涅劳斯定理定交点（★★★★★）</li>
-<li><strong>2024 IHC D-6 第 10 题</strong>：直角坐标定交点（证O为两线中点）+面积比=底边比（★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 春·走美 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：四个孩子分一个 450 克的蛋糕（如图所示为正方形）。小蓝、小绿、小黄、小红各切了一刀，他们把最大的一块 ACD 留给了爸爸妈妈。小绿拿了③，约 63 克；小蓝拿了④，约 27 克。如果，小红拿了①，小黄拿了②。那么，小红的蛋糕为______克，小红与小黄的蛋糕相差了______克。</p>
+<p>（图形：正方形 ABCD，对角线 AC；①＝△AEF、②＝△EBF、③＝△AFC、④＝△FBC，其中 E 在 AB 上，F 在 CE 上。）</p>
+<p><strong>思路与点评</strong>：等高三角形面积比＋按比例分配</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q10">查看完整解答 →</a></p>
+<h3>真题 2｜第 32 届 WMO 第 4 题（★★★）</h3>
+<p><strong>题目</strong>：赛龙舟是中国端午节的习俗之一……欧欧在制作过程中有一步骤是将一张等边三角形纸片向上折叠（如图），这样所得图形的面积比原来减少 $1/3$，图中阴影部分的面积是 24 平方厘米，那么原等边三角形的面积是__________平方厘米。</p>
+<p><strong>思路与点评</strong>：折角（阴影）面积 = 折叠后图形减少的面积</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-32.html#q4">查看完整解答 →</a></p>
+<h3>真题 3｜2024 IHC 6 培训 第 21 题（★★★★）</h3>
+<p><strong>题目</strong>：正六边形 ABCDEF 中，点 P 是 AB 上一点，已知 $S_{\triangle AFP}=8$，$S_{\triangle CDP}=42$。那么 $S_{\triangle EFP}=______$。</p>
+<p><strong>思路与点评</strong>：比例+面积公式（正六边形）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q21">查看完整解答 →</a></p>
+<h3>真题 4｜2024 IHC 6 培训 第 28 题（★★★）</h3>
+<p><strong>题目</strong>：四边形 ABCD 的对角线 BD 被 E、F 两点三等分，且四边形 AECF 的面积为 15 平方厘米。四边形 ABCD 的面积是______平方厘米。</p>
+<p><strong>思路与点评</strong>：等底等高面积比</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q28">查看完整解答 →</a></p>
+<h3>真题 5｜2024 IHC 6 培训 第 33 题（★★★★★）</h3>
+<p><strong>题目</strong>：已知正六边形 ABCDEF 的面积是 18 平方厘米，分别以正六边形对角线为边向外作六个大正六边形，那么阴影部分的面积是______平方厘米。</p>
+<p><strong>思路与点评</strong>：相似/等积（正六边形拼接）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q33">查看完整解答 →</a></p>
+<h3>真题 6｜2024 IHC 6 培训 第 35 题（★★★★）</h3>
+<p><strong>题目</strong>：连接正六边形的各个顶点的线段组成一个&quot;六角星&quot;（阴影部分）。若六角星的面积是 2024，则正六边形的面积是______。</p>
+<p><strong>思路与点评</strong>：面积比（六角星与正六边形）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q35">查看完整解答 →</a></p>
+<h3>真题 7｜2024 IHC 6 培训 第 36 题（★★★★）</h3>
+<p><strong>题目</strong>：△ABC 中 BD=2DA，CE=2EB，AF=2FC，那么 △ABC 的面积是阴影三角形面积的______倍。</p>
+<p><strong>思路与点评</strong>：面积比（分点连线）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-training.html#q36">查看完整解答 →</a></p>
+<h3>真题 8｜2024 IHC A-6 第 5 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，长方形 $ABCD$ 中，$E,F,H$ 分别是 $BC,CD,AB$ 的中点，$AG:GD=2:1$，$HE,EF$ 分别与 $BG,CG$ 交于 $M,N$ 两点。若三角形 $EMN$ 的面积是 9，则长方形 $ABCD$ 的面积是______。</p>
+<p><strong>思路与点评</strong>：坐标法求交点 + 面积叉积</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-a.html#q5">查看完整解答 →</a></p>
+<h3>真题 9｜2024 IHC A-6 第 14 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图是一张铠甲设计图，图中共 6 个正方形，则阴影部分的面积是______cm³。</p>
+<p><strong>思路与点评</strong>：方格分割+三角形拼补（以14cm定比例）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-a.html#q14">查看完整解答 →</a></p>
+<h3>真题 10｜2024 IHC D-6 第 7 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，$F$ 和 $G$ 是 $\triangle ABC$ 边 $BC$ 上两点，满足 $BF:FG:GC=2:2:1$，连接 $AF$、$AG$，在 $AF$ 上取点 $D$，$CD$ 与 $AG$ 相交于点 $E$，$\triangle DAB$ 与 $\triangle ACE$ 的面积分别是 324 和 243。则 $\triangle ABC$ 的面积是 ________。</p>
+<p>（图：$A$ 在上，$B$、$F$、$G$、$C$ 依次在底边上，$D$ 在 $AF$ 上，$E=CD\cap AG$。）</p>
+<p><strong>思路与点评</strong>：面积比=底边比 + 梅涅劳斯定理定交点</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q7">查看完整解答 →</a></p>
+<h3>真题 11｜2024 IHC D-6 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图，$\triangle ABC$ 的三条边满足 $AC:BC:AB=3:4:5$，$E$ 和 $D$ 是 $AC$ 和 $BC$ 上的点，$AE:EC=BD:DC=2:3$，$F$ 和 $G$ 是 $AB$ 上的点，$FG:AB=3:5$，连接 $DF$、$EG$ 相交于点 $O$，则阴影部分（四边形 $AEOF$ 与 $GBDO$）与 $\triangle ABC$ 的面积比是 ________。</p>
+<p><strong>思路与点评</strong>：直角坐标定交点（证O为两线中点）+面积比=底边比</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q10">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1543,22 +1849,62 @@ $$\frac{S_{ABP}}{S_{BDP}}=\frac{AP}{PD},\qquad \frac{S_{ABP}}{S_{AEP}}=\frac{BP}
 <li><strong>开方与单位</strong>。错：面积 $49$ 写成边长 $24.5$，或面积单位写“厘米”。对：$49=7\times7$，单位是平方厘米。</li>
 </ol>
 <h2>竞赛真题中的考察</h2>
-<ul>
-<li><strong>第 28 届 WMO 第 11 题</strong>：半圆面积减两个空白三角形（并用弓形+正方形互检）（★★★★）</li>
-<li><strong>2024 IHC D-6 第 16 题</strong>：扫过面积=周长×2r+角上扇形拼成整圆（★★★★）</li>
-<li><strong>2024 IHC D-6 第 25 题</strong>：连对角线分三块，两个直角三角形和50，证△ACE面积恒为50（★★★★）</li>
-<li><strong>2025 思维能力测评 第 5 题</strong>：容斥/割补（花瓣+月牙）（源题待核）（★★★★）</li>
-<li><strong>2025 思维能力测评 第 13 题</strong>：对称性 + 透镜面积（4花瓣=4π−8）（★★★★）</li>
-<li><strong>2025 春·走美 第 5 题</strong>：等积变换＋分类枚举（凑完全平方面积）（★★★★★）</li>
-<li><strong>2024 IHC A-6 第 14 题</strong>：方格分割+三角形拼补（以14cm定比例）（源题待核）（★★★★★）</li>
-<li><strong>2024 IHC C-6 第 8 题</strong>：设 AC=AB=a、DE=DF=e 建坐标求交点G，列 GC、GE 方程解 a,e，再用梯形面积（★★★★★）</li>
-<li><strong>2024.1 世少赛 第 10 题</strong>：两片月牙面积之和=直角三角形面积=100；两条90°弓形=2(25π-50)=50π-100；合计50π（源题待核）（★★★★★）</li>
-<li><strong>第 30 届 WMO 第 8 题</strong>：割补 + 整体代换：两眼睛合为一整小圆，π 抵消（★★★★★★）</li>
-<li><strong>2025 IHC J-6 第 15 题</strong>：坐标/对称性求阴影四边形，得阴影 = 正八边形的 1/4（★★★★★★）</li>
-<li><strong>2025 IHC J-6 第 20 题</strong>：建系（C 为原点，BC⊥CD），用 ∠CDE=∠E 得 p=24、q=18，面积 = 10p+25q（★★★★★★）</li>
-</ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>下列真题按原卷顺序排列；题面照录自 <code>exam/answers/</code>，点击「查看完整解答」可直达对应题目。</p>
+</blockquote>
+<h3>真题 1｜2025 春·走美 第 5 题（★★★★★）</h3>
+<p><strong>题目</strong>：七巧板是一种智力游戏，是由七块板组成的。由于等积变换，所以这七块板可拼成许多图形（千种以上），如图所示。如果七块板组成的正方形边长是 4，那么除此之外，用这些七巧板还可以拼出的正方形边长可能有______种情况。</p>
+<p><strong>思路与点评</strong>：等积变换＋分类枚举（凑完全平方面积）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/2025s-zoumei.html#q5">查看完整解答 →</a></p>
+<h3>真题 2｜第 28 届 WMO 第 11 题（★★★★）</h3>
+<p><strong>题目</strong>：在圆上，$BC$ 是直径，长 20 厘米，$ABDC$ 是一个正方形，那么阴影部分的面积是 ____ 平方厘米。（$\pi$ 取 3.14）</p>
+<p>（图中 $O$ 为圆心，$BC$ 为水平直径、$AD$ 为竖直直径；$P$、$Q$ 分别是 $AB$、$AC$ 的中点，连接 $PO$、$QO$，两个白色三角形为 $\triangle PBO$、$\triangle QCO$，其余位于上半圆内的部分为阴影。）</p>
+<p><strong>思路与点评</strong>：半圆面积减两个空白三角形（并用弓形+正方形互检）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-28.html#q11">查看完整解答 →</a></p>
+<h3>真题 3｜第 30 届 WMO 第 8 题（★★★★★★）</h3>
+<p><strong>题目</strong>：小泉设计了一款机器人，下图是这款机器人的某种表情图片。这个表情里面包含了很多数学图形：有四个小正方形，一个大正方形，两个小圆，一个大圆，一个三角形。若小正方形的边长为 1，大、小各圆都过其所在正方形 4 条边的中点，那么图中阴影部分的总面积是 ________。</p>
+<p><strong>思路与点评</strong>：割补 + 整体代换：两眼睛合为一整小圆，π 抵消</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/wmo-30.html#q8">查看完整解答 →</a></p>
+<h3>真题 4｜2024 IHC A-6 第 14 题（★★★★★）</h3>
+<p><strong>题目</strong>：如图是一张铠甲设计图，图中共 6 个正方形，则阴影部分的面积是______cm³。</p>
+<p><strong>思路与点评</strong>：方格分割+三角形拼补（以14cm定比例）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-a.html#q14">查看完整解答 →</a></p>
+<h3>真题 5｜2024 IHC C-6 第 8 题（★★★★★）</h3>
+<p><strong>题目</strong>：将两个等腰直角三角形纸片放置如下图，顶点 $B$，$F$ 都在 $AD$ 上，且 $B$ 是 $AD$ 的中点。若 $GC=9$，$GE=11$，则四边形 $ACED$ 的面积是______。</p>
+<p><strong>思路与点评</strong>：设 AC=AB=a、DE=DF=e 建坐标求交点G，列 GC、GE 方程解 a,e，再用梯形面积</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-c.html#q8">查看完整解答 →</a></p>
+<h3>真题 6｜2024 IHC D-6 第 16 题（★★★★）</h3>
+<p><strong>题目</strong>：如下图所示，已知平行四边形周长是 2024 厘米，一个半径为 1 厘米的圆沿着平行四边形四边外侧滚动一周。那么圆滚动扫过的面积是 ________ 平方厘米。（$\pi$ 取 3）</p>
+<p><strong>思路与点评</strong>：扫过面积=周长×2r+角上扇形拼成整圆</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q16">查看完整解答 →</a></p>
+<h3>真题 7｜2024 IHC D-6 第 25 题（★★★★）</h3>
+<p><strong>题目</strong>：如图，五边形 $ABCDE$ 的三条边 $AE$、$CB$、$CD$ 的长均为 10 厘米，$AB$ 与 $DE$ 的长度之和也是 10。如果 $\angle ABC=\angle CDE=90^\circ$，则五边形 $ABCDE$ 的面积是 ________ 平方厘米。</p>
+<p><strong>思路与点评</strong>：连对角线分三块，两个直角三角形和50，证△ACE面积恒为50</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2024-d.html#q25">查看完整解答 →</a></p>
+<h3>真题 8｜2024.1 世少赛 第 10 题（★★★★★）</h3>
+<p><strong>题目</strong>：图中阴影部分的面积是 ________ 平方厘米。（图中圆上标注&quot;20 厘米&quot;；圆周上一条水平直径 $AB$，从 $A$、$B$ 向圆的最低点 $P$ 引两条弦，$P$ 处标有直角符号；圆外上方左右各有一片由圆弧围成的&quot;月牙&quot;，圆内下方两条弦与圆弧之间各有一条弓形，均为阴影。）</p>
+<p><strong>思路与点评</strong>：两片月牙面积之和=直角三角形面积=100；两条90°弓形=2(25π-50)=50π-100；合计50π（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2024-01.html#q10">查看完整解答 →</a></p>
+<h3>真题 9｜2025 IHC J-6 第 15 题（★★★★★★）</h3>
+<p><strong>题目</strong>：如图，正八边形的面积为 100，那么阴影部分的面积为 ________。<br />
+（图：正八边形，顶点在最上方；连出&quot;左、右两个顶点的水平弦&quot;以及两条斜线，阴影是一个以上顶点为顶点的四边形。）</p>
+<p><strong>思路与点评</strong>：坐标/对称性求阴影四边形，得阴影 = 正八边形的 1/4</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2025-j.html#q15">查看完整解答 →</a></p>
+<h3>真题 10｜2025 IHC J-6 第 20 题（★★★★★★）</h3>
+<p><strong>题目</strong>：下图是某校运动会的会标，图中 $AC\parallel DE$，$BC\perp CD$，$F$ 是 $AD$ 中点，且 $\angle CDE=\angle E$。若 $AC=30$，$BC=20$，$CD=50$，$DE=55$，则图中两个阴影三角形的面积之和是 ________。<br />
+（图：四边形 $ABDC$ 中，$\triangle ABC$ 与 $\triangle ACD$ 为阴影，$\triangle BCD$ 为空白；下方有 $E$、$F$，$F$ 在 $AD$ 上，连 $EF$、$ED$。）</p>
+<p><strong>思路与点评</strong>：建系（C 为原点，BC⊥CD），用 ∠CDE=∠E 得 p=24、q=18，面积 = 10p+25q</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/ihc-2025-j.html#q20">查看完整解答 →</a></p>
+<h3>真题 11｜2025 思维能力测评 第 5 题（★★★★）</h3>
+<p><strong>题目</strong>：一个半径为 5 米的圆形花坛，花坛内有 4 个大小相同的小圆形装饰区域，小圆形相互交错，形成如图图案，则图中涂色部分的面积为 ______ 平方米。</p>
+<p><strong>思路与点评</strong>：容斥/割补（花瓣+月牙）（源题待核）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2025.html#q5">查看完整解答 →</a></p>
+<h3>真题 12｜2025 思维能力测评 第 13 题（★★★★）</h3>
+<p><strong>题目</strong>：正方形 $ABCD$ 中，$AC=4$，分别以 $A$、$B$、$C$、$D$ 为圆心、2 为半径画弧，得到如图所示图形，求涂色部分的面积。（$\pi$ 取 3.14）</p>
+<p><strong>思路与点评</strong>：对称性 + 透镜面积（4花瓣=4π−8）</p>
+<p><strong>解答</strong>：<a href="https://guobailin.github.io/Mathmatics/exam/shishaosai-2025.html#q13">查看完整解答 →</a></p>
+<blockquote>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1638,15 +1984,16 @@ $S_1=\frac12a_1b_1\sin\theta_1,\qquad S_2=\frac12a_2b_2\sin\theta_2.$<br />
 </ol>
 <h2>竞赛真题中的考察</h2>
 <blockquote>
-<p>本库题库暂未收录该模型的真题，以下为同类题型的典型考法（不标卷次，不作真题出处引用）。</p>
+<p>本考点在现有六年级竞赛资料中暂无单题标注的真题；以下为同类题型补充。</p>
 </blockquote>
+<h4>同类题型补充（非单题真题）</h4>
 <ul>
 <li><strong>同类题型</strong>：小三角形&quot;咬&quot;在大三角形的一个角上，两条夹边分别落在对方的夹边上，用&quot;面积比＝夹边乘积比&quot;直接求阴影（与例1 同构）（★★）</li>
 <li><strong>同类题型</strong>：平行四边形相邻角、或两条相交直线给出互补角，把一个角的一边反向延长后套同一条乘积式（与例2 同构）（★★★）</li>
 <li><strong>同类题型</strong>：先由一大块面积与一条夹边之比求出小三角形，再逆用乘积式反求另一条夹边（与例3 同构）（★★★★）</li>
 </ul>
 <blockquote>
-<p>完整题目与解答见仓库 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
+<p>题目与解答均来自 <code>exam/answers/</code> 对应试卷文件；跨卷汇总见 <code>exam/SUMMARY.md</code>。</p>
 </blockquote>
 <!-- card:auto -->
 <h2>速查卡</h2>
@@ -1705,11 +2052,36 @@ $$V=17\times 8=136\ (\text{立方厘米}).$$</p>
 </div><div class="answer">答案：<p>$x=4$，$y=2$，体积是 $136$ 立方厘米</p>
 </div></div>
 <div class="example"><h3>三视图求体积 · 例2：俯视图缺两格时的最多与最少（★★★）</h3><div class="analysis"><p>第一步，为什么先画&quot;上界表&quot;。每格的高度既不能超过所在列高 $c_j$，也不能超过所在排高 $r_i$，所以先算 $\min(c_j,r_i)$：</p>
-<p>| | 左列 $c=3$ | 中列 $c=2$ | 右列 $c=2$ |<br />
-|---|---|---|---|<br />
-| 前排 $r=2$ | 2 | 2 | 2 |<br />
-| 中排 $r=3$ | 3 | 2 | 空 |<br />
-| 后排 $r=2$ | 2 | 空 | 2 |</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>左列 $c=3$</th>
+<th>中列 $c=2$</th>
+<th>右列 $c=2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前排 $r=2$</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>中排 $r=3$</td>
+<td>3</td>
+<td>2</td>
+<td>空</td>
+</tr>
+<tr>
+<td>后排 $r=2$</td>
+<td>2</td>
+<td>空</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
 <p>第二步，求最多。每格都顶到上界，总和<br />
 $$N_{\max}=2+2+2+3+2+2+2=15.$$<br />
 验算：列高为 $\max(2,3,2)=3$、$\max(2,2)=2$、$\max(2,2)=2$；排高为前排 $\max(2,2,2)=2$、中排 $\max(3,2)=3$、后排 $\max(2,2)=2$，全部符合。所以 $15$ 个真能搭出来。</p>
@@ -1738,11 +2110,36 @@ $$16\times 3-8\times 3+8=48-24+8=32\ (\text{个}),$$<br />
 </div><div class="answer">答案：<p>剩余部分的体积是 $32$ 立方厘米</p>
 </div></div>
 <div class="example"><h3>三视图求体积 · 例4：三视图不变时体积的所有可能值（★★★★★）</h3><div class="analysis"><p>第一步，为什么先求上界。设第 $i$ 排、第 $j$ 列的高度为 $h_{ij}$，它同时受 $c_j$ 与 $r_i$ 限制，故 $h_{ij}\le\min(c_j,r_i)$：</p>
-<p>| | 左列 $c=3$ | 中列 $c=2$ | 右列 $c=2$ |<br />
-|---|---|---|---|<br />
-| 前排 $r=2$ | 2 | 2 | 2 |<br />
-| 中排 $r=3$ | 3 | 2 | 2 |<br />
-| 后排 $r=1$ | 1 | 1 | 1 |</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>左列 $c=3$</th>
+<th>中列 $c=2$</th>
+<th>右列 $c=2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前排 $r=2$</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>中排 $r=3$</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>后排 $r=1$</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
 <p>把表填满得 $2+2+2+3+2+2+1+1+1=16$，而且这张表本身就满足列高 $3,2,2$ 与排高 $2,3,1$，所以 $16$ 一定搭得出，最大值是 $16$。</p>
 <p>第二步，为什么第 $1$ 列的高 $3$ 被&quot;逼&quot;在中排。前排的排高是 $2$，后排是 $1$，这两排都不许出现 $3$ 层，否则左视图就会变高；所以第 $1$ 列那个 $3$ 只能放在中排左列，即 $h_{21}=3$，这一步同时把中排的排高 $3$ 满足了。</p>
 <p>第三步，求下界。先铺底 $9$ 个。第 $1$ 列抬到 $3$，加 $2$；第 $2$ 列要出现 $2$，加 $1$；第 $3$ 列要出现 $2$，加 $1$。三列是不同格子，抬升无法合并；但前排还要求出现 $2$，可以让第 $2$ 列那个 $2$ 就放在前排中列，顺带满足，不额外加。于是<br />
@@ -2348,13 +2745,48 @@ $$225-x^2-8x-16=169-x^2\ \Longrightarrow\ 209-8x=169\ \Longrightarrow\ x=5.$$</p
 <p>边界上，两条直角边分别贡献 $a$、$b$ 个格点，斜边贡献 $\gcd(a,b)$，所以</p>
 <p>$$a+b+\gcd(a,b)=14.$$</p>
 <p>第三步，枚举因数对。$36$ 的分解为 $1\times36$、$2\times18$、$3\times12$、$4\times9$、$6\times6$（交换顺序是同一个三角形，不必重复）：</p>
-<p>| $(a,b)$ | $a+b$ | $\gcd(a,b)$ | $a+b+\gcd$ |<br />
-|---|---|---|---|<br />
-| $(1,36)$ | $37$ | $1$ | $38$ |<br />
-| $(2,18)$ | $20$ | $2$ | $22$ |<br />
-| $(3,12)$ | $15$ | $3$ | $18$ |<br />
-| $(4,9)$ | $13$ | $1$ | $14$ |<br />
-| $(6,6)$ | $12$ | $6$ | $18$ |</p>
+<table>
+<thead>
+<tr>
+<th>$(a,b)$</th>
+<th>$a+b$</th>
+<th>$\gcd(a,b)$</th>
+<th>$a+b+\gcd$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(1,36)$</td>
+<td>$37$</td>
+<td>$1$</td>
+<td>$38$</td>
+</tr>
+<tr>
+<td>$(2,18)$</td>
+<td>$20$</td>
+<td>$2$</td>
+<td>$22$</td>
+</tr>
+<tr>
+<td>$(3,12)$</td>
+<td>$15$</td>
+<td>$3$</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>$(4,9)$</td>
+<td>$13$</td>
+<td>$1$</td>
+<td>$14$</td>
+</tr>
+<tr>
+<td>$(6,6)$</td>
+<td>$12$</td>
+<td>$6$</td>
+<td>$18$</td>
+</tr>
+</tbody>
+</table>
 <p>只有 $(4,9)$ 使 $a+b+\gcd$ 等于 $14$。所以两条直角边是 $4$ 和 $9$，$N=12$。这里的关键是：三条硬条件（$ab=36$、$a+b+\gcd=14$、$a,b$ 为正整数）把答案卡成了唯一一组，不需要再猜。</p>
 <p>第四步，验算。取 $A(0,0)$、$B(4,0)$、$C(0,9)$：$\gcd(4,0)=4$、$\gcd(4,9)=1$、$\gcd(0,9)=9$，故 $B=4+9+1=14$；$S=\frac12\times4\times9=18$；$N=18-\frac{14}{2}+1=12$，三条都对上。再逐行数点，斜边为 $x=4-\frac{4y}{9}$，每条横线只取 $0&lt;x&lt;4-\frac{4y}{9}$：</p>
 <ul>

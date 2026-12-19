@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -71,7 +75,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <li><strong>本卷特点</strong>：绝大多数题只考一个&quot;关键转化&quot;——第 5 题考割补（面积加减），第 6 题考转角 3 圈，第 8 题考&quot;自相似长宽比 $\sqrt2:1$&quot;，第 10 题考逆推，第 9 题考&quot;多拆 3&quot;。</li>
 </ul>
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：$0.\dot{2}\dot{5}=$ ________（用最简分数表示）。</p>
 <p><strong>答案</strong>：$\dfrac{25}{99}$</p>
 <p><strong>解析</strong>：</p>
@@ -91,7 +95,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：错位相减法（设 $x$，用 $10^n$ 倍&quot;对齐相减&quot;消去无限循环部分）</p>
 <p><strong>难度</strong>：★1</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：某商品今年的生产成本比去年增加了 10%，仍保持原来的销售价格，则每件产品的利润下降了 5%。那么，去年每件产品的成本在销售价格中所占的百分比约为 ________%。</p>
 <p><strong>答案</strong>：$33.3$（即约 $\dfrac13$，填 33.3）</p>
 <p><strong>解析</strong>：</p>
@@ -121,7 +125,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设数法（把成本、售价设成具体数）+ 列方程</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：只能被 1 和自身整除的大于 1 的自然数叫做质数，比如 2、3、5、7、11。如果将 118 分拆成 10 个质数之和，要求其中最大的质数尽可能大，那么，这个最大的质数为 ________。</p>
 <p><strong>答案</strong>：$97$</p>
 <p><strong>解析</strong>：</p>
@@ -143,7 +147,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：极端分析（用&quot;其余数至少多大&quot;给出上界）+ 具体构造验证</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：如图所示的骰子是非标准的，其上的点数分别为 3、3、3、3、3、6。用这样两个骰子一起投掷一次，点数之和恰好等于 9 的概率为 ________（用最简分数表示）。</p>
 <p><strong>答案</strong>：$\dfrac{5}{18}$</p>
 <p><strong>解析</strong>：</p>
@@ -166,7 +170,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：分类列举 + 乘法原理</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：如下图所示，已知两个同心圆中，大圆的半径 $R=3$，小圆的半径 $r=2$，则阴影部分的面积为 ________（圆周率用 $\pi$ 表示）。</p>
 <blockquote>
 <p>图形说明（按页面图片）：两个同心圆半径 $R=3$、$r=2$。阴影由三块拼成（两加一减）——<br />
@@ -201,7 +205,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：割补法（面积加减：整块相加再挖去空白，不重叠不遗漏）</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：如下图所示，$\angle A+\angle B+\angle C+\angle D+\angle E+\angle F+\angle G+\angle H=$ ________$^\circ$。</p>
 <blockquote>
 <p>图形说明（按页面图片）：一个 8 个尖角的星形，8 个尖角依次标为 $A、B、C、D、E、F、G、H$。图中每个尖角与&quot;隔两个尖角&quot;的尖角连线，即按 $D\to A\to F\to C\to H\to E\to B\to G\to D$ 连成一个一笔画的星形（每条边跨过 2 个尖角）。</p>
@@ -229,7 +233,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：转角法（外角法）——&quot;总拐角 = 圈数 × 360°&quot;</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：用一台天平和重 1 克、2 克、5 克、10 克的砝码各一个，可以称量不同的重量（不算 0 克）有 ________ 种。</p>
 <p><strong>答案</strong>：$18$ 种</p>
 <p><strong>解析</strong>：</p>
@@ -254,7 +258,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：分类枚举 + &quot;砝码放两边&quot;（每个砝码三种状态）的区间覆盖法</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：一张长方形纸片 $ABCD$，宽为 1，沿着它的长边折叠成两个小长方形，每个小长方形的长宽之比仍然与原来的长方形的长宽之比相等。如果以这个纸片作为侧面展开图形，围成一个圆柱，使圆柱的高等于长方形纸片的宽，那么，得到的这个圆柱的体积为 ________（圆周率用 $\pi$ 表示）。</p>
 <p><strong>答案</strong>：$\dfrac{1}{2\pi}$（体积单位，约 $0.159$）</p>
 <p><strong>解析</strong>：</p>
@@ -284,7 +288,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设未知数 + 利用&quot;自相似长宽比&quot;列方程；再用圆柱体积公式</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：将 2015 分解为若干自然数的和，使这些自然数的乘积取得最大值，则这个最大值为 ________。</p>
 <p><strong>答案</strong>：$2\times 3^{671}$</p>
 <p><strong>解析</strong>：</p>
@@ -306,7 +310,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：整数拆分（&quot;多拆 3&quot;原则）——先把&quot;大于 3 就继续拆&quot;的收益比较清楚，再按余数分类</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：我们可以将正整数和正分数按照如图所示的方式，从 1 开始，一层层地&quot;生长&quot;出来：$\dfrac11$ 是第一层；第二层是 $\dfrac21,\dfrac12$；第三层是 $\dfrac31,\dfrac23,\dfrac32,\dfrac13$。按照规律，$\dfrac{7}{20}$ 在第 ________ 层。</p>
 <p><strong>答案</strong>：第 $9$ 层</p>
 <p><strong>解析</strong>：</p>
@@ -342,7 +346,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：逆推法（辗转相减 / 欧几里得算法）</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：古希腊时代的数学家就开始研究三角形数、四边形数，…… 所谓四边形数就是以下直观形式的自然数：$\boxed{1}\ \boxed{4}\ \boxed{9}\ \boxed{16}$（图中用小圆点排成正方形，点数依次为 1、4、9、16，都是平方数）。</p>
 <p>不能被除 1 之外的正方形数整除的自然数称为<strong>无平方因子数</strong>，容易理解正方形数中只有 1 是无平方因子数，而 1，2，3 是按照从小到大的顺序排在最前面的 3 个无平方因子数。</p>
 <p>（1）按照从小到大的顺序，第 8 个无平方因子数为 ________，第 11 个无平方因子数为 ________。</p>
@@ -379,7 +383,7 @@ $1$ 不能被除 1 之外的平方数整除，所以 1 是无平方因子数；�
 <p><strong>思路/方法</strong>：枚举 + 排除法（用平方数 $4,9,16,\cdots$ 去筛）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：将自然数 1 到 16 排成 $4\times4$ 的方阵，每行每列以及对角线上数的和均相等，这样的方阵称为 4 阶幻方。南宋数学家杨辉是最早系统研究幻方的中国古代数学家。请根据已经给定的数字提供的信息，完成 3 个不同的 4 阶幻方：</p>
 <p>每个方阵已给出的数（三张图相同位置）：</p>
 <ul>

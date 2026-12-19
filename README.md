@@ -16,9 +16,12 @@
 - `CONSISTENCY_ISSUES.csv` — 一致性问题与处理记录
 - `exam/SOURCE_AUDIT.md` — 竞赛/测评资料来源审计（19份资料、497题，官方原始来源认证状态）
 - `exam/SOURCE_REGISTER.csv` — 逐份资料来源证据登记
+- `analysis/` — 本轮「小学奥数」真题区更新的模块解读（`analysis/olympiad/`）、模块审计与最终复核（`analysis/qa/`）
 - `content/` — 唯一数据源：知识点 Markdown（YAML 元数据 + 讲解 + 例题）+ `curriculum.yaml` 课程大纲
 - `templates/` — 新知识点模板
 - `tools/build.py` — 构建工具：校验覆盖矩阵 → 索引 → 打印页 → 网页版 → 小程序数据
+- `tools/enrich_exam_sections.py` — 把知识点「竞赛真题中的考察」从索引补成“题面 + 解题链接”
+- `tools/check_exam_links.py` — 校验奥数真题区题面、解题链接与真题页锚点
 - `dist/` — 构建产物（打印 HTML、网页版、小程序数据包）
 - `miniprogram/` — 微信小程序源码（数据在 `miniprogram/data/`，由构建自动同步）
 - `h5-preview/` — 小程序 H5 效果预览（近似版，`npm run dev` 启动本地预览）
@@ -30,14 +33,23 @@
 ```bash
 python3 tools/build.py          # 校验 + 全量构建
 python3 tools/build.py --check  # 只校验
+python3 tools/check_exam_links.py  # 校验真题题面、链接与锚点（需先构建）
 ```
 
 - 查询/浏览：打开 `dist/web/index.html`。首页是按「年级 → 领域 → 知识点」组织的知识地图（1–6 年级 + 奥数），支持搜索与状态筛选。
 - 奥数专题按竞赛难度编排：每个知识点含 4 道 ★4–★7 例题，讲解含模型推导、高级变形与竞赛视角；课内知识点保持 2–4 道 ★3–★5 例题。
+- 每个奥数知识点的「竞赛真题中的考察」已升级为：按原卷顺序列出题面、保留原有思路点评，并给出直达真题页对应题目的「查看完整解答」链接（117 个知识点、724 条真题引用、390 道不重复题目）。
 - 打印：打开 `dist/print/<模块>.html`，浏览器 Cmd+P 出 PDF
 - 12×18 cm 知识卡：打开 `delivery/cards/geometry-median-centroid-and-circular-permutation-12x18.html`，或直接打印同目录 PDF（3 页 = 3 张卡，按「实际大小 100%」打印）；详见 `delivery/cards/README.md`
 - 小程序：微信开发者工具导入 `miniprogram/` 目录（选测试号即可预览；命令行调用需在 工具→设置→安全设置 中开启"服务端口"）
 - H5 预览：`cd h5-preview && npm run dev`（或 `python3 tools/build_h5_preview.py` 重新生成）
+
+## 竞赛真题区维护
+
+- 真题索引的批量回填：`python3 tools/enrich_exam_sections.py`（默认只处理小学奥数板块；`--check` 只校验，`--all` 处理全站）。
+- 回填后需重新构建并校验：`python3 tools/build.py && python3 tools/check_exam_links.py`。
+- 链接规则与锚点格式见 `exam/README.md`；本轮解读与审计见 `analysis/olympiad/`。
+- `tools/build_exam_index.py` 是旧的“摘要列表”写回脚本，会覆盖手工点评和同类题型；非必要不要运行，如运行请先备份，并在之后重新执行 `tools/enrich_exam_sections.py`。
 
 ## 增补知识点
 

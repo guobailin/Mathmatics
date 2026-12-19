@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """生成竞赛真题页面：首页入口 + 真题总览 + 每套解答页。"""
 import json
+import re
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -32,6 +33,44 @@ PAPERS = [
 
 EXAM_MD = MarkdownIt("commonmark", {"html": True, "breaks": True}).enable("table")
 
+# 题目锚点：普通卷第 N 题 → qN；全国总测评第一试/第二试 → q1-N / q2-N。
+# 知识点正文的「竞赛真题中的考察」用同一套规则生成链接（见 enrich_exam_sections.py）。
+def question_anchor(heading: str):
+    """从题目标题（如 `第 3 题`、`第一试 第 3 题`、`Q31`）得到锚点 id。"""
+    h = str(heading).strip()
+    m = re.match(r"^第([一二])试 第 (\d+) 题", h)
+    if m:
+        return ("q1-" if m.group(1) == "一" else "q2-") + m.group(2)
+    m = re.match(r"^第 (\d+) 题", h)
+    if m:
+        return "q" + m.group(1)
+    m = re.match(r"^Q(\d+)$", h)
+    if m:
+        return "q" + m.group(1)
+    return None
+
+
+def anchor_for_no(qno) -> str:
+    """由 JSON 里的题号（`3`、`一试3`、`二试7`、`31`）得到锚点 id。"""
+    q = str(qno).strip()
+    if q.startswith("一试"):
+        return "q1-" + q[2:]
+    if q.startswith("二试"):
+        return "q2-" + q[2:]
+    return "q" + q.lstrip("Q")
+
+
+def add_question_anchors(html: str) -> str:
+    """把渲染后的题目 <h3> 补上 id，供知识点正文直接定位到具体题目。"""
+    def repl(m):
+        heading = m.group(1)
+        anchor = question_anchor(heading)
+        if not anchor:
+            return m.group(0)
+        return f'<h3 id="{anchor}">{heading}</h3>'
+
+    return re.sub(r"<h3>([^<]+)</h3>", repl, html)
+
 EXAM_CSS = r"""
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -42,7 +81,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -125,6 +165,7 @@ def build(web_dir: Path, answers_dir: Path, head_template: str, base_css: str) -
         if not md_path.exists():
             continue
         body = EXAM_MD.render(md_path.read_text(encoding="utf-8"))
+        body = add_question_anchors(body)
         body = body.replace('src="/assets/', 'src="../assets/')
         page = (exam_head(f"{short} · 真题解答", head_template, base_css) + nav +
                 f'<div class="exam-kicker">竞赛真题 · 六年级 · {c[name]} 题</div>' +

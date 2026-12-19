@@ -24,6 +24,27 @@
 - [真题考察总结（高频知识点 / 难度 / 思路）](SUMMARY.md)
 - 逐题解答：见 `exam/answers/` 下与试卷同名的 `.md` / `.json`
 
+## 从知识点直达某道题
+
+网页版真题页（`dist/web/exam/<slug>.html`）中每道题的 `### 第 N 题` 都有锚点：
+
+| 页面试卷 | 锚点写法 | 例子 |
+|---|---|---|
+| 普通卷 | `#qN` | `exam/2025s-zoumei.html#q4` |
+| 2022-23 全国总测评 第一试 / 第二试 | `#q1-N` / `#q2-N` | `exam/2022-2023-quanguo.html#q2-9` |
+| 考前 60 题 | `#qN` | `exam/kaoqian-60.html#q37` |
+
+知识点正文的「竞赛真题中的考察」已按此规则生成链接；重新生成/校验：
+
+```bash
+python3 tools/enrich_exam_sections.py --check
+python3 tools/enrich_exam_sections.py
+python3 tools/build.py
+python3 tools/check_exam_links.py
+```
+
+`enrich_exam_sections.py` 默认只处理小学奥数板块（117 个知识点），`--all` 才会处理全站。
+
 ## 试卷与解答
 
 | 试卷 | 题量 | 解答 |

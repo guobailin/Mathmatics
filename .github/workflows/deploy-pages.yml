@@ -35,6 +35,8 @@ jobs:
         run: python tools/build.py
       - name: Verify Markdown, cards and mini-program consistency
         run: python tools/check_consistency.py
+      - name: Verify exam question text, solution links and anchors
+        run: python tools/check_exam_links.py
       - name: Set up Chrome for card checks and PDF
         uses: browser-actions/setup-chrome@v1
         with:

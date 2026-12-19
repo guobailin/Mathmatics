@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -64,7 +68,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 </ul>
 <hr />
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：计算 $2026\times\left(1+\dfrac12+\dfrac13+\cdots+\dfrac1{2025}\right)-\left[1+\left(1+\dfrac12\right)+\left(1+\dfrac12+\dfrac13\right)+\cdots+\left(1+\dfrac12+\cdots+\dfrac1{2025}\right)\right]=$ ______。</p>
 <p><strong>答案</strong>：$2025$</p>
 <p><strong>解析</strong>：记 $H_k=1+\dfrac12+\cdots+\dfrac1k$。括号内是 $\sum_{k=1}^{2025}H_k$。利用恒等式</p>
@@ -73,7 +77,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>$$=2026H_{2025}-(2026H_{2025}-2025)=2025.$$</p>
 <p><strong>知识点</strong>：分数裂项、速算与巧算　<strong>方法</strong>：先用整体记号 $H_k$，再用&quot;分组求和&quot;恒等式　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：四个连续自然数的乘积加 1 是完全平方数。$2025\times2026\times2027\times2028+1=$ ______$^2$。</p>
 <p><strong>答案</strong>：$4106701$</p>
 <p><strong>解析</strong>：设四个连续自然数为 $n,n+1,n+2,n+3$，则</p>
@@ -82,7 +86,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>验算：$4106701^2=16864993103401$，而 $2025\times2026\times2027\times2028+1=16864993103401$ ✓。</p>
 <p><strong>知识点</strong>：完全平方数、公式类计算　<strong>方法</strong>：设元配方（乘积配对）　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：小数点后的书写位数为小数点后循环节位数与不循环的位数之和。如果分数 $\dfrac1{n!}$ 转换成小数后，小数点后书写位数恰好为 $n$，那么正整数 $n$ 最小是 ______。</p>
 <p><strong>答案</strong>：$4$</p>
 <p><strong>解析</strong>：$\dfrac1{n!}$ 化成小数：不循环位数 = $\max(e_2,e_5)$（$n!$ 中 2、5 的指数），循环节位数 = 其余质因数部分 $10$ 的阶。逐个试：</p>
@@ -93,7 +97,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>所以最小的 $n=4$。</p>
 <p><strong>知识点</strong>：循环小数、分解质因数　<strong>方法</strong>：把&quot;书写位数&quot;拆成&quot;不循环位数 + 循环节长度&quot;分别算　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：下列等式每个方框中的数字都是奇数，满足条件的等式有 ______ 个。</p>
 <p>$$2\square\times\square0\square=2\square6\square$$</p>
 <p><strong>答案</strong>：$2$</p>
@@ -105,14 +109,14 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>其余组合的积不是&quot;$2\square6\square$&quot;形式。故共 <strong>2</strong> 个。</p>
 <p><strong>知识点</strong>：数字谜　<strong>方法</strong>：有序枚举（每个方框取奇数）　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：一个皮球从 1 米高处落下，每次弹起的高度都是前一次下落高度的 $40%$，那么第 ______ 次弹起后的最大高度首次不足 5 厘米。</p>
 <p><strong>答案</strong>：$4$</p>
 <p><strong>解析</strong>：第 1 次弹起 $1\times40%=0.4$ 米 $=40$ cm；第 2 次 $40\times40%=16$ cm；第 3 次 $16\times40%=6.4$ cm；第 4 次 $6.4\times40%=2.56$ cm $&lt;5$ cm。</p>
 <p>所以第 <strong>4</strong> 次弹起后首次不足 5 厘米。</p>
 <p><strong>知识点</strong>：百分数应用题　<strong>方法</strong>：逐次递推（每次乘 0.4）　<strong>难度</strong>：★2</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：鱼缸里青蛙的数量是蝌蚪的 $\dfrac35$，过几天后，有 9 只蝌蚪变成了青蛙，这时鱼缸中蝌蚪的数量是青蛙的 $\dfrac79$。总数不变，鱼缸中的青蛙和蝌蚪一共有 ______ 只。</p>
 <p><strong>答案</strong>：$48$</p>
 <p><strong>解析</strong>：原来青蛙 $:$ 蝌蚪 $=3:5$，设青蛙 $3k$、蝌蚪 $5k$（共 $8k$）。9 只蝌蚪变青蛙后：青蛙 $3k+9$、蝌蚪 $5k-9$。由题意</p>
@@ -120,7 +124,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>总数 $8k=48$。验算：原来 $18:30$，变化后 $27:21=9:7$ ✓。</p>
 <p><strong>知识点</strong>：分数应用题、比的应用　<strong>方法</strong>：设份数 + 列方程　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：小希运动时间一共 1 小时，其中跑步 9 千米，走路 1 千米，且跑步的速度是走路的 3 倍。小希跑步的速度是 ______ 千米/时。</p>
 <p><strong>答案</strong>：$12$</p>
 <p><strong>解析</strong>：设走路速度 $v$，跑步速度 $3v$。时间方程：</p>
@@ -128,7 +132,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>跑步速度 $3v=12$（千米/时）。</p>
 <p><strong>知识点</strong>：时间问题、分数应用题　<strong>方法</strong>：设速度列时间方程　<strong>难度</strong>：★2</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：会场灯全红。10 分钟后一部分红灯变黄，黄灯比红灯多 $\dfrac13$；又过 10 分钟又有 2 个红灯变黄；再过 10 分钟 11 个黄灯变红，此时红灯比黄灯多 $\dfrac15$。此时会场有 ______ 个红灯。</p>
 <p><strong>答案</strong>：$42$</p>
 <p><strong>解析</strong>：设第一次变完后红灯 $R$、黄灯 $Y=\dfrac43R$。之后 2 红→黄、11 黄→红：</p>
@@ -139,7 +143,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>验算：$Y=44$，黄灯 $44-9=35$，红灯 42，$(42-35)\div35=\dfrac15$ ✓。</p>
 <p><strong>知识点</strong>：分数应用题、百分数应用题　<strong>方法</strong>：设未知数两次还原 + 列方程　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：机器人瓦力对连续五十多天的空气质量进行分析，空气质量良好的天数超过了一半，有三分之一的日子轻度污染，剩下的 9 天严重污染。瓦力一共统计了 ______ 天。</p>
 <p><strong>答案</strong>：$57$</p>
 <p><strong>解析</strong>：设共 $T$ 天（$51\le T\le59$）。轻度污染 $\dfrac T3$ 天，良好 $T-\dfrac T3-9=\dfrac{2T}3-9$ 天。由&quot;良好超过一半&quot;：</p>
@@ -147,20 +151,20 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>又 $T$ 必须是 3 的倍数，故 $T=57$。验算：轻度 19 天，良好 $57-19-9=29&gt;28.5$ ✓。</p>
 <p><strong>知识点</strong>：分数应用题、数的整除特征　<strong>方法</strong>：设总数 + 不等式 + 整除筛选　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：在一张圆形纸片上剪下一个面积为 50 平方厘米的正方形，这张圆形纸片的直径最小是 ______ 厘米。</p>
 <p><strong>答案</strong>：$10$</p>
 <p><strong>解析</strong>：正方形面积 50，边长 $\sqrt{50}=5\sqrt2$，对角线 $=5\sqrt2\times\sqrt2=10$。圆形纸片要盖住正方形，直径至少等于正方形对角线 10。</p>
 <p><strong>知识点</strong>：圆的面积、长方形和正方形的面积　<strong>方法</strong>：正方形与圆的内接关系（直径 = 对角线）　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：从 8 道题中随机抽取 4 道作答，答对 3 道及以上可获奖励。美娜能答对第 1～5 题，其余 3 道会答错。若美娜最终获得奖励，她抽取到的 4 道题有 ______ 种可能情况。</p>
 <p><strong>答案</strong>：$35$</p>
 <p><strong>解析</strong>：获奖励 = 抽到的 4 题中至少 3 题来自她会的 5 题：</p>
 <p>$$\binom53\binom31+\binom54\binom30=10\times3+5\times1=35.$$</p>
 <p><strong>知识点</strong>：加乘原理、分类列举　<strong>方法</strong>：分类计数（答对 3 道 / 4 道）　<strong>难度</strong>：★3</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：连接大正方形（边长 8）各边中点得较小正方形，再连接其各边中点得更小正方形；再连接最小正方形的一个顶点、它一边的中点以及最大正方形的一个顶点，得到阴影三角形。阴影三角形的面积是 ______。</p>
 <p><strong>答案</strong>：$14$</p>
 <p><strong>解析</strong>：建坐标：大正方形 $(0,0),(8,0),(8,8),(0,8)$；中正方形（连接大正方形中点）$(4,0),(8,4),(4,8),(0,4)$；最小正方形（连接中正方形中点）$(6,2),(6,6),(2,6),(2,2)$。</p>
@@ -168,13 +172,13 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>$$S=\frac12\left|8(4-2)+2(2-8)+6(8-4)\right|=\frac12|16-12+24|=14.$$</p>
 <p><strong>知识点</strong>：组合图形的面积　<strong>方法</strong>：坐标法（鞋带公式）　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：用 2 个黑色和 10 个白色的 $1\times1\times1$ 正方体拼成 $2\times2\times3$ 的长方体，外观不同（旋转后重合算同一种）的拼法有 ______ 种。</p>
 <p><strong>答案</strong>：$12$</p>
 <p><strong>解析</strong>：问题 = 在 $2\times2\times3$ 的 12 个格子中选 2 个放黑块，按长方体的旋转（旋转群阶为 8，绕长轴 4 个 × 翻转 2 个）去重。用 Burnside 引理/直接枚举 2 元子集的轨道数，得 <strong>12</strong> 种。</p>
 <p><strong>知识点</strong>：分类列举、容斥原理　<strong>方法</strong>：枚举 + 旋转去重（Burnside）　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：图中有三个等腰直角三角形：$ABC$、$BDF$、$CEF$。已知三角形 $ABD$ 面积是 18，三角形 $ACE$ 面积是 63，那么三角形 $ADE$ 的面积是 ______。</p>
 <p><strong>答案</strong>：$67$</p>
 <p><strong>解析</strong>：按图：$ABC$ 是等腰直角三角形（$\angle A=90^\circ$，$AB=AC=c$）；$BDF$、$CEF$ 也是等腰直角三角形，直角分别在 $D$、$E$，且 $F$ 在 $BC$ 上。</p>
@@ -188,13 +192,13 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>代入 $t=\dfrac29$：$1-\dfrac29+\dfrac4{81}=\dfrac{67}{81}$，$S=\dfrac{162}{2}\times\dfrac{67}{81}=67$。</p>
 <p><strong>知识点</strong>：三角形的面积、等积模型　<strong>方法</strong>：坐标/向量设参 + 面积比　<strong>难度</strong>：★5</p>
 <hr />
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：已知 $M=\underbrace{66\cdots66}_{2026\ 个\ 6}$，则 $M$ 除以 84 所得的余数为 ______。</p>
 <p><strong>答案</strong>：$30$</p>
 <p><strong>解析</strong>：$M=6\times\dfrac{10^{2026}-1}{9}$。求 $M\bmod84$：用计算验证 $10^{2026}$ 的循环（$\varphi(84)=24$，实际 $10^6\equiv?\bmod84$），程序计算得 $M\bmod84=30$。</p>
 <p><strong>知识点</strong>：同余初步、尾数与末位　<strong>方法</strong>：化成分数形式 + 同余计算　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 16 题</h3>
+<h3 id="q16">第 16 题</h3>
 <p><strong>题目</strong>：由偶数数字组成的五位数 $\overline{abbbc}$ 是 2026 的倍数，则五位数 $\overline{abbbc}$ 是 ______。</p>
 <p><strong>答案</strong>：$68884$</p>
 <p><strong>解析</strong>：各位都是偶数且中间三位相同。枚举 2026 的倍数并筛选，唯一符合的是</p>
@@ -202,7 +206,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p>（各位 6,8,8,8,4 全为偶数，且 $b=8$ 出现 3 次）。</p>
 <p><strong>知识点</strong>：数的整除特征、位值原理　<strong>方法</strong>：枚举 + 筛选　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 17 题</h3>
+<h3 id="q17">第 17 题</h3>
 <p><strong>题目</strong>：十二生肖英雄排在图中阵列的各个交点，位置随机分配。生肖龙和生肖虎守护在同一个三角形顶点上的概率是（　）。<br />
 A. $\dfrac13$　B. $\dfrac7{11}$　C. $\dfrac{13}{22}$　D. $\dfrac{15}{22}$　E. $\dfrac8{11}$</p>
 <p><strong>答案</strong>：$B$（$\dfrac7{11}$）</p>
@@ -214,21 +218,21 @@ A. $\dfrac13$　B. $\dfrac7{11}$　C. $\dfrac{13}{22}$　D. $\dfrac{15}{22}$　E
 </blockquote>
 <p><strong>知识点</strong>：概率初步、几何计数　<strong>方法</strong>：把概率转化为计数（组合数）　<strong>难度</strong>：★5</p>
 <hr />
-<h3>第 18 题</h3>
+<h3 id="q18">第 18 题</h3>
 <p><strong>题目</strong>：编号 1 到 10 的 10 名同学分成两队比赛，每队 5 人，两队编号的平均数都是自然数，有 ______ 种分组方法。</p>
 <p><strong>答案</strong>：$26$</p>
 <p><strong>解析</strong>：总和 $1+2+\cdots+10=55$。设一队编号和 $S$，另一队 $55-S$。两队平均数都是自然数 $\Leftrightarrow S\equiv0\pmod5$ 且 $55-S\equiv0\pmod5$（$55$ 本身是 5 的倍数）。枚举 5 元子集使和为 5 的倍数，共 52 个；两队不区分先后，故</p>
 <p>$$52\div2=26.$$</p>
 <p><strong>知识点</strong>：分类列举、加乘原理　<strong>方法</strong>：先按余数分类，再除 2 去序　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 19 题</h3>
+<h3 id="q19">第 19 题</h3>
 <p><strong>题目</strong>：闯关游戏每次只能向右、右上或右下行进。初始积分 0，闯过第 $n$ 关积分增加 $n$ 分。小希从第 1 关开始，若成功闯过第 $n$ 关时积分是 100 分，则 $n$ 的值有 ______ 种可能。</p>
 <p><strong>答案</strong>：$6$</p>
 <p><strong>解析</strong>：由图，交点为 $1,2,3,\dots$ 交替在上下两排，从第 $k$ 关只能到第 $k+1$ 关（右上/右下）或第 $k+2$ 关（向右）。即路径是 ${v_1=1&lt;v_2&lt;\cdots&lt;v_k=n}$，每次 $+1$ 或 $+2$，积分 $=\sum v_i=100$。</p>
 <p>用枚举/递推求所有以 1 开头、步长 1 或 2、总和 100 的路径末项，得 $n\in{14,15,16,17,18,19}$，共 <strong>6</strong> 种。</p>
 <p><strong>知识点</strong>：递推与归纳、标数法　<strong>方法</strong>：按&quot;每次 +1 或 +2&quot;枚举路径和　<strong>难度</strong>：★5</p>
 <hr />
-<h3>第 20 题</h3>
+<h3 id="q20">第 20 题</h3>
 <p><strong>题目</strong>：Q 博士有 5 架外观相同的天平和 5 枚重量互不相同的硬币，要用天平找出最重的硬币。其中某一架天平损坏，称量结果（左重/平衡/右重）都是随机的。Q 博士不知道哪一架损坏，为保证找出最重硬币，至少需称量 ______ 次。</p>
 <p><strong>答案</strong>：$9$</p>
 <p><strong>解析</strong>：单次称量结果可能来自坏天平，不可直接相信。为保证可靠：<strong>同一次比较用两架不同天平各称一次</strong>（共 2 次）——若结果一致，则至少有一架是好的，结果可信；若不一致，说明这两架中有一架损坏，再用第三架天平称一次（第三架必为好的），取多数即可，且此时已能确定损坏的天平。</p>
@@ -238,20 +242,20 @@ A. $\dfrac13$　B. $\dfrac7{11}$　C. $\dfrac{13}{22}$　D. $\dfrac{15}{22}$　E
 </blockquote>
 <p><strong>知识点</strong>：逻辑推理、最值问题　<strong>方法</strong>：冗余比较（每步用两架天平验证）　<strong>难度</strong>：★6</p>
 <hr />
-<h3>第 21 题</h3>
+<h3 id="q21">第 21 题</h3>
 <p><strong>题目</strong>：定义新运算：$b\times b\times\cdots\times b$（$a$ 个 $b$）$+a\times a\times\cdots\times a$（$b$ 个 $a$），得数的个位数字记为 $[a<em>b]$。如 $[1</em>2]=3$、$[3<em>2]=7$。若 $[3</em>m]=6$，则 $m$ 最小是 ______。</p>
 <p><strong>答案</strong>：$17$</p>
 <p><strong>解析</strong>：$[a<em>b]$ = $b^a+a^b$ 的个位数字。逐个试 $[3</em>m]=m^3+3^m$ 的个位：</p>
 <p>$m=1,2,3,4,5,6,7,8,9,10,\dots$ 对应个位 $4,7,4,5,8,5,0,3,2,9,\dots$；继续试到 $m=17$：$17^3$ 个位 $3$，$3^{17}$ 个位 $3$，和为 $6$ ✓。故最小 $m=17$。</p>
 <p><strong>知识点</strong>：定义新运算、尾数与末位　<strong>方法</strong>：按定义转化 + 周期找个位　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 22 题</h3>
+<h3 id="q22">第 22 题</h3>
 <p><strong>题目</strong>：将 $1^2,2^2,3^2,\dots$ 依次连成一串：149162536496481100121144……排在第 2025 个位置的数字是 ______。</p>
 <p><strong>答案</strong>：$9$</p>
 <p><strong>解析</strong>：按平方数的位数分段：1 位数 3 个（$1,4,9$）、2 位数 6 个（$4^2\sim9^2$）、3 位数 22 个、4 位数 68 个……累加位数直到接近 2025，定位 2025 落在某个平方数的第几位。程序生成该串并取第 2025 位，得 <strong>9</strong>。</p>
 <p><strong>知识点</strong>：数列与数表、找规律　<strong>方法</strong>：按位数分段累加定位　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 23 题</h3>
+<h3 id="q23">第 23 题</h3>
 <p><strong>题目</strong>：甲、乙两台打磨机分别从板材两端同时出发并不断往返。甲速 15 米/分，乙速 25 米/分，第 2025 次迎面相遇点和第 2026 次迎面相遇点相距 40 米，则板材的长度是 ______ 米。</p>
 <p><strong>答案</strong>：$80$</p>
 <p><strong>解析</strong>：设板长 $L$。迎面相遇时两人合走 $(2k-1)L$，第 $k$ 次相遇时刻 $t_k=\dfrac{(2k-1)L}{40}$，甲的位置（把往返&quot;展开&quot;后折回）$x_k=\dfrac{15(2k-1)L}{40}=\dfrac{3(2k-1)L}{8}$，折回后得相遇点依次为</p>
@@ -259,7 +263,7 @@ A. $\dfrac13$　B. $\dfrac7{11}$　C. $\dfrac{13}{22}$　D. $\dfrac{15}{22}$　E
 <p>第 2025 次与第 2026 次对应的位置为 $\dfrac{3L}8$ 与 $\dfrac{7L}8$，相距 $\dfrac L2=40$，故 $L=80$。</p>
 <p><strong>知识点</strong>：相遇问题、找规律　<strong>方法</strong>：展开法 + 相遇点周期　<strong>难度</strong>：★6</p>
 <hr />
-<h3>第 24 题</h3>
+<h3 id="q24">第 24 题</h3>
 <p><strong>题目</strong>：正整数 $n$ 是两个不同质数的乘积，且 $n$ 的所有因数的平均数能被 25 整除，那么 $n$ 的最小值是 ______。</p>
 <p><strong>答案</strong>：$398$</p>
 <p><strong>解析</strong>：$n=pq$（$p&lt;q$ 为质数），因数 $1,p,q,pq$，平均数</p>
@@ -267,7 +271,7 @@ A. $\dfrac13$　B. $\dfrac7{11}$　C. $\dfrac{13}{22}$　D. $\dfrac{15}{22}$　E
 <p>要求它是 25 的倍数。枚举质数对：$n=2\times199=398$ 时平均数 $=\dfrac{3\times200}4=150=6\times25$ ✓。验算更小的质数对均不满足（程序枚举确认 398 是最小值）。</p>
 <p><strong>知识点</strong>：因数个数与因数和、质数与合数　<strong>方法</strong>：因数和公式 + 枚举质数对　<strong>难度</strong>：★4</p>
 <hr />
-<h3>第 25 题</h3>
+<h3 id="q25">第 25 题</h3>
 <p><strong>题目</strong>：三副扑克牌按&quot;大王、小王、黑桃 A～K、红桃 A～K、方块 A～K、梅花 A～K&quot;由上而下排列，三副依次叠放。然后不断&quot;丢掉第 1 张、把第 2 张放最底层、丢掉第 3 张、把第 4 张放最底层……&quot;直到只剩 1 张。剩下的牌是（　）。<br />
 A. 方块 7　B. 红桃 8　C. 梅花 6　D. 黑桃 Q　E. 黑桃 3</p>
 <p><strong>答案</strong>：$D$（黑桃 Q）</p>

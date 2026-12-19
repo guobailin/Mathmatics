@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -66,7 +70,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 </ul>
 <hr />
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：计算：20242025×20252026－20242024×20252025＝______。</p>
 <p><strong>答案</strong>：40494050</p>
 <p><strong>解析</strong>：<br />
@@ -78,7 +82,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：换元法（整体代换：把相邻大数写成 a、a－1、b、b＋1）</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：从 1~20 中，任意选出 2 个不同的数，使它们的乘积为偶数的情况共有______种。</p>
 <p><strong>答案</strong>：145</p>
 <p><strong>解析</strong>：<br />
@@ -91,7 +95,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：正难则反（补集法）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：在某次运动会中，组委会要将 96 支铅笔和 64 本笔记本平均分给各校代表队且无剩余，最多可以分给______个代表队。</p>
 <p><strong>答案</strong>：32</p>
 <p><strong>解析</strong>：<br />
@@ -102,7 +106,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：把&quot;平均分、无剩余、份数最多&quot;转化为求最大公因数</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：甲以每小时 6 千米的速度步行从 A 地前往 B 地，在甲出发 90 分钟后，乙发现甲落下了重要物品，立即骑自行车以每小时 12 千米的速度追甲，终于在上午 11 点时追上了甲。甲出发时间是______。</p>
 <p><strong>答案</strong>：上午 8:00（8 时）</p>
 <p><strong>解析</strong>：<br />
@@ -115,7 +119,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：追及问题基本公式（追及时间＝路程差÷速度差）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：七巧板是一种智力游戏，是由七块板组成的。由于等积变换，所以这七块板可拼成许多图形（千种以上），如图所示。如果七块板组成的正方形边长是 4，那么除此之外，用这些七巧板还可以拼出的正方形边长可能有______种情况。</p>
 <p><strong>答案</strong>：3（除原来的边长 4 以外，还可以拼出边长 √2、2、2√2 的正方形）</p>
 <p><strong>解析</strong>：<br />
@@ -142,7 +146,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：等积变换＋分类枚举（按面积凑完全平方，再验证拼法）</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：已知 a□b＝10，a<em>2b＝12，其中□和</em>是四则运算符，且 a、b 均为正整数，那么 a 可能的数值有______；*的运算符不可能是______。</p>
 <p><strong>答案</strong>：a 可能的数值有 2、8、10；* 的运算符不可能是 减、除、乘（* 只能是加）</p>
 <p><strong>解析</strong>：<br />
@@ -171,7 +175,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：分类讨论（把四种运算符逐一枚举、筛选）</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：有一大一小两个等腰三角形直尺，按照如图方式叠放，已知大三角形的直角边是 10，小三角形的直角边是 8。那么：<br />
 （1）重叠部分 BDFG 的面积是______；<br />
 （2）叠放之后所形成的图形 AEGC 的面积是______。</p>
@@ -194,7 +198,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：图形分割（拆成三角形、梯形），利用 45° 找等腰直角三角形</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：标有序号 1~9 的 9 个小球，从中一次随机取出 3 个，出现的数字能够组成三角形的概率是______。</p>
 <p><strong>答案</strong>：17/42</p>
 <p><strong>解析</strong>：<br />
@@ -217,7 +221,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：正难则反＋按&quot;最大数&quot;分类有序枚举</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：三个正整数的平方和为 194，这三个数中的最大值是______；三个数的和最大是______。</p>
 <p><strong>答案</strong>：13；24</p>
 <p><strong>解析</strong>：<br />
@@ -240,7 +244,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：分类枚举（估计范围后穷举）</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：四个孩子分一个 450 克的蛋糕（如图所示为正方形）。小蓝、小绿、小黄、小红各切了一刀，他们把最大的一块 ACD 留给了爸爸妈妈。小绿拿了③，约 63 克；小蓝拿了④，约 27 克。如果，小红拿了①，小黄拿了②。那么，小红的蛋糕为______克，小红与小黄的蛋糕相差了______克。</p>
 <p>（图形：正方形 ABCD，对角线 AC；①＝△AEF、②＝△EBF、③＝△AFC、④＝△FBC，其中 E 在 AB 上，F 在 CE 上。）</p>
 <p><strong>答案</strong>：94.5；54</p>
@@ -262,7 +266,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：面积比（等高三角形面积比＝底边比）＋按比例分配</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：1¹＋2²＋3³＋4⁴＋……＋9⁹ 结果的个位数是______。</p>
 <p><strong>答案</strong>：7</p>
 <p><strong>解析</strong>：<br />
@@ -285,7 +289,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：尾数周期规律（只算个位，按周期算）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：1/13 用小数表示后，小数点后第 2025 位是______。</p>
 <p><strong>答案</strong>：6</p>
 <p><strong>解析</strong>：<br />
@@ -298,7 +302,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：用长除法找循环节＋周期定位（看余数）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：&quot;走进美妙数学花园&quot;活动起源于 2002 年第 24 届世界数学家大会，今年是 2025 年，2002~2025 这几个年份数中，有______个质数。</p>
 <p><strong>答案</strong>：3</p>
 <p><strong>解析</strong>：<br />
@@ -319,7 +323,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：枚举＋试除法判断质数</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：斐波那契数列，又称黄金分割数列，因数学家莱昂纳多·斐波那契（Leonardo Fibonacci）以兔子繁殖为例子而引入，故又称&quot;兔子数列&quot;，其数值为：0、1、1、2、3、5、8、13、21……这个数列从第 3 项开始，每一项都等于前两项之和，那么数列中：<br />
 （1）前 2025 项中有______个奇数。<br />
 （2）第 2025 个奇数是第______项。</p>
@@ -341,7 +345,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：周期规律（奇偶性每 3 项一循环）＋计数公式</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：用 1、2、3、4、6、7、8、9 这 8 个数字组成一个多位整数，使这个数能被 1、2、3、4、6、7、8、9 中的每个数字整除，其中每个数字至少使用 1 次，也可以重复使用，例如 6468319322。这样的整数中，最小的数是______。</p>
 <p><strong>答案</strong>：1123449768</p>
 <p><strong>解析</strong>：<br />

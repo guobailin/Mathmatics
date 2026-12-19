@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -72,7 +76,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <li><strong>特点</strong>：情境化（节气、航母、皮划艇、航天、成绩录入）比例高，但本质都是&quot;找不变量/列方程/找周期&quot;；第 12 题水流分段速度、第 15 题三图象联立是区分度最高的两题。</li>
 </ul>
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：二十四节气……民间有&quot;数九&quot;习俗：从冬至日起，每九天为一段，依次称为一九、二九……九九。已知 2025 年冬至是 12 月 21 日，2026 年立春为六九的第一天，那么立春是 2026 年 2 月 ________ 日。</p>
 <p><strong>答案</strong>：2 月 4 日</p>
 <p><strong>解析</strong>：</p>
@@ -86,7 +90,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：分段推算（把&quot;第几九&quot;换算成&quot;第几天&quot;，再换算日期）</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：小明带了 100 多元钱去影院，买了一张电影票和一瓶饮料。电影票价格是他所带总钱数与饮料价格差值的 20%，饮料价格是所带总钱数与电影票价格差值的 5%，且两者价格均为整数元。小明最初带了 ______ 元。</p>
 <p><strong>答案</strong>：198 元</p>
 <p><strong>解析</strong>：</p>
@@ -100,7 +104,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设总钱数 + 列两个等式 + 消元求比例</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：一个分数，如果分子增加 1，它可以约分为 $\dfrac{1}{45}$；如果分母减少 1，它可以约分为 $\dfrac{1}{46}$。这个分数是 ______。</p>
 <p><strong>答案</strong>：$\dfrac{44}{2025}$</p>
 <p><strong>解析</strong>：</p>
@@ -114,7 +118,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设分数为 $x/y$，把&quot;约分结果&quot;还原成倍数关系</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：某次演训中，甲板需安排 2 架歼-15 有人战机和 2 架&quot;攻击-11&quot;隐身无人机着舰，要求 2 架歼-15 战机必须相邻，2 架无人机顺序可任意。这 4 架飞机共有 ______ 种不同的着舰顺序安排方法。</p>
 <p><strong>答案</strong>：12 种</p>
 <p><strong>解析</strong>：</p>
@@ -128,7 +132,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：捆绑法（相邻问题先合并再排列）</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：一个半径为 5 米的圆形花坛，花坛内有 4 个大小相同的小圆形装饰区域，小圆形相互交错，形成如图图案，则图中涂色部分的面积为 ______ 平方米。</p>
 <p><strong>答案</strong>：$28.5$ 平方米（即 $25\pi-50$，$\pi$ 取 3.14）</p>
 <p><strong>【待核对】</strong>：本图印刷有偏差——按图量得涂色约占大圆 24%，按几何应为 36%（见下）。这里按几何关系取 28.5，建议复核时对照原卷图确认&quot;4 个小圆是否都过圆心并与大圆相切&quot;。</p>
@@ -146,7 +150,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：容斥/割补（花瓣=两圆重叠，月牙=大圆−四圆并集）</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：已知 $x,y$ 满足 $x+[y]=2025$，${x}+y=20.25$，其中 $[x]$ 表示不大于 $x$ 的最大整数，${x}=x-[x]$，那么 $x=$ ________。</p>
 <p><strong>答案</strong>：$2005$</p>
 <p><strong>解析</strong>：</p>
@@ -160,7 +164,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：由第一式判断 $x$ 为整数 → ${x}=0$ → 反代</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：某班 43 名同学围成一圈。由班长起从 1 开始连续报数，谁报到 100，谁就表演一个节目；然后再由这个同学起从 1 开始连续报数，结果第一个表演节目的是小明，第二个表演节目的是小强。那么小明和小强之间有 ______ 名同学。</p>
 <p><strong>答案</strong>：12 名</p>
 <p><strong>解析</strong>：</p>
@@ -174,7 +178,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：周期（圆圈报数取余）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：会议北京时间 5 月 16 日 08:00 开幕，至 5 月 17 日 15:30 结束。会场某时钟时针每小时比标准时间慢 4 度（分针速度正常），会议开始时已校准。会议结束时，该故障钟的时针与分针所成的角是 ______ 度。</p>
 <p><strong>答案</strong>：$159$ 度</p>
 <p><strong>解析</strong>：</p>
@@ -189,7 +193,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：分别追踪两针的转角度数（取模 360°）再求夹角</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：专项资金先按 $5:4$ 分成两部分，大的用于&quot;设备更新贷款贴息&quot;，小的用于&quot;消费品以旧换新补贴&quot;；补贴再按 $5:3$ 分给新能源汽车和绿色智能家电。已知绿色智能家电补贴比贴息资金总额少 2100 万元，那么新能源汽车品类补贴是 ______ 万元。</p>
 <p><strong>答案</strong>：$1500$ 万元</p>
 <p><strong>解析</strong>：</p>
@@ -204,7 +208,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：统一设份数（两次比例串联）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：甲、乙合作 10 天竣工，总费用 18000 元；乙、丙合作 20 天竣工，总费用 12000 元；甲、丙合作 12 天竣工，总费用 15000 元。若仅选一家最快的施工队单独施工，需支付队伍 ______ 元。</p>
 <p><strong>答案</strong>：$18375$ 元</p>
 <p><strong>解析</strong>：</p>
@@ -220,7 +224,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：工程问题求效率 + 费用同样用&quot;三式相加&quot;消元</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：慢跑减脂效率 30%，高强度间歇训练 60%。最初按 $4:1$ 分配时间，整体效率 36%。要提升至 50%，慢跑和间歇训练的时间应按 ______ 的比例分配。</p>
 <p><strong>答案</strong>：$1:2$</p>
 <p><strong>解析</strong>：</p>
@@ -234,7 +238,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：加权平均（浓度配比思想）</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：长方形赛道 $ABCD$，$AD=100$ 米、$AB=80$ 米，水流从左到右 1 米/秒，$AB$、$CD$ 边视为静水。甲、乙从 $A$ 同时出发，甲顺时针、乙逆时针，甲静水速度比乙每秒快 1 米。两人第一次相遇于 $CD$ 边 $P$ 点，且 $4CP=CD$。那么开始的 5 分钟内，两人共相遇 ______ 次。</p>
 <p><strong>答案</strong>：5 次</p>
 <p><strong>解析</strong>：</p>
@@ -252,7 +256,7 @@ $$\text{瓣}=2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=12.5\times\frac\pi4
 <p><strong>思路/方法</strong>：分段速度 + &quot;相对路程累计一圈即相遇一次&quot;</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：正方形 $ABCD$ 中，$AC=4$，分别以 $A$、$B$、$C$、$D$ 为圆心、2 为半径画弧，得到如图所示图形，求涂色部分的面积。（$\pi$ 取 3.14）</p>
 <p><strong>答案</strong>：$4.56$ 平方厘米（即 $4\pi-8$）</p>
 <p><strong>解析</strong>：</p>
@@ -268,7 +272,7 @@ $$2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=8\times\frac\pi4-\sqrt2\times\
 <p><strong>思路/方法</strong>：对称性 + 两圆重叠（透镜）面积公式，或&quot;正方形面积 − 空白&quot;作检验</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：密码是一个两位数。将数字 3 放在这个两位数前面、后面，分别得到两个三位数；在它前后各放一个 3，得到一个四位数。这两个三位数与这个四位数的和恰好是 3600，正确的两位数密码是多少？</p>
 <p><strong>答案</strong>：$14$</p>
 <p><strong>解析</strong>：</p>
@@ -282,7 +286,7 @@ $$2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=8\times\frac\pi4-\sqrt2\times\
 <p><strong>思路/方法</strong>：位值原理（拼数字 = 乘 10 的幂再加）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：长方体铁块（$a&gt;b&gt;c$）放入正方体水槽，以速度 $v$ 匀速注水至注满。铁块可用三种方式完全放入（图①～③），三种情况下水深 $h$ 与注水时间 $t$ 的图象如图④～⑥（图④拐点 $(12,6)$、$(156,24)$；图⑤拐点 $(108,18)$、$(156,24)$；图⑥为直线 $(0,0)\to(156,24)$）。如果放置 2 块该铁块以同样的速度注水，多少分钟能将水槽注满？</p>
 <p><strong>答案</strong>：$2$ 分钟</p>
 <p><strong>解析</strong>：</p>
@@ -298,7 +302,7 @@ $$2r^2\arccos\frac{d}{2r}-\frac d2\sqrt{4r^2-d^2}=8\times\frac\pi4-\sqrt2\times\
 <p><strong>思路/方法</strong>：图象分段求&quot;注水速率&quot;，联立求出水槽底面积与铁块体积</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 16 题</h3>
+<h3 id="q16">第 16 题</h3>
 <p><strong>题目</strong>：$A、B、C$ 三车以相同速度同时从甲市开往乙市。出发 1 小时后 $A$ 车出事故，修理半小时后以原速的 $\frac45$ 继续；$B、C$ 行至距甲市 200 千米处 $B$ 车出事故，$C$ 照常，$B$ 停半小时后也以原速 $\frac45$ 继续。结果 $C$ 比 $B$ 早到 1 小时，$B$ 比 $A$ 早到 1 小时。求甲、乙两市距离。</p>
 <p><strong>答案</strong>：$280$ 千米</p>
 <p><strong>解析</strong>：</p>
@@ -315,7 +319,7 @@ $t_B=\dfrac{200}{v}+0.5+\dfrac{S-200}{0.8v}=0.5+1.25\dfrac Sv-\dfrac{50}{v}$。<
 <p><strong>思路/方法</strong>：设速度与全程，按两两时间差列方程</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 17 题</h3>
+<h3 id="q17">第 17 题</h3>
 <p><strong>题目</strong>：三位航天员完成任务。张陆工作 15 小时完成 $\frac14$ 后，武飞加入，两人合作完成了 $\frac14$；这时张洪章加入，三人合作完成剩下的任务。已知武飞与张洪章效率比 $3:5$，完成任务过程中武飞与张洪章工作时间比 $2:1$，完成这项任务一共用多少小时？</p>
 <p><strong>答案</strong>：$27$ 小时</p>
 <p><strong>解析</strong>：</p>
@@ -332,7 +336,7 @@ $t_B=\dfrac{200}{v}+0.5+\dfrac{S-200}{0.8v}=0.5+1.25\dfrac Sv-\dfrac{50}{v}$。<
 <p><strong>思路/方法</strong>：设效率与阶段时间 + 两式相除消元</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 18 题</h3>
+<h3 id="q18">第 18 题</h3>
 <p><strong>题目</strong>：课代表逐位录入成绩，每录一位，系统自动算出当前已登记成绩的平均分；她发现每次录完后平均分都是整数。已知已登记的 5 个成绩升序为 73、78、83、87、94，这五个成绩中她最后登记的是哪一个？</p>
 <p><strong>答案</strong>：$87$</p>
 <p><strong>解析</strong>：</p>

@@ -38,6 +38,7 @@ CURRICULUM_FILE = CONTENT_DIR / "curriculum.yaml"
 ASSETS_DIR = ROOT / "assets"
 ANSWERS_DIR = ROOT / "exam" / "answers"
 KATEX_SRC = ROOT / "assets" / "katex"  # 本地化 KaTeX 运行时（含字体），构建时拷入各输出目录
+SITE_BASE = "https://guobailin.github.io/Mathmatics/"
 
 REQUIRED_FIELDS = ["id", "title", "module", "grade", "tags", "difficulty", "skills", "related"]
 EXAMPLE_RE = re.compile(r"^###\s*例\d+[^\n]*$", re.M)
@@ -45,7 +46,7 @@ EXAMPLE_RE = re.compile(r"^###\s*例\d+[^\n]*$", re.M)
 VARIANT_RE = re.compile(r"^###\s*(?:变式\s*\d+|自测)[^\n]*$", re.M)
 FIELD_RE = re.compile(r"\*\*(题目|覆盖点|解析|答案)\*\*[:：]")
 
-md = MarkdownIt("commonmark", {"html": True, "breaks": True})
+md = MarkdownIt("commonmark", {"html": True, "breaks": True}).enable("table")
 
 
 def slug(module_dir: str) -> str:
@@ -320,6 +321,13 @@ def _item_block(ex, for_print=False, cls="example"):
     return "".join(out)
 
 
+def fix_exam_links(html: str, for_print: bool) -> str:
+    """网页版保留相对链接；打印版导出 PDF 后没有 exam/ 目录，改成站点绝对地址。"""
+    if for_print:
+        return html.replace('href="exam/', f'href="{SITE_BASE}exam/')
+    return html
+
+
 def kp_to_html(k, for_print=False):
     parts = [render_md(k["lecture"])]
     parts.append('<h2 class="ex-h">例题</h2>')
@@ -329,7 +337,7 @@ def kp_to_html(k, for_print=False):
         parts.append('<h2 class="ex-h">变式与自测</h2>')
         for v in k["variants"]:
             parts.append(_item_block(v, for_print, cls="example variant"))
-    return fix_asset_urls("\n".join(parts))
+    return fix_exam_links(fix_asset_urls("\n".join(parts)), for_print)
 
 
 def answers_to_html(k):
@@ -368,6 +376,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 """
 
 PRINT_CSS = BASE_CSS + """

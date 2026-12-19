@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -78,7 +82,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <hr />
 <h2>逐题解答</h2>
 <h2>第一试</h2>
-<h3>第一试 第 1 题</h3>
+<h3 id="q1-1">第一试 第 1 题</h3>
 <p><strong>题目</strong>：2022 年卡塔尔世界杯一共有 32 支球队参加，2026 年加拿大、墨西哥、美国三国联合举办的世界杯参赛球队将由 32 支扩充至 48 支，比 2022 年的球队增加了 ______%。</p>
 <p><strong>答案</strong>：$50$</p>
 <p><strong>解析</strong>：</p>
@@ -94,7 +98,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：增加量 ÷ 原量 = 增长率</p>
 <p><strong>难度</strong>：★1</p>
 <hr />
-<h3>第一试 第 2 题</h3>
+<h3 id="q1-2">第一试 第 2 题</h3>
 <p><strong>题目</strong>：有一种次氯酸消毒水是把次氯酸和水按照 $1:76$ 的体积比配制而成的。王老师打算自己配制这种次氯酸消毒水 231 ml，所用的次氯酸比水少 ______ ml。</p>
 <p><strong>答案</strong>：$225$</p>
 <p><strong>解析</strong>：</p>
@@ -112,7 +116,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：按比分配（先求总份数，再求每份）</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第一试 第 3 题</h3>
+<h3 id="q1-3">第一试 第 3 题</h3>
 <p><strong>题目</strong>：张老师已经走了全程的 $40%$，如果再走 4 千米，已走路程就占全程的 $\dfrac{11}{15}$。这次健步走的全程是 ______ 千米。</p>
 <p><strong>答案</strong>：$12$</p>
 <p><strong>解析</strong>：</p>
@@ -132,7 +136,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：找&quot;具体量 ÷ 对应分率 = 单位 1&quot;</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第一试 第 4 题</h3>
+<h3 id="q1-4">第一试 第 4 题</h3>
 <p><strong>题目</strong>：已知宇航员在月球上的体重只有地球上的 $\dfrac16$。若一位宇航员在地球上的体重是 54 千克，那么到月球上她的体重将减轻 ______ 千克。</p>
 <p><strong>答案</strong>：$45$</p>
 <p><strong>解析</strong>：</p>
@@ -144,7 +148,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：求一个数的几分之几是多少（乘法）</p>
 <p><strong>难度</strong>：★1</p>
 <hr />
-<h3>第一试 第 5 题</h3>
+<h3 id="q1-5">第一试 第 5 题</h3>
 <p><strong>题目</strong>：高铁动车组列车和高速磁悬浮列车的平均时速之和为 950 千米/小时。已知高铁动车组平均时速的 $\dfrac17$ 等于高速磁悬浮列车平均时速的 $\dfrac1{12}$，高速磁悬浮列车平均每时行 ______ 千米。</p>
 <p><strong>答案</strong>：$600$</p>
 <p><strong>解析</strong>：</p>
@@ -161,7 +165,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：把&quot;甲的 $\frac1a$ 等于乙的 $\frac1b$&quot;转化为比 $a:b$（注意正反）</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第一试 第 6 题</h3>
+<h3 id="q1-6">第一试 第 6 题</h3>
 <p><strong>题目</strong>：乐乐怀疑对象有妈妈、哥哥和姐姐三人。三人辩解如下。<br />
 妈妈说：&quot;我可没拿，而且我知道哥哥没撒谎。&quot;<br />
 哥哥说：&quot;姐姐在撒谎，红包是姐姐拿的。&quot;<br />
@@ -179,7 +183,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：假设法（逐一假设&quot;谁拿的&quot;，检验&quot;只有一人说真话&quot;）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第一试 第 7 题</h3>
+<h3 id="q1-7">第一试 第 7 题</h3>
 <p><strong>题目</strong>：参加 3D 打印比赛的人数比参加机器人比赛的人数多 5 人，有 ______ 人参加机器人比赛。<br />
 （图中信息：① 参加 3D 打印比赛的人数占总人数的 $\dfrac25$；② 参加机器人比赛的人数是参加计算机编程比赛人数的 $\dfrac54$。）</p>
 <p><strong>答案</strong>：$25$</p>
@@ -203,7 +207,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设份数（$4x、5x、6x$）+ 用&quot;三项之和 = 总人数&quot;列方程</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第一试 第 8 题</h3>
+<h3 id="q1-8">第一试 第 8 题</h3>
 <p><strong>题目</strong>：如图所示，已知最小圆的半径为 1 厘米，那么，阴影部分的面积为 ______ 平方厘米。（$\pi$ 取 $\dfrac{22}{7}$）</p>
 <blockquote>
 <p>图形说明（按页面图片）：由外到内依次是——大圆 $C_1$、它的内接正方形 $S_1$、$S_1$ 的内切圆 $C_2$、$C_2$ 的内接正方形 $S_2$、$S_2$ 的内切圆 $C_3$（图中最小圆）、$C_3$ 的内接正方形 $S_3$；<strong>阴影是三圈&quot;圆减去内接正方形&quot;的部分</strong>，即 $C_1-S_1$、$C_2-S_2$、$C_3-S_3$，中间的三个正方形内角部分是空白，$S_3$ 内部全部空白（图中&quot;1&quot;标的是最小圆 $C_3$ 的半径，即中心到 $S_3$ 的一个顶点的距离）。</p>
@@ -243,7 +247,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：由内向外&quot;半径逐层 ×√2&quot;；每圈用&quot;圆面积 − 内接正方形面积&quot;</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第一试 第 9 题</h3>
+<h3 id="q1-9">第一试 第 9 题</h3>
 <p><strong>题目</strong>：支持克罗地亚队和支持巴西队的观众人数比为 $5:4$。打完半场时，有 $\dfrac13$ 的观众离场，剩余观众中支持克罗地亚队和巴西队的人数比为 $3:1$。如果离场的观众中有 35 人支持克罗地亚队，则最初共有观众 ______ 人。</p>
 <p><strong>答案</strong>：$630$</p>
 <p><strong>解析</strong>：</p>
@@ -262,7 +266,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设份数 + 用&quot;离场人数&quot;找等量关系</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第一试 第 10 题</h3>
+<h3 id="q1-10">第一试 第 10 题</h3>
 <p><strong>题目</strong>：如图的乘法竖式中，相同的汉字代表相同数字，不同汉字代表不同数字，那么，&quot;迎兔年&quot;代表的三位数是 ______。</p>
 <blockquote>
 <p>竖式（按原卷图形）：$\overline{\text{欢喜迎兔年}}\times 4=\overline{\text{迎兔年喜欢}}$（即 5 位数乘以 4，积把前两位&quot;欢喜&quot;移到末尾）。</p>
@@ -293,7 +297,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设未知数字 + 按位值列方程（前两位/后三位打包），用整除性排除</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第一试 第 11 题</h3>
+<h3 id="q1-11">第一试 第 11 题</h3>
 <p><strong>题目</strong>：有一批感冒药和退烧药抵达我市，已知甲车单独运完需要 12 次；乙车单独运完需要 4 次。若甲车先运送若干次，由乙车接着运送余下的药物，直至运送完全部药物，这样前后一共用了 6 次，甲车先运送了 ______ 次。</p>
 <p><strong>答案</strong>：$3$</p>
 <p><strong>解析</strong>：</p>
@@ -310,7 +314,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：把总量看作单位 1，用&quot;工作效率 × 次数&quot;列方程</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第一试 第 12 题</h3>
+<h3 id="q1-12">第一试 第 12 题</h3>
 <p><strong>题目</strong>：嫦娥五号经过大气层多次&quot;跳跃&quot;，在全球首次从第二宇宙速度降了 $\dfrac14$，又下降了 0.5 千米/秒，降到第一宇宙速度。这时两次下降的速度和正好是第一宇宙速度的 $\dfrac{33}{79}$，从而保证返回器安全着陆。第二宇宙速度是 ______ 千米/秒。</p>
 <p><strong>答案</strong>：$11.2$</p>
 <p><strong>解析</strong>：</p>
@@ -338,7 +342,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>难度</strong>：★4</p>
 <hr />
 <h2>第二试</h2>
-<h3>第二试 第 1 题（12 分）</h3>
+<h3 id="q2-1">第二试 第 1 题（12 分）</h3>
 <p><strong>题目</strong>：婴儿头部长度与身高的比在 $1:2$ 左右，正常成年人头部长度与身高的比大约是 $1:7$。乐乐通过测量得到爸爸头长为 24.5 厘米，已知乐乐比爸爸矮 $\dfrac15$，乐乐的身高大约是多少厘米？</p>
 <p><strong>答案</strong>：$137.2$ 厘米（约 137 厘米）</p>
 <p><strong>解析</strong>：</p>
@@ -357,7 +361,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：先&quot;由比求还原量&quot;，再&quot;求一个量的几分之几&quot;</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第二试 第 2 题（12 分）</h3>
+<h3 id="q2-2">第二试 第 2 题（12 分）</h3>
 <p><strong>题目</strong>：李师傅准备制作一批拉伊卜毛绒玩具，合格率在 $80%\sim90%$ 之间。他已经制作了 300 个拉伊卜毛绒玩具，为了确保有 300 个合格的拉伊卜毛绒玩具，他至少还要制作多少个拉伊卜毛绒玩具？</p>
 <p><strong>答案</strong>：$75$ 个</p>
 <p><strong>解析</strong>：</p>
@@ -374,7 +378,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：最不利原则（按最低合格率计算）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第二试 第 3 题（12 分）</h3>
+<h3 id="q2-3">第二试 第 3 题（12 分）</h3>
 <p><strong>题目</strong>：李叔叔三天读完一本书，第一天读了全书的 $\dfrac14$，第二天读了余下的 $\dfrac25$，第二天比第一天多读了 24 页，这本书一共有多少页？</p>
 <p><strong>答案</strong>：$480$ 页</p>
 <p><strong>解析</strong>：</p>
@@ -394,7 +398,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设总页数为 $x$，用&quot;第二天 − 第一天 = 24&quot;列方程</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第二试 第 4 题（12 分）</h3>
+<h3 id="q2-4">第二试 第 4 题（12 分）</h3>
 <p><strong>题目</strong>：学生们玩投包游戏，在操场上放一个篮筐，参加游戏的同学在篮筐外手拉手围成一个圆，8 位同学站在圆上投包。测得一个同学两臂伸平后大约是 1.6 米。每个同学距篮筐的距离大约是多少米？（得数保留整米数）</p>
 <p><strong>答案</strong>：约 $2$ 米</p>
 <p><strong>解析</strong>：</p>
@@ -414,7 +418,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：把&quot;人数 × 臂展&quot;看作圆的周长，再用 $C=2\pi r$ 求半径</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第二试 第 5 题（12 分）</h3>
+<h3 id="q2-5">第二试 第 5 题（12 分）</h3>
 <p><strong>题目</strong>：一位牧羊人赶着一群羊去放牧，跑出一只公羊后，他数了数羊的只数，发现剩下的羊中，公羊与母羊的只数比是 $9:7$；过了一会跑走的公羊又回到了羊群，却又跑走了一只母羊，牧羊人又数了数羊的只数，发现公羊与母羊的只数比是 $7:5$。这群羊原来有多少只？</p>
 <p><strong>答案</strong>：$49$ 只</p>
 <p><strong>解析</strong>：</p>
@@ -432,7 +436,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设两个未知数，用两次比列两个方程</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第二试 第 6 题（12 分）</h3>
+<h3 id="q2-6">第二试 第 6 题（12 分）</h3>
 <p><strong>题目</strong>：某公司男员工比女员工多 10 人，其中男员工有 $\dfrac14$ 因感染奥密克戎病毒而请假，女员工有 $\dfrac16$ 因感染奥密克戎病毒而请假，剩下的男员工、女员工人数相等，原来一共有多少员工？</p>
 <p><strong>答案</strong>：$190$ 人</p>
 <p><strong>解析</strong>：</p>
@@ -450,7 +454,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：由&quot;剩下的相等&quot;求男女比，再由&quot;相差 10 人&quot;求总人数</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第二试 第 7 题（12 分）</h3>
+<h3 id="q2-7">第二试 第 7 题（12 分）</h3>
 <p><strong>题目</strong>：2022 世界杯小组赛门票二类票原来 2800 元一张，降价后观众增加了一倍，收入增加了 $\dfrac3{10}$，每张门票降价了多少元？</p>
 <p><strong>答案</strong>：$980$ 元</p>
 <p><strong>解析</strong>：</p>
@@ -468,7 +472,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设数法（把原观众设为具体数或 $n$）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第二试 第 8 题（12 分）</h3>
+<h3 id="q2-8">第二试 第 8 题（12 分）</h3>
 <p><strong>题目</strong>：服装厂要生产一批汉服，已经生产了 20 天，已完成的与未完成的套数比是 $1:2$。如果再生产 600 套，已完成的比未完成的少 $\dfrac13$，这批汉服有多少套？</p>
 <p><strong>答案</strong>：$9000$ 套</p>
 <p><strong>解析</strong>：</p>
@@ -489,7 +493,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设总数为 $N$，用&quot;已完成是未完成的 $\frac23$&quot;列方程</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第二试 第 9 题（12 分）</h3>
+<h3 id="q2-9">第二试 第 9 题（12 分）</h3>
 <p><strong>题目</strong>：甲和乙是同班同学，并且住在同一栋楼里。早晨 7:40，甲从家出发骑车去学校，7:46 追上了匀速步行的乙；甲立即调头，并将速度提高到原来的 2 倍，回家换好校服，再赶往学校；甲 8:00 赶到学校时，乙也恰好到学校。如果甲在家换校服用去 6 分钟且调头时间不计，那么乙从家里出发时是几点几分？</p>
 <p><strong>答案</strong>：7 点 25 分</p>
 <p><strong>解析</strong>：</p>
@@ -514,7 +518,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设速度与路程，按时间轴分段（去→回→换衣→再去），抓&quot;同一起点、同一终点&quot;的等量关系</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第二试 第 10 题（12 分）</h3>
+<h3 id="q2-10">第二试 第 10 题（12 分）</h3>
 <p><strong>题目</strong>：张经理、李经理、刘经理三人乘飞机出差，三人携带的行李重量都超过了可免费携带行李的重量，需另付行李托运费，三人共付了 90 元，而三人行李共重 65 千克。如果三人的行李只由一人携带，除免费部分外，应另付行李托运费 810 元。求每人可免费携带的行李重量是多少千克？</p>
 <p><strong>答案</strong>：$20$ 千克</p>
 <p><strong>解析</strong>：</p>
@@ -539,7 +543,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：设两个未知数（免费重量、每千克费用），用两种情况列方程后相除消元</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第二试 第 11 题（14 分）</h3>
+<h3 id="q2-11">第二试 第 11 题（14 分）</h3>
 <p><strong>题目</strong>：有一个长方体，先后沿不同方向切了三刀（如图，切完后得到 8 个相同布局的小长方体）。切完第一刀后得到的 2 个小长方体的表面积之和是 472 平方厘米，切完第二刀后得到的 4 个小长方体表面积之和是 632 平方厘米，切完第三刀后得到的 8 个小长方体的表面积之和是 752 平方厘米。那么，原来长方体六个面中面积最小的是多少平方厘米？</p>
 <p><strong>答案</strong>：$48$ 平方厘米</p>
 <p><strong>解析</strong>：</p>
@@ -564,7 +568,7 @@ $$S+2a+2b+2c=752. \tag{3}$$</p>
 <p><strong>思路/方法</strong>：增量法（每切一刀增加 2 个切面）；把三次结果作差求三个切面面积</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第二试 第 12 题（16 分）</h3>
+<h3 id="q2-12">第二试 第 12 题（16 分）</h3>
 <p><strong>题目</strong>：开开、心心、乐乐每人有两个外号，人们有时以&quot;数学博士&quot;、&quot;短跑健将&quot;、&quot;跳高冠军&quot;、&quot;小画家&quot;、&quot;大作家&quot;和&quot;歌唱家&quot;称呼他们，此外：<br />
 （1）数学博士夸跳高冠军跳的高<br />
 （2）跳高冠军和大作家常与开开一起看电影<br />

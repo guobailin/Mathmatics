@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""汇总 8 套真题解答，生成 exam/SUMMARY.md，并把「竞赛真题中的考察」写回知识点正文。"""
+"""汇总 19 份真题解答，生成 exam/SUMMARY.md，并把「竞赛真题中的考察」写回知识点正文。
+
+注意（2026-12-19）：本脚本写回的是旧版“摘要列表”，会覆盖现有手工点评与
+“同类题型”条目。内容区的标准写回工具已改为 `tools/enrich_exam_sections.py`
+（题面 + 点评 + 直达题目的链接）；如确需重跑本脚本，请先备份 `content/`，
+并在之后运行 `python3 tools/enrich_exam_sections.py` 恢复题面与链接。
+"""
 import json
 import re
 import sys
@@ -135,8 +141,8 @@ def main():
 
     # ---------- exam/SUMMARY.md ----------
     lines = ["# 真题考察总结", ""]
-    lines.append(f"本目录 {len(data)} 套六年级竞赛真题，共 **{total_q} 题**；逐题解答在 `exam/answers/`，"
-                 "每个知识点正文末尾的「竞赛真题中的考察」只保留与该知识点相关的题目索引。")
+    lines.append(f"本目录 {len(data)} 份六年级竞赛/测评/训练资料，共 **{total_q} 题**；逐题解答在 `exam/answers/`，"
+                 "每个知识点正文的「竞赛真题中的考察」已列出题面、思路点评和直达该题的解答链接。")
     lines += ["", "## 试卷一览", "",
               "| 试卷 | 题量 | 解答 | Issue |",
               "|---|---:|---|---|"]

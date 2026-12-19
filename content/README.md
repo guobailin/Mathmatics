@@ -19,6 +19,7 @@ python3 ../tools/build.py
 5. 图片放 `assets/`，用 `![说明](/assets/xxx.svg)` 引用，优先 SVG。
 6. 公式用 LaTeX：行内 `$...$`，独立行 `$$...$$`。
 7. 新增知识点必须挂入 `curriculum.yaml` 的对应年级/领域（`content:` 填知识点 id）；`content: null` 表示大纲已列入、内容待补充。`tools/build.py` 会校验每个知识点都已挂入大纲。
+8. 「竞赛真题中的考察」由 `tools/enrich_exam_sections.py` 生成：题面照录 `exam/answers/`，链接形如 `exam/<slug>.html#qN`，并在 `tools/enrich_exam_sections.py --check` 与 `tools/check_exam_links.py` 通过后再提交；不要手工改写题面字段。
 
 ## 模块清单
 

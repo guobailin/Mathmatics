@@ -1,0 +1,1042 @@
+{
+ "generated_by": "analysis_stats",
+ "scope_topics": 117,
+ "modules": {
+  "06-奥数-计算": {
+   "name": "计算",
+   "topics": 15,
+   "topics_with_section": 15,
+   "real_entries": 77,
+   "extras": 2,
+   "placeholders": 0,
+   "extras_only": 0,
+   "detail": [
+    {
+     "title": "速算与巧算",
+     "file": "content/06-奥数-计算/速算与巧算.md",
+     "real_entries": 9,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "分数与小数的四则运算",
+     "file": "content/06-奥数-计算/分数与小数的四则运算.md",
+     "real_entries": 8,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "等差数列",
+     "file": "content/06-奥数-计算/等差数列.md",
+     "real_entries": 8,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "定义新运算",
+     "file": "content/06-奥数-计算/定义新运算.md",
+     "real_entries": 7,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "分数裂项",
+     "file": "content/06-奥数-计算/分数裂项.md",
+     "real_entries": 6,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "循环小数化分数",
+     "file": "content/06-奥数-计算/循环小数化分数.md",
+     "real_entries": 6,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "操作与探究",
+     "file": "content/06-奥数-计算/操作与探究.md",
+     "real_entries": 6,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "数列与数表",
+     "file": "content/06-奥数-计算/数列与数表.md",
+     "real_entries": 6,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "公式类计算",
+     "file": "content/06-奥数-计算/公式类计算.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "末三位与模运算",
+     "file": "content/06-奥数-计算/末三位估算.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "提取公因数",
+     "file": "content/06-奥数-计算/提取公因数.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "特殊数计算",
+     "file": "content/06-奥数-计算/特殊数计算.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "比较大小与估算",
+     "file": "content/06-奥数-计算/比较大小与估算.md",
+     "real_entries": 2,
+     "extras": 1,
+     "has_placeholder": false
+    },
+    {
+     "title": "范围估算",
+     "file": "content/06-奥数-计算/范围估算.md",
+     "real_entries": 2,
+     "extras": 1,
+     "has_placeholder": false
+    },
+    {
+     "title": "方程与方程组",
+     "file": "content/06-奥数-计算/方程与方程组.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    }
+   ]
+  },
+  "07-奥数-计数": {
+   "name": "计数",
+   "topics": 16,
+   "topics_with_section": 16,
+   "real_entries": 151,
+   "extras": 4,
+   "placeholders": 0,
+   "extras_only": 0,
+   "detail": [
+    {
+     "title": "分类列举",
+     "file": "content/07-奥数-计数/分类列举.md",
+     "real_entries": 33,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "枚举与分类",
+     "file": "content/07-奥数-计数/枚举与分类.md",
+     "real_entries": 26,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "加乘原理",
+     "file": "content/07-奥数-计数/加乘原理.md",
+     "real_entries": 22,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "排列组合",
+     "file": "content/07-奥数-计数/排列组合.md",
+     "real_entries": 14,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "抽屉原理",
+     "file": "content/07-奥数-计数/抽屉原理.md",
+     "real_entries": 10,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "概率初步",
+     "file": "content/07-奥数-计数/概率初步.md",
+     "real_entries": 9,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "递推与归纳",
+     "file": "content/07-奥数-计数/递推与归纳.md",
+     "real_entries": 9,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "容斥原理",
+     "file": "content/07-奥数-计数/容斥原理.md",
+     "real_entries": 7,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "几何计数",
+     "file": "content/07-奥数-计数/几何计数.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "容斥最值",
+     "file": "content/07-奥数-计数/容斥最值.md",
+     "real_entries": 3,
+     "extras": 1,
+     "has_placeholder": false
+    },
+    {
+     "title": "捆绑法与除序法",
+     "file": "content/07-奥数-计数/捆绑法与除序法.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "轴对称情况计数",
+     "file": "content/07-奥数-计数/轴对称情况计数.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "拆连续自然数",
+     "file": "content/07-奥数-计数/拆连续自然数.md",
+     "real_entries": 2,
+     "extras": 1,
+     "has_placeholder": false
+    },
+    {
+     "title": "插空法",
+     "file": "content/07-奥数-计数/插空法.md",
+     "real_entries": 2,
+     "extras": 1,
+     "has_placeholder": false
+    },
+    {
+     "title": "标数法",
+     "file": "content/07-奥数-计数/标数法.md",
+     "real_entries": 2,
+     "extras": 1,
+     "has_placeholder": false
+    },
+    {
+     "title": "线分圆环",
+     "file": "content/07-奥数-计数/线分圆环.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    }
+   ]
+  },
+  "08-奥数-数论": {
+   "name": "数论",
+   "topics": 24,
+   "topics_with_section": 24,
+   "real_entries": 182,
+   "extras": 3,
+   "placeholders": 0,
+   "extras_only": 0,
+   "detail": [
+    {
+     "title": "位值原理",
+     "file": "content/08-奥数-数论/位值原理.md",
+     "real_entries": 22,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "不定方程",
+     "file": "content/08-奥数-数论/不定方程.md",
+     "real_entries": 18,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "分解质因数",
+     "file": "content/08-奥数-数论/分解质因数.md",
+     "real_entries": 17,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "数的整除特征",
+     "file": "content/08-奥数-数论/数的整除特征.md",
+     "real_entries": 16,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "带余除法与余数性质",
+     "file": "content/08-奥数-数论/带余除法与余数性质.md",
+     "real_entries": 12,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "质数与合数",
+     "file": "content/08-奥数-数论/质数与合数.md",
+     "real_entries": 11,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "因数个数与因数和",
+     "file": "content/08-奥数-数论/因数个数与因数和.md",
+     "real_entries": 9,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "奇数与偶数",
+     "file": "content/08-奥数-数论/奇数与偶数.md",
+     "real_entries": 9,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "尾数与末位",
+     "file": "content/08-奥数-数论/尾数与末位.md",
+     "real_entries": 9,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "同余初步",
+     "file": "content/08-奥数-数论/同余初步.md",
+     "real_entries": 8,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "完全平方数",
+     "file": "content/08-奥数-数论/完全平方数.md",
+     "real_entries": 8,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "最大公因数与最小公倍数",
+     "file": "content/08-奥数-数论/最大公因数与最小公倍数.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "进位制",
+     "file": "content/08-奥数-数论/进位制.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "倍数特征与最值",
+     "file": "content/08-奥数-数论/倍数特征与最值.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "质数枚举",
+     "file": "content/08-奥数-数论/质数枚举.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "互质情况计数",
+     "file": "content/08-奥数-数论/互质情况计数.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "平方数与立方数分解质因数",
+     "file": "content/08-奥数-数论/平方数与立方数分解质因数.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "数论综合",
+     "file": "content/08-奥数-数论/数论综合.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "整除的概念与性质",
+     "file": "content/08-奥数-数论/整除的概念与性质.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "最小公倍数与最值",
+     "file": "content/08-奥数-数论/最小公倍数与最值.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "短除模型",
+     "file": "content/08-奥数-数论/短除模型.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "韩信点兵",
+     "file": "content/08-奥数-数论/韩信点兵.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "韩信点兵与最值",
+     "file": "content/08-奥数-数论/韩信点兵与最值.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "余数问题（物不知数）",
+     "file": "content/08-奥数-数论/余数问题物不知数.md",
+     "real_entries": 1,
+     "extras": 3,
+     "has_placeholder": false
+    }
+   ]
+  },
+  "09-奥数-几何": {
+   "name": "几何",
+   "topics": 18,
+   "topics_with_section": 18,
+   "real_entries": 91,
+   "extras": 10,
+   "placeholders": 0,
+   "extras_only": 2,
+   "detail": [
+    {
+     "title": "圆与扇形",
+     "file": "content/09-奥数-几何/圆与扇形.md",
+     "real_entries": 15,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "面积综合",
+     "file": "content/09-奥数-几何/面积综合.md",
+     "real_entries": 12,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "面积比",
+     "file": "content/09-奥数-几何/面积比.md",
+     "real_entries": 11,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "立体几何综合",
+     "file": "content/09-奥数-几何/立体几何综合.md",
+     "real_entries": 10,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "等积模型",
+     "file": "content/09-奥数-几何/等积模型.md",
+     "real_entries": 10,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "三视图求体积",
+     "file": "content/09-奥数-几何/三视图求体积.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "格点面积",
+     "file": "content/09-奥数-几何/格点面积.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "燕尾模型",
+     "file": "content/09-奥数-几何/燕尾模型.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "几何思想方法",
+     "file": "content/09-奥数-几何/几何思想方法.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "勾股定理",
+     "file": "content/09-奥数-几何/勾股定理.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "周长问题",
+     "file": "content/09-奥数-几何/周长问题.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "巧求周长",
+     "file": "content/09-奥数-几何/巧求周长.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "斜三角形面积",
+     "file": "content/09-奥数-几何/斜三角形面积.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "相似模型",
+     "file": "content/09-奥数-几何/相似模型.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "蝴蝶模型",
+     "file": "content/09-奥数-几何/蝴蝶模型.md",
+     "real_entries": 1,
+     "extras": 2,
+     "has_placeholder": false
+    },
+    {
+     "title": "表面染色",
+     "file": "content/09-奥数-几何/表面染色.md",
+     "real_entries": 1,
+     "extras": 2,
+     "has_placeholder": false
+    },
+    {
+     "title": "角度计算",
+     "file": "content/09-奥数-几何/角度计算.md",
+     "real_entries": 0,
+     "extras": 3,
+     "has_placeholder": false
+    },
+    {
+     "title": "鸟头模型",
+     "file": "content/09-奥数-几何/鸟头模型.md",
+     "real_entries": 0,
+     "extras": 3,
+     "has_placeholder": false
+    }
+   ]
+  },
+  "10-奥数-行程": {
+   "name": "行程",
+   "topics": 12,
+   "topics_with_section": 12,
+   "real_entries": 38,
+   "extras": 8,
+   "placeholders": 0,
+   "extras_only": 2,
+   "detail": [
+    {
+     "title": "多次相遇",
+     "file": "content/10-奥数-行程/多次相遇.md",
+     "real_entries": 7,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "基本公式与平均速度",
+     "file": "content/10-奥数-行程/基本公式与平均速度.md",
+     "real_entries": 6,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "流水行船",
+     "file": "content/10-奥数-行程/流水行船.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "时钟问题",
+     "file": "content/10-奥数-行程/时钟问题.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "变速问题",
+     "file": "content/10-奥数-行程/变速问题.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "多人相遇",
+     "file": "content/10-奥数-行程/多人相遇.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "比例行程",
+     "file": "content/10-奥数-行程/比例行程.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "火车追及",
+     "file": "content/10-奥数-行程/火车追及.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "环形跑道",
+     "file": "content/10-奥数-行程/环形跑道.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "火车过桥",
+     "file": "content/10-奥数-行程/火车过桥.md",
+     "real_entries": 1,
+     "extras": 2,
+     "has_placeholder": false
+    },
+    {
+     "title": "发车问题",
+     "file": "content/10-奥数-行程/发车问题.md",
+     "real_entries": 0,
+     "extras": 3,
+     "has_placeholder": false
+    },
+    {
+     "title": "扶梯问题",
+     "file": "content/10-奥数-行程/扶梯问题.md",
+     "real_entries": 0,
+     "extras": 3,
+     "has_placeholder": false
+    }
+   ]
+  },
+  "11-奥数-组合": {
+   "name": "组合",
+   "topics": 9,
+   "topics_with_section": 9,
+   "real_entries": 110,
+   "extras": 2,
+   "placeholders": 0,
+   "extras_only": 0,
+   "detail": [
+    {
+     "title": "最值问题",
+     "file": "content/11-奥数-组合/最值问题.md",
+     "real_entries": 44,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "逻辑推理",
+     "file": "content/11-奥数-组合/逻辑推理.md",
+     "real_entries": 21,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "构造与论证",
+     "file": "content/11-奥数-组合/构造与论证.md",
+     "real_entries": 18,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "数字谜",
+     "file": "content/11-奥数-组合/数字谜.md",
+     "real_entries": 7,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "游戏策略",
+     "file": "content/11-奥数-组合/游戏策略.md",
+     "real_entries": 7,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "除法数字谜",
+     "file": "content/11-奥数-组合/除法数字谜.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "统筹优化",
+     "file": "content/11-奥数-组合/统筹优化.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "数阵图",
+     "file": "content/11-奥数-组合/数阵图.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "幻方",
+     "file": "content/11-奥数-组合/幻方.md",
+     "real_entries": 1,
+     "extras": 2,
+     "has_placeholder": false
+    }
+   ]
+  },
+  "12-奥数-应用题": {
+   "name": "应用题",
+   "topics": 13,
+   "topics_with_section": 10,
+   "real_entries": 58,
+   "extras": 0,
+   "placeholders": 3,
+   "extras_only": 0,
+   "detail": [
+    {
+     "title": "工程问题",
+     "file": "content/12-奥数-应用题/工程问题.md",
+     "real_entries": 20,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "浓度问题",
+     "file": "content/12-奥数-应用题/浓度问题.md",
+     "real_entries": 14,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "经济问题",
+     "file": "content/12-奥数-应用题/经济问题.md",
+     "real_entries": 10,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "平均数应用题",
+     "file": "content/12-奥数-应用题/平均数应用题.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "牛吃草",
+     "file": "content/12-奥数-应用题/牛吃草.md",
+     "real_entries": 3,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "归一问题",
+     "file": "content/12-奥数-应用题/归一问题.md",
+     "real_entries": 2,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "和倍问题",
+     "file": "content/12-奥数-应用题/和倍问题.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "和差问题",
+     "file": "content/12-奥数-应用题/和差问题.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "方阵问题",
+     "file": "content/12-奥数-应用题/方阵问题.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "鸡兔同笼",
+     "file": "content/12-奥数-应用题/鸡兔同笼.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "植树问题",
+     "file": "content/12-奥数-应用题/植树问题.md",
+     "real_entries": 0,
+     "extras": 0,
+     "has_placeholder": true
+    },
+    {
+     "title": "盈亏问题",
+     "file": "content/12-奥数-应用题/盈亏问题.md",
+     "real_entries": 0,
+     "extras": 0,
+     "has_placeholder": true
+    },
+    {
+     "title": "页码问题",
+     "file": "content/12-奥数-应用题/页码问题.md",
+     "real_entries": 0,
+     "extras": 0,
+     "has_placeholder": true
+    }
+   ]
+  },
+  "05-应用题(奥数板块交叉)": {
+   "name": "应用题交叉",
+   "topics": 10,
+   "topics_with_section": 7,
+   "real_entries": 17,
+   "extras": 0,
+   "placeholders": 3,
+   "extras_only": 0,
+   "detail": [
+    {
+     "title": "追及问题",
+     "file": "content/05-应用题/追及问题.md",
+     "real_entries": 5,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "相遇问题",
+     "file": "content/05-应用题/相遇问题.md",
+     "real_entries": 4,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "差倍问题",
+     "file": "content/05-应用题/差倍问题.md",
+     "real_entries": 2,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "时间问题",
+     "file": "content/05-应用题/时间问题.md",
+     "real_entries": 2,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "还原问题",
+     "file": "content/05-应用题/还原问题.md",
+     "real_entries": 2,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "假设法",
+     "file": "content/05-应用题/假设法.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "图形找规律",
+     "file": "content/05-应用题/图形找规律.md",
+     "real_entries": 1,
+     "extras": 0,
+     "has_placeholder": false
+    },
+    {
+     "title": "年龄问题",
+     "file": "content/05-应用题/年龄问题.md",
+     "real_entries": 0,
+     "extras": 0,
+     "has_placeholder": true
+    },
+    {
+     "title": "应用题思想方法",
+     "file": "content/05-应用题/应用题思想方法.md",
+     "real_entries": 0,
+     "extras": 0,
+     "has_placeholder": true
+    },
+    {
+     "title": "性价比",
+     "file": "content/05-应用题/性价比.md",
+     "real_entries": 0,
+     "extras": 0,
+     "has_placeholder": true
+    }
+   ]
+  }
+ },
+ "papers": {},
+ "paper_coverage": {
+  "2024 秋·走美": {
+   "used": 11,
+   "total": 12,
+   "pct": 92
+  },
+  "2025 春·走美": {
+   "used": 15,
+   "total": 15,
+   "pct": 100
+  },
+  "2025 秋·走美": {
+   "used": 15,
+   "total": 15,
+   "pct": 100
+  },
+  "2026 春·走美": {
+   "used": 15,
+   "total": 15,
+   "pct": 100
+  },
+  "2026 秋·走美 A": {
+   "used": 12,
+   "total": 15,
+   "pct": 80
+  },
+  "第 28 届 WMO": {
+   "used": 16,
+   "total": 20,
+   "pct": 80
+  },
+  "第 30 届 WMO": {
+   "used": 16,
+   "total": 20,
+   "pct": 80
+  },
+  "第 32 届 WMO": {
+   "used": 16,
+   "total": 20,
+   "pct": 80
+  },
+  "第 34 届 WMO": {
+   "used": 17,
+   "total": 20,
+   "pct": 85
+  },
+  "2022-23 全国总测评": {
+   "used": 8,
+   "total": 24,
+   "pct": 33
+  },
+  "2024 IHC 6 培训": {
+   "used": 84,
+   "total": 100,
+   "pct": 84
+  },
+  "2024 IHC A-6": {
+   "used": 25,
+   "total": 25,
+   "pct": 100
+  },
+  "2024 IHC C-6": {
+   "used": 24,
+   "total": 25,
+   "pct": 96
+  },
+  "2024 IHC D-6": {
+   "used": 25,
+   "total": 25,
+   "pct": 100
+  },
+  "2024.1 世少赛": {
+   "used": 12,
+   "total": 18,
+   "pct": 67
+  },
+  "2025 IHC J-6": {
+   "used": 16,
+   "total": 25,
+   "pct": 64
+  },
+  "2025 思维能力测评": {
+   "used": 14,
+   "total": 18,
+   "pct": 78
+  },
+  "2026 IHC S-6": {
+   "used": 20,
+   "total": 25,
+   "pct": 80
+  },
+  "考前 60 题": {
+   "used": 29,
+   "total": 60,
+   "pct": 48
+  }
+ },
+ "unique_questions": 390,
+ "paper_references": {
+  "2024 秋·走美": 20,
+  "2025 秋·走美": 34,
+  "第 30 届 WMO": 29,
+  "第 32 届 WMO": 30,
+  "2026 IHC S-6": 37,
+  "2025 春·走美": 32,
+  "2024 IHC 6 培训": 125,
+  "2024 IHC A-6": 58,
+  "2025 IHC J-6": 32,
+  "2024 IHC C-6": 60,
+  "2024 IHC D-6": 46,
+  "第 34 届 WMO": 35,
+  "考前 60 题": 34,
+  "2026 秋·走美 A": 28,
+  "2026 春·走美": 43,
+  "2024.1 世少赛": 18,
+  "第 28 届 WMO": 28,
+  "2025 思维能力测评": 25,
+  "2022-23 全国总测评": 10
+ },
+ "difficulty": {
+  "1": 3,
+  "2": 67,
+  "3": 169,
+  "4": 248,
+  "5": 170,
+  "6": 57,
+  "7": 10
+ }
+}

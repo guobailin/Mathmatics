@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -72,7 +76,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <li><strong>特点</strong>：题量 25 题、时间紧；计算量都不大，关键是&quot;看懂模型、选对方法&quot;；后段（7、10、13、18、25）拉分明显。</li>
 </ul>
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：将 $\dfrac{1843}{4559}$ 化为最简分数，$\dfrac{1843}{4559}=$ ________。</p>
 <p><strong>答案</strong>：$\dfrac{19}{47}$</p>
 <p><strong>解析</strong>：用辗转相除求最大公因数：<br />
@@ -83,7 +87,7 @@ $1843=97\times19$，$4559=97\times47$，故 $\dfrac{1843}{4559}=\dfrac{19}{47}$�
 <p><strong>思路/方法</strong>：辗转相除（更相减损）求最大公因数再约分</p>
 <p><strong>难度</strong>：★1</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：若正整数 $k\ge 2024$，那么 $2^{2k}-1-3-5-\cdots-2019-2021$ 被 3 除所得的余数是 ________。</p>
 <p><strong>答案</strong>：1</p>
 <p><strong>解析</strong>：</p>
@@ -98,7 +102,7 @@ $1843=97\times19$，$4559=97\times47$，故 $\dfrac{1843}{4559}=\dfrac{19}{47}$�
 <p><strong>思路/方法</strong>：&quot;和的余数=余数的和&quot;；$n$ 个连续奇数之和 $=n^2$</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：黑板上写有 1 到 101 这 101 个自然数，现擦去其中一些数，黑板上至多保留 ________ 个数，才能使黑板上任意两数之和都不能被 5 整除。</p>
 <p><strong>答案</strong>：42</p>
 <p><strong>解析</strong>：按除以 5 的余数分类：</p>
@@ -113,7 +117,7 @@ $1843=97\times19$，$4559=97\times47$，故 $\dfrac{1843}{4559}=\dfrac{19}{47}$�
 <p><strong>思路/方法</strong>：按余数分类，互补的两类只能取一类</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：$\dfrac{1}{\dfrac{1}{2004}+\dfrac{1}{2005}+\dfrac{1}{2006}+\cdots+\dfrac{1}{2024}}$ 的整数部分是 ________。</p>
 <p><strong>答案</strong>：95</p>
 <p><strong>解析</strong>：分母共 $2024-2004+1=21$ 项。</p>
@@ -129,7 +133,7 @@ $$S&gt;\frac{21}{2014}&gt;\frac{21}{2016}=\frac1{96},$$<br />
 <p><strong>思路/方法</strong>：用&quot;平均&quot;把分母夹在 $\frac{21}{2024}$ 与 $\frac{21}{2004}$ 之间，再取倒数夹出整数部分</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：有甲、乙两个杯子，甲杯装有纯酒精，乙杯装有纯水，两杯液体质量都是 12 千克。现从甲杯中取出一定量的纯酒精，倒入乙杯并搅拌均匀，再从乙杯中取出一定量的混合液倒入甲杯，此时两杯液体质量仍然都是 12 千克。若此时甲杯中纯酒精和纯水的质量比为 $5:1$，那么第一次从甲杯中取出的纯酒精是 ________ 千克。</p>
 <p><strong>答案</strong>：2.4</p>
 <p><strong>解析</strong>：设第一次从甲取出 $x$ 千克（第二次也取 $x$ 千克，两杯才都仍是 12 千克）。</p>
@@ -144,7 +148,7 @@ $$\frac{12x}{12+x}=2\ \Rightarrow\ 12x=24+2x\ \Rightarrow\ x=2.4.$$</li>
 <p><strong>思路/方法</strong>：抓住&quot;第二次倒回后甲中水只有 2 千克&quot;，反推倒回的混合液中水的含量</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：在数 $\dfrac2{10},\dfrac3{10},\dfrac4{10},\dfrac5{10},\dfrac6{10},\dfrac7{10},\dfrac8{10},\dfrac9{10}$ 的前面分别添加&quot;＋&quot;或&quot;－&quot;号，使得它们的和等于 1。有 ________ 种不同的添加方法。</p>
 <p><strong>答案</strong>：10</p>
 <p><strong>解析</strong>：加&quot;＋&quot;或&quot;－&quot;等价于把 $2,3,\dots,9$ 分成&quot;加数组&quot;和&quot;减数组&quot;。<br />
@@ -157,7 +161,7 @@ ${8,9},{2,6,9},{2,7,8},{3,5,9},{3,6,8},{4,5,8},{4,6,7},{2,3,4,8},{2,3,5,7},{2,4,
 <p><strong>思路/方法</strong>：把符号问题转化为&quot;选子和&quot;问题，再分类枚举</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：如图，$F$ 和 $G$ 是 $\triangle ABC$ 边 $BC$ 上两点，满足 $BF:FG:GC=2:2:1$，连接 $AF$、$AG$，在 $AF$ 上取点 $D$，$CD$ 与 $AG$ 相交于点 $E$，$\triangle DAB$ 与 $\triangle ACE$ 的面积分别是 324 和 243。则 $\triangle ABC$ 的面积是 ________。</p>
 <p>（图：$A$ 在上，$B$、$F$、$G$、$C$ 依次在底边上，$D$ 在 $AF$ 上，$E=CD\cap AG$。）</p>
 <p><strong>答案</strong>：1620</p>
@@ -180,7 +184,7 @@ $$[ACE]=s[ACG]=s\cdot\frac{CG}{BC}\cdot S=\frac{3t}{1+2t}\cdot\frac{S}{5}=243. \
 <p><strong>思路/方法</strong>：面积比=底边比（共顶点、共边两类）+ 梅涅劳斯定理定交点位置</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：幸福小学通过微信小程序对&quot;小天才科普大使&quot;进行票选，每人限投一票。小华查看了投票结果，发现投票总人数是 400，其中小华所在班级代表的投票占 48%。第二天她再次登录该网站时，发现小华所在班级代表的投票率上升到 62%，则此时投票总人数至少为 ________ 人。</p>
 <p><strong>答案</strong>：550</p>
 <p><strong>解析</strong>：</p>
@@ -197,7 +201,7 @@ $$0.38T\ge208\ \Rightarrow\ T\ge\dfrac{208}{0.38}\approx547.4.$$<br />
 <p><strong>思路/方法</strong>：抓住&quot;已投票数只增不减&quot;列不等式，再用整数（50 的倍数）取最小</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：如果某一天是周四且日期尾数是 4，则称这一天为&quot;巧合日&quot;，如 2023 年 12 月 14 日是周四，这一天是&quot;巧合日&quot;。则 2023 年一共有 ________ 个&quot;巧合日&quot;。</p>
 <p><strong>答案</strong>：4</p>
 <p><strong>解析</strong>：日期尾数是 4 的只有每月 4 日、14 日、24 日，且 4 日→14 日→24 日相隔 10 天，星期数依次后移 3 天。<br />
@@ -214,7 +218,7 @@ $$0.38T\ge208\ \Rightarrow\ T\ge\dfrac{208}{0.38}\approx547.4.$$<br />
 <p><strong>思路/方法</strong>：同月内 4、14、24 日的星期相差 3 天；逐月确定 4 日的星期</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：如图，$\triangle ABC$ 的三条边满足 $AC:BC:AB=3:4:5$，$E$ 和 $D$ 是 $AC$ 和 $BC$ 上的点，$AE:EC=BD:DC=2:3$，$F$ 和 $G$ 是 $AB$ 上的点，$FG:AB=3:5$，连接 $DF$、$EG$ 相交于点 $O$，则阴影部分（四边形 $AEOF$ 与 $GBDO$）与 $\triangle ABC$ 的面积比是 ________。</p>
 <p><strong>答案</strong>：$2:5$</p>
 <p><strong>解析</strong>：由 $3:4:5$ 知 $\angle C=90^\circ$。相似放大不影响面积比，取 $AC=3$、$BC=4$、$AB=5$，则 $[ABC]=6$。<br />
@@ -238,7 +242,7 @@ $[EFG]=\dfrac{FG}{AB}\cdot[ABE]=\dfrac35\cdot\dfrac25\cdot6=\dfrac{36}{25}$，�
 <p><strong>思路/方法</strong>：直角坐标定交点（证明 $O$ 为两线中点）+ 面积比=底边比</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：有一自然数，它的个位数字是 7，它共有 16 个约数，这个数最小是 ________。</p>
 <p><strong>答案</strong>：2457</p>
 <p><strong>解析</strong>：</p>
@@ -260,7 +264,7 @@ $[EFG]=\dfrac{FG}{AB}\cdot[ABE]=\dfrac35\cdot\dfrac25\cdot6=\dfrac{36}{25}$，�
 <p><strong>思路/方法</strong>：按约数个数拆指数形态 + 按个位条件筛质因数</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：如下图，把一个上底 $AD=10$ 厘米、下底 $BC=5$ 厘米的直角梯形 $ABCD$ 绕 $AB$ 旋转一周，形成一个圆台，然后做成一个纸杯。现有一个底面半径为 30 厘米、高 28 厘米的圆柱形容器，倒满该圆柱形容器需要 36 纸杯水。$CD=$ ________ 厘米。</p>
 <p><strong>答案</strong>：13</p>
 <p><strong>解析</strong>：</p>
@@ -276,7 +280,7 @@ $$\frac{175\pi h}{3}=700\pi\ \Rightarrow\ h=12.$$</li>
 <p><strong>思路/方法</strong>：先由体积关系求高，再用勾股定理求斜腰</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：如图，下面左图中相邻两个格点间长度为 1，下面右图是对角线 $AB$ 长度为 20 的正方形纸板。在格点足够多的情况下，该纸板最多覆盖 ________ 个格点。</p>
 <p><strong>答案</strong>：225</p>
 <p><strong>解析</strong>：</p>
@@ -291,7 +295,7 @@ $$\frac{175\pi h}{3}=700\pi\ \Rightarrow\ h=12.$$</li>
 <p><strong>思路/方法</strong>：构造（边与格线平行）+ 比较斜放（菱形 221 个）</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：100 枚棋子整齐地排成一列，依次编号为 1、2、3、4、……99、100。每次拿走一些棋子，剩余棋子重新从 1 开始编号。第一次拿走所有偶数编号的棋子，第二次拿走所有偶数编号的棋子，第三次拿走所有奇数编号的棋子，第四次拿走所有奇数编号的棋子，第五次拿走所有偶数编号的棋子，……以此类推，最后剩下的一枚棋子最初的编号是 ________。</p>
 <p><strong>答案</strong>：77</p>
 <p><strong>解析</strong>：按&quot;偶、偶、奇、奇&quot;循环操作，逐轮列出剩下的原始编号：</p>
@@ -360,7 +364,7 @@ $$\frac{175\pi h}{3}=700\pi\ \Rightarrow\ h=12.$$</li>
 <p><strong>思路/方法</strong>：逐轮推进（每轮的重编号相当于&quot;隔一个取一个&quot;），列出剩余编号</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：如图，解放军队伍在平路 $DE$ 上前进，$DE$ 上有一段路 $AC$ 是观光桥，三角形 $ABC$ 是等腰直角三角形，直角边 $AB$ 和 $BC$ 的长均为 2 千米。当队伍排头到达 $A$ 点时，通讯员因任务需要从排尾追赶排头，恰好在 $C$ 点追上排头，并立即返回；当他回到排尾时，队伍从 $A$ 点开始前进的总路程恰好是队伍长。若通讯员和队伍的行进速度都保持不变，则队伍长是 ________ 千米。</p>
 <p><strong>答案</strong>：4</p>
 <p><strong>解析</strong>：记队伍速度 $v$、通讯员速度 $u$、队伍长 $L$。桥 $AC=\sqrt{2^2+2^2}=2\sqrt2$（千米）。</p>
@@ -380,7 +384,7 @@ $$\frac{L}{v}=\frac{2\sqrt2}{v}+\frac{L}{u+v}<br />
 <p><strong>思路/方法</strong>：追赶（同向）与返回（相向）分别用时间公式，联立解出队伍长</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 16 题</h3>
+<h3 id="q16">第 16 题</h3>
 <p><strong>题目</strong>：如下图所示，已知平行四边形周长是 2024 厘米，一个半径为 1 厘米的圆沿着平行四边形四边外侧滚动一周。那么圆滚动扫过的面积是 ________ 平方厘米。（$\pi$ 取 3）</p>
 <p><strong>答案</strong>：4060</p>
 <p><strong>解析</strong>：</p>
@@ -394,7 +398,7 @@ $$S=P\cdot 2r+\pi(2r)^2=2024\times2+3\times4=4048+12=4060.$$</li>
 <p><strong>思路/方法</strong>：把扫过区域拆成&quot;沿边的长条 + 角上的扇形（拼成整圆）&quot;</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 17 题</h3>
+<h3 id="q17">第 17 题</h3>
 <p><strong>题目</strong>：教授写出一个自然数 $M$，小华计算出 $M$ 与 $5!$ 的最小公倍数，小红计算出 $M$ 与 $10!$ 的最大公因数，结果发现小华和小红计算结果之比为 $3:1$，那么教授写出的自然数 $M$ 有 ________ 种可能。</p>
 <p><strong>答案</strong>：48</p>
 <p><strong>解析</strong>：$5!=120=2^3\cdot3\cdot5$，$10!=3628800=2^8\cdot3^4\cdot5^2\cdot7$。<br />
@@ -412,7 +416,7 @@ $e_2\in[3,8]$ 共 6 种，$e_5\in[1,2]$ 共 2 种，$e_7\in[0,1]$ 共 2 种，�
 <p><strong>思路/方法</strong>：质因数指数表示 lcm/gcd，再按指数范围分类计数</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 18 题</h3>
+<h3 id="q18">第 18 题</h3>
 <p><strong>题目</strong>：如图，15 个面积为 1 的正方形组成下图，将其分割为 $n$ 个小长方形，要求（1）$n$ 个小长方形之间无重叠；（2）$n$ 个小长方形面积互不相同。$n=$ ________。</p>
 <p>（图形：5×5 方格中，第 1 行第 3 格；第 2 行第 2、3 格；第 3 行第 1、2、3 格；第 4 行第 1—5 格；第 5 行第 1—4 格，共 15 格。）</p>
 <p><strong>答案</strong>：5</p>
@@ -428,7 +432,7 @@ $$1+2+\cdots+n\le15\ \Rightarrow\ n\le5.$$</li>
 <p><strong>思路/方法</strong>：面积互异⇒&quot;1+2+…+n≤15&quot;给出上界，再构造达到上界</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 19 题</h3>
+<h3 id="q19">第 19 题</h3>
 <p><strong>题目</strong>：魔法学院有一种运算法则：$\begin{vmatrix}a&amp;b\c&amp;d\end{vmatrix}=\left(\overline{db}+\overline{dc}\right)-\left(\overline{ab}+\overline{ac}\right)$，其中 $a,b,c,d$ 均为 1~9 的数字，例如：当数组 $(a,b,c,d)$ 为 $(2,2,3,4)$ 时，<br />
 $$\begin{vmatrix}2&amp;2\3&amp;4\end{vmatrix}=(42+43)-(22+23)=40.$$<br />
 按照这个法则，能使运算结果为 20 的数组 $(a,b,c,d)$ 有 ________ 种可能。</p>
@@ -442,7 +446,7 @@ $$\begin{vmatrix}a&amp;b\c&amp;d\end{vmatrix}=(10d+b+10d+c)-(10a+b+10a+c)=20d-20
 <p><strong>思路/方法</strong>：把&quot;两位数&quot;写成 $10\times$十位$+$个位，化简后发现结果只与 $d-a$ 有关</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 20 题</h3>
+<h3 id="q20">第 20 题</h3>
 <p><strong>题目</strong>：下列哪一项的值不能被任何小于 10 的质数整除（　　）。<br />
 A. $2^{2024}+2^{2023}$　　B. $2^{2023}+1$　　C. $2^{2024}-1$　　D. $2^{2023}-1$</p>
 <p><strong>答案</strong>：D</p>
@@ -459,7 +463,7 @@ A. $2^{2024}+2^{2023}$　　B. $2^{2023}+1$　　C. $2^{2024}-1$　　D. $2^{202
 <p><strong>思路/方法</strong>：用&quot;幂的周期性 + 同余&quot;，分别检验 2、3、5、7</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 21 题</h3>
+<h3 id="q21">第 21 题</h3>
 <p><strong>题目</strong>：方程 $x_1+x_2+4x_3=15$ 的自然数解的个数是 ________。</p>
 <p><strong>答案</strong>：40</p>
 <p><strong>解析</strong>：$x_3$ 可取 $0,1,2,3$。<br />
@@ -470,7 +474,7 @@ A. $2^{2024}+2^{2023}$　　B. $2^{2023}+1$　　C. $2^{2024}-1$　　D. $2^{202
 <p><strong>思路/方法</strong>：按 $x_3$ 分类，用&quot;$x_1+x_2=N$ 的非负解有 $N+1$ 组&quot;</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 22 题</h3>
+<h3 id="q22">第 22 题</h3>
 <p><strong>题目</strong>：圆周上有 10 个点，任两点之间连一条线段，任三条线段在圆内不交于同一点，这些线段在圆内可交出 ________ 个三角形（三角形的顶点都在圆内）。</p>
 <p><strong>答案</strong>：210</p>
 <p><strong>解析</strong>：圆内由这些线段交出的每个三角形，其三条边各是一条弦，三个顶点都是弦的交点。任取圆周上 6 个点，按顺序记为 $A_1,A_2,\dots,A_6$，则弦 $A_1A_4$、$A_2A_5$、$A_3A_6$ 两两相交，交出<strong>唯一</strong>一个三角形；反过来每个这样的三角形也对应圆周上唯一 6 个点（三条弦的 6 个端点）。<br />
@@ -480,7 +484,7 @@ A. $2^{2024}+2^{2023}$　　B. $2^{2023}+1$　　C. $2^{2024}-1$　　D. $2^{202
 <p><strong>思路/方法</strong>：6 点 ↔ 一个内接三角形（三条&quot;主对角线&quot;两两相交）一一对应</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 23 题</h3>
+<h3 id="q23">第 23 题</h3>
 <p><strong>题目</strong>：从中午 12 点开始，当时针和分针第五次形成 180 度角时，这时是 ________ 点 ________ 分。（注：按 24 小时制填写）</p>
 <p><strong>答案</strong>：16 时 54 又 $\dfrac{6}{11}$ 分（即 16 时 $54\dfrac6{11}$ 分）</p>
 <p><strong>解析</strong>：</p>
@@ -495,7 +499,7 @@ A. $2^{2024}+2^{2023}$　　B. $2^{2023}+1$　　C. $2^{2024}-1$　　D. $2^{202
 <p><strong>思路/方法</strong>：相对速度 $5.5^\circ/$分；180° 每隔 $\frac{720}{11}$ 分钟出现一次</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 24 题</h3>
+<h3 id="q24">第 24 题</h3>
 <p><strong>题目</strong>：记 $[x]$ 表示不超过 $x$ 的最大整数，则<br />
 $$\left[\frac{2023\times1}{2024}\right]+\left[\frac{2023\times2}{2024}\right]+\cdots+\left[\frac{2023\times2023}{2024}\right]=$$ ________。</p>
 <p><strong>答案</strong>：2045253</p>
@@ -508,7 +512,7 @@ $$\frac{2023k}{2024}=\frac{(2024-1)k}{2024}=k-\frac{k}{2024}.$$<br />
 <p><strong>思路/方法</strong>：先把分数写成&quot;整数 − 真分数&quot;，去取整后变成等差数列</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 25 题</h3>
+<h3 id="q25">第 25 题</h3>
 <p><strong>题目</strong>：如图，五边形 $ABCDE$ 的三条边 $AE$、$CB$、$CD$ 的长均为 10 厘米，$AB$ 与 $DE$ 的长度之和也是 10。如果 $\angle ABC=\angle CDE=90^\circ$，则五边形 $ABCDE$ 的面积是 ________ 平方厘米。</p>
 <p><strong>答案</strong>：100</p>
 <p><strong>解析</strong>：连接 $AC$、$CE$，把五边形分成 $\triangle ABC$、$\triangle CDE$、$\triangle ACE$ 三块。</p>

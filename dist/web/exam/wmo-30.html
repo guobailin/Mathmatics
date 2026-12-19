@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -162,7 +166,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 </table>
 <hr />
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：若 $\dfrac{1}{x+\frac14}=1\dfrac13$，则 $x=$ ________。</p>
 <p><strong>答案</strong>：$x=\dfrac12$（即 0.5）</p>
 <p><strong>解析</strong>：<br />
@@ -173,7 +177,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：从外到内逐层&quot;剥开&quot;——先算右边带分数化成假分数，再对 $\dfrac{1}{\square}$ 用除法还原，最后移项。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：计算 $\left(1-\dfrac23\right)\times\left(1-\dfrac24\right)\times\left(1-\dfrac25\right)\times\cdots\times\left(1-\dfrac{2}{48}\right)\times\left(1-\dfrac{2}{49}\right)\times\left(1-\dfrac{2}{50}\right)=$ ________。</p>
 <p><strong>答案</strong>：$\dfrac{1}{1225}$</p>
 <p><strong>解析</strong>：<br />
@@ -186,7 +190,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：先写通项再&quot;斜向相消&quot;（连乘约分）。这类题的关键是发现每一项都能写成 $\frac{k-2}{k}$，且分母往后错两位就能被分子吃掉。</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：在一场使用纸笔作答的标准化考试中，如果 85% 的应试者第一题回答正确，75% 的应试者第二题回答正确，65% 的应试者两题都回答正确，那么两题都回答错误的应试者有 ________。</p>
 <p><strong>答案</strong>：5%</p>
 <p><strong>解析</strong>：<br />
@@ -198,7 +202,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：画两个相交的圆（韦恩图），&quot;并集 = 两个集合之和 − 交集&quot;。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：一个袋子里有 5 颗弹珠，其中 2 颗橙色、3 颗蓝色。如果从袋中不放回地先后取出 2 颗弹珠，第一颗是橙色且第二颗是蓝色的概率是 ________。</p>
 <p><strong>答案</strong>：$\dfrac{3}{10}$</p>
 <p><strong>解析</strong>：<br />
@@ -209,7 +213,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：&quot;不放回&quot;要按顺序乘条件概率；也可用&quot;有序枚举&quot;总数与有利数之比。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：奥斑马用英文字母编制密码，即给每一个字母分配一个数值，然后将每个字母的数值相加计算出每个单词的数值。依据她的密码，$ADR$ 的数值为 7，同样地，$CBR$ 的数值为 6，$CBS$ 的数值为 10。那么依据她的密码，$ADS$ 的数值是 ________。</p>
 <p><strong>答案</strong>：11</p>
 <p><strong>解析</strong>：<br />
@@ -222,7 +226,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：设未知字母，&quot;整体相加相减&quot;消去不要的字母，不必求出每个字母。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：用大小相同的灰色积木和透明积木搭成 $3\times3\times3$ 的正方体，要使主视图、俯视图、左视图都如下图所示（一个 $3\times3$ 全灰的正方形），至少需要 ________ 块灰色积木。</p>
 <p><strong>答案</strong>：9 块</p>
 <p><strong>解析</strong>：</p>
@@ -237,7 +241,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：&quot;每块积木在每个视图各贡献 1 格&quot;的下界估计 + 构造验证。先算下界，再举例说明能达到。</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：在多思学校，教工和学生的人数之比是 $1:7$。如果每 7 个学生里面 3 个是女生，而教工的五分之一是男性，那么女性人数占总人数的 ________。（填百分数）</p>
 <p><strong>答案</strong>：47.5%</p>
 <p><strong>解析</strong>：<br />
@@ -252,7 +256,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：&quot;设份数&quot;（把比当成份数），单位&quot;1&quot;统一到总份数上。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：小泉设计了一款机器人，下图是这款机器人的某种表情图片。这个表情里面包含了很多数学图形：有四个小正方形，一个大正方形，两个小圆，一个大圆，一个三角形。若小正方形的边长为 1，大、小各圆都过其所在正方形 4 条边的中点，那么图中阴影部分的总面积是 ________。</p>
 <p><strong>答案</strong>：$\dfrac{11}{8}=1.375$</p>
 <p><strong>解析</strong>：<br />
@@ -286,7 +290,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：<strong>割补 + 整体代换</strong>。两个眼睛一内一外恰好拼成一个整圆（不必分别算弓形面积）；四个角完全对称；三角形用&quot;中心—顶点—切点&quot;的线段关系求底和高。</p>
 <p><strong>难度</strong>：★6</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：编号为 $1\sim10$ 的十个果盘里，每个盘都盛有水果，一共 100 个。其中第一盘里有 16 个，并且编号相邻的三个果盘中水果个数的和都相等，第 8 盘中水果最多可能有 ________ 个。</p>
 <p><strong>答案</strong>：11 个</p>
 <p><strong>解析</strong>：<br />
@@ -304,7 +308,7 @@ $x=\dfrac34-\dfrac14=\dfrac12$。</p>
 <p><strong>思路/方法</strong>：&quot;相减消项&quot;得周期 3；再用总和定出两格之和，最后用&quot;每盘非空&quot;这一隐含条件给出上界并构造取到。</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：在 $3\times3$ 的方格盘里可以玩很多种两人对战游戏。小泉和欧欧设计了一种新型的 $3\times3$ 填数游戏，游戏规则如下：小泉、欧欧两人轮流在方格中写 $2、4、5、6、7、8、9、10、11$ 这 9 个数中的一个，所写的数不能重复。最后小泉的得分是上、下两行六个数之和，欧欧的得分是左、右两列的六个数之和，得分多者获胜。若首先由小泉写数，他应该先在 ________，才能必定获胜。<br />
 A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br />
 （方格图中：甲在第一行中间，乙在第二行左边，丁在第二行右边，丙在第三行中间。）</p>
@@ -330,7 +334,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：&quot;作差看关键格&quot;把 6+6 个数化成 4 个数；再用&quot;先手抢最小数塞给对方 + 之后每轮拿最大数&quot;的配对/应对策略。</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：一名建筑工人用 8 小时可以砌成一面墙，另一名建筑工人需要用 9 小时才能砌相同的一面墙。若他们两人一起工作，有时会停下来聊天，这样每个小时会少砌 60 块砖。若他们一起用 6 小时砌完这面墙，则这面墙一共有 ________ 块砖。</p>
 <p><strong>答案</strong>：864 块</p>
 <p><strong>解析</strong>：<br />
@@ -344,7 +348,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：把&quot;一面墙&quot;设为未知数 $x$，&quot;工作效率 = 总量 ÷ 时间&quot;；&quot;每小时少 60 块&quot;是效率上的减法。</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：在一家高档油漆店，紫红色油漆是由 5 份红色油漆和 3 份蓝色油漆组成。淡紫色油漆是由 3 份红色油漆和 5 份蓝色油漆组成。那么要把 24 升的紫红色油漆变成淡紫色油漆，需要加入 ________ 升蓝色油漆。</p>
 <p><strong>答案</strong>：16 升</p>
 <p><strong>解析</strong>：<br />
@@ -357,7 +361,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：抓住&quot;只加蓝、红不变&quot;，用&quot;红色占 3 份&quot;反推蓝色应有的份数。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：假设 $x$ 是一个三位数 $\overline{ABC}$，$y$ 是另一个三位数 $\overline{CBA}$，数字 $A$ 和 $C$ 都不为 0。如果 $x-y=396$，那么 $x$ 可以表示成 ________ 个不同的三位数。</p>
 <p><strong>答案</strong>：50 个</p>
 <p><strong>解析</strong>：<br />
@@ -374,7 +378,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：写成位值展开式，发现中间位 $B$ 自动抵消，条件只落在 $A,C$ 上，再用&quot;逐位枚举&quot;计数。</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：龙博士在他的花园里放了七盏灯，每盏灯都带有一个开关按钮。龙博士将每个按钮连接到除了与它相邻的两盏灯之外的其他灯上（七盏灯按顺序 1~7 围成一圈）。当按下按钮时，与该按钮连接的五盏灯都会改变状态。例如，初始状态为所有灯都熄灭，若按下按钮 1，则 1、3、4、5、6 这五盏灯都会打开；然后按下按钮 2，则 2 和 7 打开，4、5、6 这三盏灯熄灭。在所有灯都熄灭的前提下，龙博士至少需要按 ________ 次按钮才能打开所有的灯。</p>
 <p><strong>答案</strong>：7 次</p>
 <p><strong>解析</strong>：<br />
@@ -388,7 +392,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：<strong>奇偶性分析</strong> + 构造：先给出 7 次的做法，再用&quot;只看奇偶&quot;证明少于 7 次不可能。注意下标成环、邻居是 $j-1,j+1$。</p>
 <p><strong>难度</strong>：★6</p>
 <hr />
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：有一个闯关游戏共有 10 个关卡，闯关者从第 1 关开始闯关，依次到第 2 关、第 3 关……闯完第 10 关就可以获胜。闯关过程中允许跳跃关卡，但每次最多跳跃 1 关（跳关到达的关卡难度会增大），相邻两关不能同时都跳过，并且第 1 关和第 10 关是必须要闯的关卡。有一批游戏爱好者参与这个闯关游戏，他们在规定的时间内完成游戏从而获胜，并且他们所闯的关卡都不完全相同，这批闯关者最多有 ________ 人。</p>
 <p><strong>答案</strong>：55 人</p>
 <p><strong>解析</strong>：<br />
@@ -406,7 +410,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：&quot;不相邻选取&quot;的标准递推（斐波那契型）。关键是翻译题意：跳过的关卡不相邻。</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 16 题</h3>
+<h3 id="q16">第 16 题</h3>
 <p><strong>题目</strong>：将 $1\sim100$ 这 100 个自然数写成一排：$1234567891011121314\cdots99100$，然后从左到右每三个数字组成一个加法算式：$(1+2+3)$，$(4+5+6)$，$(7+8+9)$，$(1+0+1)$，$(1+1+2)$，$(1+3+1)$，…，$(8+9+9)$，$(1+0+0)$。所有这种算式中，有 ________ 个算式的结果是 3 的倍数。</p>
 <p><strong>答案</strong>：27 个</p>
 <p><strong>解析</strong>：<br />
@@ -542,7 +546,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：先定&quot;组数&quot;，再用 $10\equiv1\pmod3$ 把判断化为数字和；最后<strong>分段块状枚举</strong>（每 3 个两位数 = 2 组），减少计算量。</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 17 题</h3>
+<h3 id="q17">第 17 题</h3>
 <p><strong>题目</strong>：实验室内正在研制一种能够抑制新型冠状病毒的药物，用 3 千克药粉和 9 千克纯净水制成 12 千克药液，平均分成四份，分别装在甲、乙、丙、丁四个容器中，并进行如下操作：<br />
 将甲容器中的溶液蒸发掉 1 千克水；在乙容器中加入 1 千克水；在丙容器中加入 1 千克药粉且完全溶解；从丁容器中倒出 1 千克溶液。<br />
 （1）此时四个容器中的溶液浓度从高到低排列是 ________。<br />
@@ -599,7 +603,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：抓住&quot;浓度 = 药粉 ÷ 溶液&quot;，逐容器列表；蒸发水 / 加水不改变药粉量，加药粉不改变水量，倒出溶液浓度不变。</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 18 题</h3>
+<h3 id="q18">第 18 题</h3>
 <p><strong>题目</strong>：某手机商从卖出去的一部 X 型号手机中可赚到的利润相当于进价的 10%。而手机更新迭代速度比较快，为了给新品让路，也为了防止旧款机型堆货，厂商的进货价经常会变动。现在他用比原来进价低 10% 的价钱买进这部 X 型号手机，再以现在进价的 112% 的价格卖出。<br />
 （1）如果这部手机原来的进价是 1500 元，那么现在卖出这部手机获得的利润比原来的利润 <strong><strong><strong><strong>（填&quot;多&quot;或&quot;少&quot;）</strong></strong></strong></strong> 元。<br />
 （2）如果现在卖出这部手机获得的利润比原来多 15 元，那么这部手机原来的进价是 ________ 元。</p>
@@ -620,7 +624,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：设原进价为&quot;1&quot;（或 $C$），把&quot;低 10%&quot;&quot;112%&quot;都化成乘法，再作差；第（2）问就是&quot;差 × 原价 = 15&quot;的一次方程。</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 19 题</h3>
+<h3 id="q19">第 19 题</h3>
 <p><strong>题目</strong>：将 $1\sim6$ 各一个（6 不能当 9 用）组成 3 个两位数，给甲、乙、丙各一个，每人只能看到自己的两位数，并依次发生如下对话：<br />
 甲说：我手里的两位数是个合数，但它的每一位数字都是质数。<br />
 乙说：我的两位数和甲的两位数之和可能是个平方数。<br />
@@ -659,7 +663,7 @@ A. 甲格写 11　　B. 乙格写 2　　C. 丙格写 10　　D. 丁格写 11<br
 <p><strong>思路/方法</strong>：<strong>逐句排除法</strong>。每句话都把&quot;可能的数对&quot;缩小一次；&quot;可能/确实/不知道&quot;这些词对应的是&quot;存在性/必然性/多解&quot;，要分清。</p>
 <p><strong>难度</strong>：★6</p>
 <hr />
-<h3>第 20 题</h3>
+<h3 id="q20">第 20 题</h3>
 <p><strong>题目</strong>：在星际大战中，每一艘战舰周围都有肉眼看不到的防护网。防护网是以战舰为中心的 $3\times3$ 大小的圆形（图 1：方格正中放一艘战舰，圆过 $3\times3$ 方格的四边中点，半径 1.5 格）。若双方开战发出镭射，镭射射出的路线以及击中目标有如下规则（如图 2）：<br />
 ① 没有障碍物时，镭射射出的方向是直线；<br />
 ② 当镭射射出的方向与战舰成一直线时，可命中战舰；<br />

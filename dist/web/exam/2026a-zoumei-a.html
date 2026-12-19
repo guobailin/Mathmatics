@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -73,7 +77,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 </ul>
 <hr />
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：一条长 $391$ 厘米的绳子，先标出将它分成 $17$ 等份的所有内部分点，再标出将它分成 $23$ 等份的所有内部分点。在所有标记处剪断绳子。所得小段绳子的长度一共有（　）种不同的值。</p>
 <p>A. 16 种　B. 17 种　C. 22 种　D. 23 种</p>
 <p><strong>答案</strong>：B（17 种）</p>
@@ -96,7 +100,7 @@ $17,6,11,12,5,17,1,16,7,10,13,4,17,2,15,8,9,14,3,17,3,14,9,8,15,2,17,4,13,10,7,1
 <p><strong>知识点</strong>：最大公因数与最小公倍数；因数与倍数；找规律</p>
 <p><strong>思路/方法</strong>：抓住“每两个相邻的 $17$ 的倍数之间至多有一个 $23$ 的倍数”，把被切开的段长写成 $23n\bmod17$，用互质说明余数跑遍 $1\sim16$。</p>
 <p><strong>难度</strong>：★4</p>
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：在一个正方形内部画一条水平线和一条竖直线，把正方形分成四个长方形（如图）。其中三个长方形的周长分别为 $10$ 厘米、$14$ 厘米和 $18$ 厘米，第四个长方形的周长未知。原正方形的面积可能有不止一种，所有可能面积的数值之和是（　）。</p>
 <p>A. 113　B. 125　C. 149　D. 169</p>
 <p><strong>答案</strong>：C（149）</p>
@@ -126,7 +130,7 @@ $$36+49+64=149.$$</li>
 <p><strong>知识点</strong>：长方形和正方形的周长；长方形和正方形的面积；列方程解应用题</p>
 <p><strong>思路/方法</strong>：用“相对两个长方形的周长和等于正方形周长的两倍（$4s$）”把面积问题化成三个两两和，逐一构造验证。</p>
 <p><strong>难度</strong>：★4</p>
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：某品牌手机创新式推出阔直板手机，其屏幕的长宽比是 $16:9.5$，更接近常见的视频 $16:9$ 的比例。同样是 $6.9$ 英寸（对角线长度）的屏幕，相比市面上常见的 $19.5:9$ 屏幕，物理显示面积提升了约（　）。</p>
 <p>A. 10%　B. 15%　C. 20%　D. 25%</p>
 <p><strong>答案</strong>：B（15%）</p>
@@ -147,7 +151,7 @@ $$\frac{0.4390-0.3805}{0.3805}\approx0.1537\approx15%.$$<br />
 <p><strong>知识点</strong>：比的意义；百分数；估算</p>
 <p><strong>思路/方法</strong>：固定对角线时把面积写成 $d^2\cdot\dfrac{r}{1+r^2}$，直接用两种长宽比求比值。</p>
 <p><strong>难度</strong>：★3</p>
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：宽为 $1$ 的走廊（如图），有一处直角拐弯。下列平面图形中，不能被推着（可平移、可旋转）通过拐弯的是（　）。</p>
 <p>A. 边长为 $1$ 的正方形　B. 半径为 $1$ 的半圆</p>
 <p>C. 边长为 $1$ 的正五边形　D. 边长为 $1$ 的正三角形</p>
@@ -170,7 +174,7 @@ $$\frac12\sqrt{5+2\sqrt5}\approx1.539&gt;1.$$<br />
 <p><strong>知识点</strong>：图形的运动（三）；圆的认识；认识平面图形</p>
 <p><strong>思路/方法</strong>：先看“最小宽度”这个必要条件——宽 $1$ 的走廊放不进去的图形一定不能通过；正五边形的最小宽度大于 $1$。</p>
 <p><strong>难度</strong>：★4</p>
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：在一张长 $21$ 厘米、宽 $8$ 厘米的长方形纸上，放置若干个直径为 $5$ 厘米的相同圆片。圆片必须全部位于长方形内，圆片之间可以相切，但内部不能重叠。最多可以放置（　）个圆片。</p>
 <p>A. 4 个　B. 5 个　C. 6 个　D. 7 个</p>
 <p><strong>答案</strong>：B（5 个）</p>
@@ -193,7 +197,7 @@ $$(2.5,2.5),\ (6.5,5.5),\ (10.5,2.5),\ (14.5,5.5),\ (18.5,2.5).$$<br />
 <p><strong>知识点</strong>：圆的认识；长方形和正方形的面积；最值问题</p>
 <p><strong>思路/方法</strong>：把圆片问题化为“圆心在 $16\times3$ 矩形内、两两距离 $\ge5$”的点集问题，用横坐标跨度给出上界，再构造达到。</p>
 <p><strong>难度</strong>：★4</p>
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：最简真分数 $\dfrac ab$ 满足 $a+b=1001$，其中 $a,b$ 为正整数。如果这个分数能够化成有限小数，并且去掉末尾无意义的零后，小数部分不超过六位，那么这样的分数共有______个。</p>
 <p><strong>答案</strong>：18</p>
 <p><strong>解析</strong>：</p>
@@ -278,7 +282,7 @@ $$3+3+3+3+2+2+2=18.$$</p>
 <p><strong>知识点</strong>：分数与小数的互化；分数的基本性质与约分；分解质因数</p>
 <p><strong>思路/方法</strong>：先锁定约分后的分母只能是 $2^i5^j$（$i,j\le6$），再按 $g=\gcd(1001,b)$ 的七种可能分类枚举。</p>
 <p><strong>难度</strong>：★5</p>
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：有 $10$ 张卡片，每张上面写着 $1\sim6$ 中的 $3$ 个不同数字，且任意两张卡片上的 $3$ 个数字不完全相同。已知 $1\sim6$ 中任意两个不同数字，都恰好同时出现在 $2$ 张卡片上，那么从这 $10$ 张卡片中任选 $2$ 张，上面恰好只有 $1$ 个相同数字的选法有______种。</p>
 <p><strong>答案</strong>：30</p>
 <p><strong>解析</strong>：</p>
@@ -298,7 +302,7 @@ $$\binom{10}{2}-15=45-15=30.$$</p>
 <p><strong>知识点</strong>：加乘原理；分类列举；枚举与分类</p>
 <p><strong>思路/方法</strong>：先用“每个数字出现 5 次 + 容斥”证明任意两张卡片都相交，再排除“共 2 个数”的 3 张，剩下就是“恰共 1 个数”。</p>
 <p><strong>难度</strong>：★5</p>
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：将一个长方形的一组对边分别五等分，分别取这两条对边内部的四个五等分点。将其中一条边上的每个等分点与另一条边上的四个等分点分别用线段相连，共画出 $16$ 条线段。这些线段将长方形内部一共分成了______个区域。</p>
 <p><strong>答案</strong>：48</p>
 <p><strong>解析</strong>：</p>
@@ -335,7 +339,7 @@ $$49-1=48.$$</li>
 <p><strong>知识点</strong>：几何计数；线分圆环；分类列举</p>
 <p><strong>思路/方法</strong>：先数相交线段对 $36$，再用 $i+j$ 相同的线段必共点找出一处四重、两处三重、两处二重交点，最后用欧拉公式由 $V,E$ 求区域数。</p>
 <p><strong>难度</strong>：★6</p>
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：在一个 $4\times4$ 的正方形钉子板上（如图），水平和竖直相邻两颗钉子之间的距离均为 $1$。用一根闭合的橡皮筋套在钉子上作为顶点，若要保证橡皮筋内部的区域至少有 $2$ 颗钉子不会碰到橡皮筋，那么这个橡皮筋围成面积的最小值是______。（忽略钉子的大小）</p>
 <p><strong>答案</strong>：$\dfrac52$（即 $2.5$）</p>
 <p><strong>解析</strong>：</p>
@@ -356,7 +360,7 @@ $$I=\frac52-\frac32+1=2.$$<br />
 <p><strong>知识点</strong>：格点面积；最值问题；构造与论证</p>
 <p><strong>思路/方法</strong>：用皮克定理把“内部至少 2 个整点”化成 $A=I+\frac B2-1\ge\frac52$，再构造面积恰为 $\frac52$ 的格点三角形。</p>
 <p><strong>难度</strong>：★4</p>
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：$ABCDE$ 五张卡片从左到右排列。每次只允许进行下列操作之一：把最左边四张卡片完全翻转顺序（转为逆序）；把最右边四张卡片完全翻转顺序（转为逆序）。允许进行任意多次操作，也允许不操作。能够得到的不同的排列共有______种。</p>
 <p><strong>答案</strong>：10</p>
 <p><strong>解析</strong>：</p>
@@ -376,7 +380,7 @@ $$ABCDE\xrightarrow{R}AEDCB\xrightarrow{L}CDEAB,$$<br />
 <p><strong>知识点</strong>：排列组合；操作与探究；构造与论证</p>
 <p><strong>思路/方法</strong>：把两种翻转看成位置置换，发现它们是两个反射，复合得到五循环，生成二面体群 $D_5$，共 $2\times5=10$ 个排列。</p>
 <p><strong>难度</strong>：★5</p>
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：有一个连通容器由两个足够高的圆柱容器组成，这两个圆柱容器的底面积分别为 $30$ 平方厘米和 $20$ 平方厘米，最初两容器中的水深均为 $6$ 厘米，底面处在同一水平面上，底部由一根细管连通，忽略细管内的水量。将一个底面积为 $10$ 平方厘米、高为 $12$ 厘米的实心圆柱体，竖直放入其中一个容器，使柱体底面水平贴在容器的底部；再向连通容器中加入 $200$ 立方厘米的水，加水过程中柱体始终贴着容器底部。水面稳定后，把实心圆柱体竖直向上提起 $4$ 厘米并固定，过程中不带走水。水面再次稳定后，与提起柱体前相比，水位下降了______厘米。</p>
 <p><strong>答案</strong>：$0.9$</p>
 <p><strong>解析</strong>：</p>
@@ -404,7 +408,7 @@ $$12.4-11.5=0.9\text{ 厘米}.$$</li>
 <p><strong>知识点</strong>：圆柱的体积；体积与容积单位；方程与方程组</p>
 <p><strong>思路/方法</strong>：以“容器总底面积 × 水位 − 柱体浸没体积 = 水量”为等量关系，分“柱体是否完全浸没”两种情况求水位。</p>
 <p><strong>难度</strong>：★4</p>
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：从 $1,2,3,\dots,9$ 这九个数字中，选择 $8$ 个不同的数字组成两个四位数（每个数字恰好使用一次），且这一对四位数中较大数恰好能被较小数整除。</p>
 <p>（1）这样的数对有______个；</p>
 <p>（2）所有数对中，整除之后的商最大是______。</p>
@@ -460,7 +464,7 @@ $$1237\times7=8659,$$<br />
 <p><strong>知识点</strong>：位值原理；数的整除特征；枚举与分类</p>
 <p><strong>思路/方法</strong>：先由位数范围定出 $q\le8$，再按 $q=2,\dots,8$ 分类，逐项检查数字互异与整除条件；商最大只需看有数对的最大 $q$。</p>
 <p><strong>难度</strong>：★6</p>
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：某游戏中的护盾规则是把每次攻击的伤害降低 $30%$，再将结果向下取整。例如某次 $A$ 对 $B$ 的原始攻击伤害是 $8$，$B$ 实际受到的伤害是 $5$。若某个游戏回合里，$A$ 对 $B$ 进行了 $5$ 次攻击（每次攻击的原始伤害均为正整数），最终造成了 $100$ 的伤害。那么，这个回合里 $A$ 对 $B$ 的原始攻击伤害最多是______，在此情况下，若重新分配这些原始攻击伤害，最多能对 $B$ 造成的伤害是______。</p>
 <p><strong>答案</strong>：$149$；$104$</p>
 <p><strong>解析</strong>：</p>
@@ -496,7 +500,7 @@ $$\left\lfloor\frac{7\times109}{10}\right\rfloor+4\times\left\lfloor\frac{7\time
 <p><strong>知识点</strong>：带余除法与余数性质；最值问题；分类列举</p>
 <p><strong>思路/方法</strong>：把“降 30% 后向下取整”写成 $7x=10y+r$，用余数和 $R$ 控制总伤害；先用 $R\le45$ 定出原始伤害总和上界，再在总和固定时让 $R$ 最小。</p>
 <p><strong>难度</strong>：★5</p>
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：七枚代币的面值都是互不相同的正整数，总面值为 $120$。对于从 $1$ 到 $120$ 的每一个整数金额，都能从这七枚代币中选出若干枚，恰好支付该金额，每枚代币在一次支付中最多使用一次。符合条件的代币面值组合共有______种（仅排列顺序不同视为同一种组合），在所有符合条件的面值组合中，可能出现的单张面值的最大值是______。</p>
 <p><strong>答案</strong>：$6$；$60$</p>
 <p><strong>解析</strong>：</p>
@@ -531,7 +535,7 @@ $$(1,2,4,8,16,29,60),\ (1,2,4,8,16,30,59),\ (1,2,4,8,16,31,58),\ (1,2,4,8,16,32,
 <p><strong>知识点</strong>：构造与论证；最值问题；枚举与分类</p>
 <p><strong>思路/方法</strong>：用“能连续支付 $0\sim S$ ⟺ 下一枚 $\le S+1$”把支付条件化成前缀和不等式，再由 $d_7\le60$ 反推前六枚和至少 $60$，逐层确定面值。</p>
 <p><strong>难度</strong>：★6</p>
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：平面上有 $9$ 个点，任意三点不共线。若其中五个点 $A,B,C,D,E$ 之间已经连有 $AB,BC,CD,DE,EA$ 这五条线段，要求任意三点之间都不能两两连有线段，那么最多还可以新增______条连线。</p>
 <p><strong>答案</strong>：$12$</p>
 <p><strong>解析</strong>：</p>

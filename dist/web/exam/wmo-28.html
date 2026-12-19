@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -73,7 +77,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 </ul>
 <hr />
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：计算：$\dfrac{1+2+3+4+5}{1+2+3+4}-\dfrac{1+2}{1+2+3}=$ ____。</p>
 <p><strong>答案</strong>：1</p>
 <p><strong>解析</strong>：<br />
@@ -88,7 +92,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：整体求和 → 约分成最简分数 → 再相减（&quot;先合并、再约分&quot;）</p>
 <p><strong>难度</strong>：★1</p>
 <hr />
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：$M$ 国和 $N$ 国两国的领土面积之比为 $16:7$，人口之比为 $8:3$，则 $M$ 国、$N$ 国人口密度之比为 ____。</p>
 <p><strong>答案</strong>：$7:6$</p>
 <p><strong>解析</strong>：<br />
@@ -103,7 +107,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 <p><strong>思路/方法</strong>：先写&quot;密度=人口÷面积&quot;的关系式，再化成最简整数比</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：欧欧将图中八个圆圈中的每一个都涂上红色、黄色或蓝色的一种，使得有直线相连的两个圆圈颜色不同。那么必然被涂上相同颜色的两个圆圈是 ____。<br />
 A. ⑤⑧　B. ①⑥　C. ②⑦　D. ④⑤</p>
 <p>（图中共 8 个圆圈与下列连线：①—②，②—③，③—④，②—⑤，②—⑥，②—⑧，⑤—⑥，⑥—⑧，⑥—⑦。）</p>
@@ -119,7 +123,7 @@ A. ⑤⑧　B. ①⑥　C. ②⑦　D. ④⑤</p>
 <p><strong>思路/方法</strong>：找&quot;同时与两个颜色不同的点相连&quot;的点——它只能取第三种颜色；再用反例排除其他选项</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：设 $\dfrac12\triangle 3=\dfrac12\times\dfrac13\times\dfrac14$，$\dfrac19\triangle 2=\dfrac19\times\dfrac1{10}$，则 $\dfrac12\triangle 4-\dfrac13\triangle 4=$ ____。</p>
 <p><strong>答案</strong>：$\dfrac{1}{180}$</p>
 <p><strong>解析</strong>：<br />
@@ -134,7 +138,7 @@ A. ⑤⑧　B. ①⑥　C. ②⑦　D. ④⑤</p>
 <p><strong>思路/方法</strong>：先从示例中&quot;翻译&quot;出新运算的规则（项数、起点），再代入</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：一种 30 升的油漆混合物是由 25% 的红色颜料、30% 的黄色颜料和 45% 的水组成。向原来混合物中再加入 5 升黄色颜料，那么新的混合物中黄色颜料所占的百分比是 ____。</p>
 <p><strong>答案</strong>：40%</p>
 <p><strong>解析</strong>：<br />
@@ -146,7 +150,7 @@ A. ⑤⑧　B. ①⑥　C. ②⑦　D. ④⑤</p>
 <p><strong>思路/方法</strong>：只追踪&quot;变了的量&quot;（黄色颜料和总量），其余组分不变</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：如图，大正方体被切成 64 个小正方体，正好有一个小正方体是灰色的。在第一天，那个灰色小正方体把所有相邻的小正方体变成灰色（如果两个正方体有共同的面，我们称它们相邻）。在第二天，所有灰色小正方体做相同的动作。在第二天结束时，共有 ____ 个灰色小正方体。</p>
 <p>（图中灰色小正方体在大正方体的<strong>上表面中间</strong>，不在任何一条棱上。）</p>
 <p><strong>答案</strong>：17</p>
@@ -170,7 +174,7 @@ $64=4\times4\times4$，所以大正方体每条棱上有 4 个小正方体。<br
 <p><strong>思路/方法</strong>：把&quot;传染&quot;看成按&quot;距离层数&quot;扩展，分层计数</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：全班喜欢踢足球的人数占全班人数的 $\dfrac47$，喜欢踢足球的男生占全班踢足球人数的 $\dfrac34$。若全班男生、女生人数是相等的，那么女生中不喜欢踢足球的人数占全班人数的 ____。</p>
 <p><strong>答案</strong>：$\dfrac{5}{14}$</p>
 <p><strong>解析</strong>：设全班为 14 份（取 4 和 7 的公倍数最方便）。</p>
@@ -185,7 +189,7 @@ $64=4\times4\times4$，所以大正方体每条棱上有 4 个小正方体。<br
 <p><strong>思路/方法</strong>：份数法（设总数为 14 份），把&quot;占谁&quot;的分数逐层转成份数</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：明明忘记了自己的电脑密码，但他还记得密码 $abcd$ 隐藏在 $8925=3^a\times b^2\times c^1\times17^d$ 的分解式中，那么明明的电脑密码是 ____。</p>
 <p><strong>答案</strong>：1571</p>
 <p><strong>解析</strong>：<br />
@@ -197,7 +201,7 @@ $8925=3\times2975=3\times25\times119=3\times5^2\times7\times17$。<br />
 <p><strong>思路/方法</strong>：先把数分解成质因数幂的乘积，再&quot;对号入座&quot;读出各位数字</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：一首诗可以有任意行数，任意一行都可以与其它行互相押韵或互不押韵。对于只有两行的诗，它们有两种不同的韵律结构：互相押韵或互不押韵。对于三行的诗，它们有五种韵律结构：三行都押韵；其中两行互相押韵（共三种选择）；三行都不押韵。有 31 名诗人进行作诗比赛，每名诗人写一首四行的诗，则韵律结构相同的至少有 ____ 人。<br />
 （注：四行都押韵有两种情况，一种是四行全押同一个韵；另一种是两组押韵，如第 1 行和第 2 行押一个韵，第 3 行和第 4 行也押一个韵。韵律结构是不一样的。）</p>
 <p><strong>答案</strong>：3</p>
@@ -217,7 +221,7 @@ $8925=3\times2975=3\times25\times119=3\times5^2\times7\times17$。<br />
 <p><strong>思路/方法</strong>：先把&quot;结构&quot;数清楚（分类型枚举 15 种），再用抽屉原理求&quot;至少&quot;</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：数 59 具有以下性质：当它被 2 除余 1；被 3 除余 2；被 4 除余 3；被 5 除余 4；被 6 除余 5。那么，具有这样性质的三位数共有 ____ 个。</p>
 <p><strong>答案</strong>：15</p>
 <p><strong>解析</strong>：<br />
@@ -234,7 +238,7 @@ $[2,3,4,5,6]=60$，所以这样的数是 $60k-1$。</p>
 <p><strong>思路/方法</strong>：把&quot;余数为除数减 1&quot;统一成&quot;加 1 后被整除&quot;，再用最小公倍数</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：在圆上，$BC$ 是直径，长 20 厘米，$ABDC$ 是一个正方形，那么阴影部分的面积是 ____ 平方厘米。（$\pi$ 取 3.14）</p>
 <p>（图中 $O$ 为圆心，$BC$ 为水平直径、$AD$ 为竖直直径；$P$、$Q$ 分别是 $AB$、$AC$ 的中点，连接 $PO$、$QO$，两个白色三角形为 $\triangle PBO$、$\triangle QCO$，其余位于上半圆内的部分为阴影。）</p>
 <p><strong>答案</strong>：107</p>
@@ -259,7 +263,7 @@ $57+50=107$ ✓，两种算法一致。</p>
 <p><strong>思路/方法</strong>：&quot;整体（半圆）− 空白（两个三角形）&quot;或&quot;分割成弓形 + 正方形&quot;，用两种方法互检</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：容器 $A$ 的砂糖水 200 g 中含糖浓度 30%，容器 $B$ 的砂糖水 400 g 中含糖浓度 10%。现在从 $A$ 中移 100 g 到 $B$，又从 $B$ 中移 100 g 到 $A$，则这时 $A$ 的浓度是 ____%。</p>
 <p><strong>答案</strong>：22</p>
 <p><strong>解析</strong>：<br />
@@ -274,7 +278,7 @@ $57+50=107$ ✓，两种算法一致。</p>
 <p><strong>思路/方法</strong>：分步追踪&quot;溶液质量&quot;和&quot;溶质质量&quot;，每次只算移走那一杯里的糖</p>
 <p><strong>难度</strong>：★2</p>
 <hr />
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：若进价便宜 10%，售价降低 5%，则利润率上升了 7 个百分点。那么，原来的利润率是 ____%。</p>
 <p><strong>答案</strong>：26</p>
 <p><strong>解析</strong>：<br />
@@ -289,7 +293,7 @@ $$\frac{0.95s-0.9c}{0.9c}=\frac{0.95(1+p)-0.9}{0.9}=\frac{0.05+0.95p}{0.9}.$$<br
 <p><strong>思路/方法</strong>：设字母列方程（利润率 $=\frac{\text{售价}-\text{进价}}{\text{进价}}$），&quot;上升 7 个百分点&quot;即新利润率 $=p+7%$</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：将数字 1、2、3、4、5、6、7、8、9 按任意顺序写成一排，其中相邻的 4 个数字组成一个四位数，共可以组成 6 个四位数，则这 6 个四位数的和最大为 ____。</p>
 <p><strong>答案</strong>：43180</p>
 <p><strong>解析</strong>：<br />
@@ -349,7 +353,7 @@ $$\frac{0.95s-0.9c}{0.9c}=\frac{0.95(1+p)-0.9}{0.9}=\frac{0.05+0.95p}{0.9}.$$<br
 <p><strong>思路/方法</strong>：算权重（每个位置被乘多少次、在什么数位），排序后&quot;大数配大权重&quot;</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：如图所示，是一个有水深 1 米的浅水区和水深 1.5 米的深水区的大型游泳池，两区中间衔接区是一直线斜坡。从游泳池内部量得游泳池的长是 50 米、宽是 30 米，浅水区的长度是 10 米，深水区的长度是 20 米。若将这个大型游泳池注满水，需要水 ____ 立方米。<br />
 （注：上下底面平行且相等、侧棱平行且相等的几何体统称为棱柱，它们的体积等于底面积与高的乘积。）</p>
 <p><strong>答案</strong>：1950</p>
@@ -366,7 +370,7 @@ $$\frac{0.95s-0.9c}{0.9c}=\frac{0.95(1+p)-0.9}{0.9}=\frac{0.05+0.95p}{0.9}.$$<br
 <p><strong>思路/方法</strong>：分段求体积（斜坡段按&quot;平均水深&quot;的棱柱处理）</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 16 题</h3>
+<h3 id="q16">第 16 题</h3>
 <p><strong>题目</strong>：有六个条件：&quot;偶数&quot;、&quot;240 的因数&quot;、&quot;3 的倍数&quot;、&quot;奇数&quot;、&quot;质数&quot;和&quot;正方形数&quot;，它们不重复地分布在网格周围 $a$、$b$、$c$、$d$、$e$ 和 $f$ 的位置上。将数字 1、2、3、4、5、6、7、8、9 填入到网格内的空白格中，使每个数字都满足它们所在行和列上标注的条件，一共有 ____ 种不同的填数方式。<br />
 （网格为 3 行 3 列：$a$、$b$、$c$ 标在三列的上方，$d$、$e$、$f$ 标在三行的左侧。）</p>
 <p><strong>答案</strong>：72</p>
@@ -414,7 +418,7 @@ $${\text{奇数},\ \text{偶数},\ \text{3 的倍数}}\quad\text{和}\quad{\text
 <p><strong>思路/方法</strong>：用&quot;7 和 8 只能满足两个条件&quot;锁定条件分组，再把&quot;互斥条件必须同组&quot;作为筛选，最后分行、列排列计数</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 17 题</h3>
+<h3 id="q17">第 17 题</h3>
 <p><strong>题目</strong>：山羊和绵羊性情不同。羊群中当山羊与绵羊的数量比为 $3:7$ 时，则生态平衡。<br />
 （1）若某生态平衡的草原上，绵羊比山羊多 16 只，那么山羊有多少只？<br />
 （2）假设在某草原原本平衡的羊群中，山羊和绵羊都被狼吃掉了 42 只，为了达到新的平衡，如果只补充一种羊，那么应补充的是山羊还是绵羊？需要补充多少只？</p>
@@ -432,7 +436,7 @@ $$21k-294+7x=21k-126\ \Rightarrow\ 7x=168\ \Rightarrow\ x=24.$$<br />
 <p><strong>思路/方法</strong>：（1）份数法；（2）设份数为 $3k$、$7k$ 列比例方程，&quot;只补一种&quot;两种情形都试</p>
 <p><strong>难度</strong>：★3</p>
 <hr />
-<h3>第 18 题</h3>
+<h3 id="q18">第 18 题</h3>
 <p><strong>题目</strong>：已知 $n!$ 表示从 1 连续乘到整数 $n$，例如：$2!=1\times2$，$3!=1\times2\times3$，则：<br />
 （1）求 $4!\times9!$ 与 $7!\times5!$ 的最大公因数；（结果用数值表示）<br />
 （2）将 $13!$ 展开计算之后所得的结果中，最后一个非零数字是多少？</p>
@@ -455,7 +459,7 @@ $$2^8\times3^5\times7\times11\times13$$<br />
 <p><strong>思路/方法</strong>：（1）质因数分解后&quot;取最低次幂&quot;；（2）先数因数 5 的个数确定末尾 0 的个数，再去掉 10 求末位</p>
 <p><strong>难度</strong>：★4</p>
 <hr />
-<h3>第 19 题</h3>
+<h3 id="q19">第 19 题</h3>
 <p><strong>题目</strong>：用小正方形拼成如图所示三个图案，甲、乙两人轮流从中涂黑一个 $1\times2$ 的小长方形，方格不能重复涂黑，轮到谁无法按要求涂黑时，就算谁输。<br />
 （1）如果在第二个图案中进行游戏，甲先涂黑了 5、6 两格，乙应该先涂黑标有 ____ 的长方形才能保证获胜；<br />
 （2）如果在这三个图案上进行游戏，甲为了保证获胜，应该先涂黑标有 ____ 的长方形。</p>
@@ -491,7 +495,7 @@ $$2^8\times3^5\times7\times11\times13$$<br />
 <p><strong>思路/方法</strong>：把图形化成&quot;链/树&quot;，用对称配对与胜负值（P/N 局面）分析，最后用穷举验证</p>
 <p><strong>难度</strong>：★5</p>
 <hr />
-<h3>第 20 题</h3>
+<h3 id="q20">第 20 题</h3>
 <p><strong>题目</strong>：在星际大战中，每一艘战舰周围都有肉眼看不到的防护网。防护网是以战舰为中心的 $3\times3$ 大小的圆形。当镭射射出时：<br />
 ① 没有障碍物时，镭射射出的方向是直线；<br />
 ② 当镭射射出的方向与战舰成一直线时，可命中战舰；<br />

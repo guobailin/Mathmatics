@@ -19,6 +19,9 @@ h2{margin-top:1.6em}h3{font-size:1.05em}
 details{margin-top:.6em}summary{cursor:pointer;color:#36c}
 .answer{color:#b30;font-weight:bold}
 img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
 
 body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
 font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
@@ -29,7 +32,8 @@ flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
 .exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
 .exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
 .exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
-.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
 .exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
 .exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
 .exam-body th{background:#f4efe3;font-weight:700}
@@ -74,7 +78,7 @@ border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;tex
 </ul>
 <hr />
 <h2>逐题解答</h2>
-<h3>第 1 题</h3>
+<h3 id="q1">第 1 题</h3>
 <p><strong>题目</strong>：下列 20 个数：$1!,\ 2!,\ 3!,\ \cdots,\ 20!$，去掉其中一个数后，剩下的 19 个数的乘积为完全平方数，则去掉的数是（　　）。（注：$n!=1\times2\times3\times\cdots\times n$）<br />
 A.$9!$　B.$10!$　C.$11!$　D.$12!$　E.$20!$</p>
 <p><strong>答案</strong>：B（$10!$）</p>
@@ -90,7 +94,7 @@ $$P=\prod_{k=1}^{20}k^{,21-k}.$$</li>
 <p><strong>知识点</strong>：分解质因数、完全平方数、质数与合数<br />
 <strong>思路/方法</strong>：把连乘积写成质因数幂的形式，用&quot;指数全为偶数&quot;判断完全平方<br />
 <strong>难度</strong>：★4</p>
-<h3>第 2 题</h3>
+<h3 id="q2">第 2 题</h3>
 <p><strong>题目</strong>：学校举行消防演习，教学楼有前、后两个门，如果只开前门，全部学生跑出来用 6 分钟；同时开前、后两个门，全部学生跑出来用 4 分钟。那么，只开后门，全部学生跑出来用______分钟。</p>
 <p><strong>答案</strong>：$12$</p>
 <p><strong>解析</strong>：</p>
@@ -103,7 +107,7 @@ $$P=\prod_{k=1}^{20}k^{,21-k}.$$</li>
 <p><strong>知识点</strong>：工程问题<br />
 <strong>思路/方法</strong>：设工作总量为 1，效率相加<br />
 <strong>难度</strong>：★2</p>
-<h3>第 3 题</h3>
+<h3 id="q3">第 3 题</h3>
 <p><strong>题目</strong>：鱼缸里有 100 条小鱼，其中有 10 条孔雀鱼。希希随意捞上 2 条鱼，这 2 条鱼都不是孔雀鱼的概率是（　　）。<br />
 A.$\dfrac9{11}$　B.$\dfrac9{10}$　C.$\dfrac{89}{100}$　D.$\dfrac{89}{110}$　E.$\dfrac45$</p>
 <p><strong>答案</strong>：D（$\dfrac{89}{110}$）</p>
@@ -118,7 +122,7 @@ A.$\dfrac9{11}$　B.$\dfrac9{10}$　C.$\dfrac{89}{100}$　D.$\dfrac{89}{110}$　
 <p><strong>知识点</strong>：概率初步、可能性的大小<br />
 <strong>思路/方法</strong>：组合计数（或分步乘法）<br />
 <strong>难度</strong>：★2</p>
-<h3>第 4 题</h3>
+<h3 id="q4">第 4 题</h3>
 <p><strong>题目</strong>：甲、乙、丙、丁四人分别在 8 月不同的四天入住避暑山庄，又在不同的四天分别离开。已知：<br />
 ①住宿时间最短的是乙，最长的是丁，甲和丙住宿时间相同（比如 7 日入住，8 日离开，住宿时间为 2 天）；<br />
 ②丁不是 1 日入住的；<br />
@@ -145,7 +149,7 @@ A.$\dfrac9{11}$　B.$\dfrac9{10}$　C.$\dfrac{89}{100}$　D.$\dfrac{89}{110}$　
 <p><strong>知识点</strong>：逻辑推理、分类列举<br />
 <strong>思路/方法</strong>：列条件表逐条筛选（枚举验证）<br />
 <strong>难度</strong>：★3</p>
-<h3>第 5 题</h3>
+<h3 id="q5">第 5 题</h3>
 <p><strong>题目</strong>：如图，长方形 $ABCD$ 中，$E,F,H$ 分别是 $BC,CD,AB$ 的中点，$AG:GD=2:1$，$HE,EF$ 分别与 $BG,CG$ 交于 $M,N$ 两点。若三角形 $EMN$ 的面积是 9，则长方形 $ABCD$ 的面积是______。</p>
 <p><strong>答案</strong>：$80$</p>
 <p><strong>解析</strong>（坐标法计算面积比）：</p>
@@ -164,7 +168,7 @@ $$S_{\triangle EMN}=\frac12\left|\det(M-E,\ N-E)\right|=\frac12\cdot\frac{9wh}{4
 <p><strong>知识点</strong>：面积比、组合图形的面积、燕尾模型<br />
 <strong>思路/方法</strong>：坐标法（解析几何）+ 面积叉积，或面积比转化<br />
 <strong>难度</strong>：★5</p>
-<h3>第 6 题</h3>
+<h3 id="q6">第 6 题</h3>
 <p><strong>题目</strong>：不同的汉字代表不同的非零数字，$\dfrac{\overline{汉寿侯}}{\overline{过}\times\overline{五}+\overline{关斩}+\overline{六}\times\overline{将}}=15$，三位数 $\overline{汉寿侯}$ 最大为______。</p>
 <p><strong>答案</strong>：$975$</p>
 <p><strong>解析</strong>：</p>
@@ -183,7 +187,7 @@ $$8\times2+46+3\times1=16+46+3=65.$$<br />
 <p><strong>知识点</strong>：数字谜、位值原理、枚举与分类<br />
 <strong>思路/方法</strong>：先由&quot;三位数 = 15×分母&quot;限定分母范围，再用最大分母试填<br />
 <strong>难度</strong>：★5</p>
-<h3>第 7 题</h3>
+<h3 id="q7">第 7 题</h3>
 <p><strong>题目</strong>：迎新年，商场向顾客发出 9999 张购物券，每张购物券上印有一个四位数的号码，从 0001 到 9999 号，如果号码的前两位数字之和等于后两位数字之和，则称这张购物券为幸运券。例如号码 0826，因 $0+8=2+6$，所以是幸运券。那么，共有______张幸运券。</p>
 <p><strong>答案</strong>：$669$</p>
 <p><strong>解析</strong>：</p>
@@ -200,7 +204,7 @@ $$670-1=669\ \text{张}.$$</li>
 <p><strong>知识点</strong>：加乘原理、枚举与分类<br />
 <strong>思路/方法</strong>：按&quot;数字和的取值&quot;分类，平方求和<br />
 <strong>难度</strong>：★3</p>
-<h3>第 8 题</h3>
+<h3 id="q8">第 8 题</h3>
 <p><strong>题目</strong>：一个自然数 $N$ 是 $n$ 位数，各位数字都是 7，$n$ 被 9 除余 3，那么 $N$ 被 9 除余______。</p>
 <p><strong>答案</strong>：$3$</p>
 <p><strong>解析</strong>：</p>
@@ -215,7 +219,7 @@ $$N\equiv7n\pmod 9.$$</li>
 <p><strong>知识点</strong>：数的整除特征、带余除法与余数性质<br />
 <strong>思路/方法</strong>：弃九法（数字和模 9 不变）<br />
 <strong>难度</strong>：★3</p>
-<h3>第 9 题</h3>
+<h3 id="q9">第 9 题</h3>
 <p><strong>题目</strong>：定义一种新的进制：从右向左数，第一位逢 2 进 1，第二位逢 3 进 1，第三位逢 4 进 1，……，第七位逢 8 进 1。在这种进制下，最大的七位数对应的十进制数是______。</p>
 <p><strong>答案</strong>：$40319$</p>
 <p><strong>解析</strong>：</p>
@@ -231,7 +235,7 @@ $$=35280+4320+600+96+18+4+1=40319.$$</li>
 <p><strong>知识点</strong>：进位制、位值原理<br />
 <strong>思路/方法</strong>：先求各位&quot;位值&quot;（阶乘），再按最大数字展开<br />
 <strong>难度</strong>：★4</p>
-<h3>第 10 题</h3>
+<h3 id="q10">第 10 题</h3>
 <p><strong>题目</strong>：如图，$AB$ 是一条长 180 米的跑道，$C,D$ 是三等分点（图中顺序为 $A-D-C-B$）。甲在 $AC$ 段往返跑步，每分钟跑 180 米；乙在 $BD$ 段往返跑步，每分钟跑 120 米。甲从 $A$ 出发的同时乙从 $B$ 出发，则一小时内两人相遇______次。（注：相遇指两人在相同时刻到达同一位置）</p>
 <p><strong>答案</strong>：$60$</p>
 <p><strong>解析</strong>：</p>
@@ -246,7 +250,7 @@ $$=35280+4320+600+96+18+4+1=40319.$$</li>
 <p><strong>知识点</strong>：多次相遇、基本公式与平均速度<br />
 <strong>思路/方法</strong>：折返运动画&quot;位置-时间&quot;图（三角波），求交点<br />
 <strong>难度</strong>：★5</p>
-<h3>第 11 题</h3>
+<h3 id="q11">第 11 题</h3>
 <p><strong>题目</strong>：计算：$\left(\dfrac{17}{20}-\dfrac{15}{28}+\dfrac{25}{33}-\dfrac{11}{35}-\dfrac{49}{69}\right)\times2024=$______。</p>
 <p><strong>答案</strong>：$96$</p>
 <p><strong>解析</strong>：</p>
@@ -262,7 +266,7 @@ $$\frac{12}{253}\times2024=\frac{12}{253}\times(253\times8)=12\times8=96.$$</li>
 <p><strong>知识点</strong>：分数与小数的四则运算、速算与巧算、提取公因数<br />
 <strong>思路/方法</strong>：先化简括号（或找与 2024 的因数关系），再约分<br />
 <strong>难度</strong>：★3</p>
-<h3>第 12 题</h3>
+<h3 id="q12">第 12 题</h3>
 <p><strong>题目</strong>：在下列的方框中填入非零数字，使竖式成立。要求组成两位数、三位数以及四位数的 9 个数字互不相同，有______种填法。</p>
 <pre><code>          □
         □ □
@@ -287,7 +291,7 @@ $$1000g+100(h+d)+10(i+e+b)+(j+f+c)+a=2023.$$</li>
 <p><strong>知识点</strong>：数字谜、加乘原理、枚举与分类<br />
 <strong>思路/方法</strong>：按&quot;9 个数字恰好是 1～9&quot;转化为排列枚举，用总和倒推一位数<br />
 <strong>难度</strong>：★5</p>
-<h3>第 13 题</h3>
+<h3 id="q13">第 13 题</h3>
 <p><strong>题目</strong>：在下面的每个方框内填入一个 1~8 的数字，要求填入的数字不重复。当等号右边循环小数最大时，等号左边分数的分子是______。<br />
 $$\frac{\square\square}{\square\square}=\square.\dot{\square}$$</p>
 <p><strong>答案</strong>：$64$</p>
@@ -306,7 +310,7 @@ $$\frac{64}{12}=\frac{16}{3}=5.\dot{3}.$$<br />
 <p><strong>知识点</strong>：循环小数化分数、数字谜、最值问题<br />
 <strong>思路/方法</strong>：把循环小数化为 $\dfrac{9p+r}{9}$，再枚举数字<br />
 <strong>难度</strong>：★5</p>
-<h3>第 14 题</h3>
+<h3 id="q14">第 14 题</h3>
 <p><strong>题目</strong>：如图是一张铠甲设计图，图中共 6 个正方形，则阴影部分的面积是______cm³。</p>
 <p><strong>答案</strong>：$994$【待核对】</p>
 <p><strong>解析</strong>：</p>
@@ -320,7 +324,7 @@ $$\frac{64}{12}=\frac{16}{3}=5.\dot{3}.$$<br />
 <p><strong>知识点</strong>：组合图形的面积、面积综合、面积比<br />
 <strong>思路/方法</strong>：方格分割 + 三角形面积拼补（以图注 14 cm 定比例）<br />
 <strong>难度</strong>：★5</p>
-<h3>第 15 题</h3>
+<h3 id="q15">第 15 题</h3>
 <p><strong>题目</strong>：马超和张飞比赛射箭。马超有 3 支箭射在 A 区域，2 支箭射在 B 区域，1 支箭射在 C 区域，共得 41 分；张飞有 2 支箭射在 A 区域，1 支箭射在 B 区域，3 支箭射在 C 区域，共得 30 分。若 A、B、C 三个区域的分数都是自然数且从内到外递减，则 B 区域的分数是______分。</p>
 <p><strong>答案</strong>：$6$</p>
 <p><strong>解析</strong>：</p>
@@ -343,7 +347,7 @@ $$3(2C+11-B)+2B+C=41\Rightarrow7C-B=8\Rightarrow B=7C-8.$$</li>
 <p><strong>知识点</strong>：不定方程、假设法、数论综合<br />
 <strong>思路/方法</strong>：列二元一次方程组，再用&quot;内高外低&quot;的整数范围筛选<br />
 <strong>难度</strong>：★4</p>
-<h3>第 16 题</h3>
+<h3 id="q16">第 16 题</h3>
 <p><strong>题目</strong>：定义运算 $S_n=1+2+3+\cdots+n$，希希在计算 $S_{20},S_{21},S_{22},S_{23},S_{24},S_{25},S_{26},S_{27}$ 这 8 个数的和时，漏掉了其中一个数，得到的结果是 2024，那么希希漏算的数应该是（　　）。<br />
 A.$S_{20}$　B.$S_{21}$　C.$S_{22}$　D.$S_{23}$　E.$S_{24}$　F.$S_{25}$　G.$S_{26}$　H.$S_{27}$</p>
 <p><strong>答案</strong>：E（$S_{24}$）</p>
@@ -359,7 +363,7 @@ $$S_{20}=210,\ S_{21}=231,\ S_{22}=253,\ S_{23}=276,\ S_{24}=300,\ S_{25}=325,\ 
 <p><strong>知识点</strong>：等差数列、找规律<br />
 <strong>思路/方法</strong>：先求全部之和，再作差<br />
 <strong>难度</strong>：★2</p>
-<h3>第 17 题</h3>
+<h3 id="q17">第 17 题</h3>
 <p><strong>题目</strong>：猴山有金丝猴和猕猴共 1000 只，其中金丝猴的数量是 5 的倍数，猕猴的数量是 11 的倍数。则这两种猴的数量有______种可能情况。</p>
 <p><strong>答案</strong>：$18$</p>
 <p><strong>解析</strong>：</p>
@@ -375,7 +379,7 @@ $$5a+11b=1000.$$</li>
 <p><strong>知识点</strong>：不定方程、数的整除特征、因数和倍数<br />
 <strong>思路/方法</strong>：列不定方程，用整除性确定参数范围<br />
 <strong>难度</strong>：★3</p>
-<h3>第 18 题</h3>
+<h3 id="q18">第 18 题</h3>
 <p><strong>题目</strong>：在边长为 2024 cm 的正方形铁皮的四角各剪去一个大小相同的小正方形，然后焊制成无盖的铁盒。下列选项中剪去的小正方形边长依次是 64 cm，256 cm，379 cm，500 cm，674 cm，将它们分别制成铁盒后容积最大的是（　　）。<br />
 A.64 cm　B.256 cm　C.379 cm　D.500 cm　E.674 cm</p>
 <p><strong>答案</strong>：C（379 cm）</p>
@@ -393,7 +397,7 @@ $$V(64)=230068224,\ V(256)=585252864,\ V(379)=607444524,\ V(500)=524288000,\ V(6
 <p><strong>知识点</strong>：最值问题、长方体和正方体的体积<br />
 <strong>思路/方法</strong>：建立容积函数，用&quot;和一定积最大&quot;或直接计算比较<br />
 <strong>难度</strong>：★4</p>
-<h3>第 19 题</h3>
+<h3 id="q19">第 19 题</h3>
 <p><strong>题目</strong>：熊大和熊二进行乒乓球比赛，规定先得到 11 分的一方为胜方，但如果比分出现 10∶10，则接下来先多得 2 分的一方为胜方。熊大和熊二水平相当，现在熊大和熊二的比分是 10∶8，则熊大获胜的概率是______。</p>
 <p><strong>答案</strong>：$\dfrac78$</p>
 <p><strong>解析</strong>：</p>
@@ -413,7 +417,7 @@ $$P=\frac12+\frac14+\frac18=\frac78.$$</li>
 <p><strong>知识点</strong>：概率初步、递推与归纳<br />
 <strong>思路/方法</strong>：按&quot;下一分&quot;分情况讨论（概率树）<br />
 <strong>难度</strong>：★4</p>
-<h3>第 20 题</h3>
+<h3 id="q20">第 20 题</h3>
 <p><strong>题目</strong>：红蚂蚁和黑蚂蚁同时发现一堆大米。红蚂蚁说：&quot;我单独搬需要 55 天能搬完。&quot;黑蚂蚁说：&quot;我单独搬需要 66 天能搬完。&quot;它们最后商量好一起搬。合作若干天后，黑蚂蚁发现新食物不再搬大米，红蚂蚁则因为劳累工作效率降为原来的 $\dfrac{11}{12}$。最终搬完全部大米红蚂蚁刚好搬了 33 天，那么红蚂蚁和黑蚂蚁合作搬大米用了______天。</p>
 <p><strong>答案</strong>：$27$</p>
 <p><strong>解析</strong>：</p>
@@ -430,7 +434,7 @@ $$x=27.$$</li>
 <p><strong>知识点</strong>：工程问题<br />
 <strong>思路/方法</strong>：取两效率的公倍数设总量，按&quot;合作/单独&quot;分段列方程<br />
 <strong>难度</strong>：★4</p>
-<h3>第 21 题</h3>
+<h3 id="q21">第 21 题</h3>
 <p><strong>题目</strong>：魔法学院本学期开设飞行课、魔药学、占卜术三门课，期末考试三门课满分为 300 分，且考试成绩都是整数。哈利总分的 $\dfrac47$ 和罗恩总分的 $\dfrac35$ 相等，则两人的总分最多相差______分。</p>
 <p><strong>答案</strong>：$14$</p>
 <p><strong>解析</strong>：</p>
@@ -446,7 +450,7 @@ $$H:R=\frac35:\frac47=21:20.$$<br />
 <p><strong>知识点</strong>：分数应用题、比的意义、最值问题<br />
 <strong>思路/方法</strong>：先求最简整数比，再用分数/比例约束求最大值<br />
 <strong>难度</strong>：★3</p>
-<h3>第 22 题</h3>
+<h3 id="q22">第 22 题</h3>
 <p><strong>题目</strong>：有 5 个互不相同的两位数，其中任意两个数的和也互不相同，这 5 个数中最大的数的最小可能值是______。</p>
 <p><strong>答案</strong>：$17$</p>
 <p><strong>解析</strong>：</p>
@@ -462,7 +466,7 @@ $$10,\ 11,\ 12,\ 14,\ 17.$$<br />
 <p><strong>知识点</strong>：最值问题、构造与论证、枚举与分类<br />
 <strong>思路/方法</strong>：极端原理 + 构造反例/实例<br />
 <strong>难度</strong>：★5</p>
-<h3>第 23 题</h3>
+<h3 id="q23">第 23 题</h3>
 <p><strong>题目</strong>：如图，一大一小两个正方形组成了一枚&quot;铜钱&quot;的形状。若小正方形的面积为 8，且大正方形的边长为小正方形边长的 3 倍，则阴影部分的面积为（　　）。（$\pi$ 取 3.14）<br />
 A.42.24　B.43.96　C.48.52　D.50.24　E.53.38</p>
 <p><strong>答案</strong>：C（$48.52$）</p>
@@ -478,7 +482,7 @@ $$S_{\text{圆}}=\pi r^2=3.14\times(3\sqrt2)^2=3.14\times18=56.52.$$</li>
 <p><strong>知识点</strong>：圆与扇形、组合图形的面积<br />
 <strong>思路/方法</strong>：方中圆（内切圆）面积 + 图形割补<br />
 <strong>难度</strong>：★3</p>
-<h3>第 24 题</h3>
+<h3 id="q24">第 24 题</h3>
 <p><strong>题目</strong>：若三位数 $\overline{abc},\overline{abd},\overline{acd},\overline{bcd}$（不同的字母表示不同的数字）依次能被 3，5，7，13 整除，则满足条件的四位数 $\overline{abcd}$ 有______个。</p>
 <p><strong>答案</strong>：$4$</p>
 <p><strong>解析</strong>：</p>
@@ -502,7 +506,7 @@ $$\overline{abcd}=2910,\ 8975,\ 9780,\ 9845,$$<br />
 <p><strong>知识点</strong>：数的整除特征、数字谜、枚举与分类<br />
 <strong>思路/方法</strong>：按 5 的整除特征分 $d=0/5$ 两类，再逐一枚举检验<br />
 <strong>难度</strong>：★5</p>
-<h3>第 25 题</h3>
+<h3 id="q25">第 25 题</h3>
 <p><strong>题目</strong>：给一个正八面体表面的 8 个三角形涂上颜色，其中 2 个面涂绿色，其余 6 个面涂蓝色，一共有______种不同的涂色方法。（经过旋转、翻转后相同的算作同一种涂色方法）</p>
 <p><strong>答案</strong>：$3$</p>
 <p><strong>解析</strong>：</p>
