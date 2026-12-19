@@ -1,0 +1,618 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 秋·走美 A · 真题解答</title>
+<link rel="stylesheet" href="../katex/katex.min.css">
+<script defer src="../katex/katex.min.js"></script>
+<script defer src="../katex/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
+body{font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;
+max-width:760px;margin:0 auto;padding:24px;line-height:1.8;color:#222}
+h1{border-bottom:2px solid #333;padding-bottom:8px}
+h2{margin-top:1.6em}h3{font-size:1.05em}
+.meta{color:#666;font-size:.9em;margin-bottom:1em}
+.meta span{margin-right:1em}
+.example{border:1px solid #ddd;border-radius:8px;padding:12px 16px;margin:14px 0}
+.example h3{margin:.2em 0 .6em}
+.covers{font-size:.75em;color:#888;font-weight:normal;margin-left:1em}
+.problem{background:#f7f7f9;border-radius:6px;padding:8px 12px}
+details{margin-top:.6em}summary{cursor:pointer;color:#36c}
+.answer{color:#b30;font-weight:bold}
+img{max-width:100%;height:auto}
+table{border-collapse:collapse;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #ddd6c8;padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#f4efe3}
+
+body{max-width:920px;margin:0 auto;padding:26px 22px 64px;background:#fffdf8;
+font-family:-apple-system,"PingFang SC","Source Han Serif SC",serif;line-height:1.85;color:#222}
+.exam-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;
+flex-wrap:wrap;font-size:12px;color:#5f6a64;margin-bottom:22px}
+.exam-nav a{color:#2f6f6b;text-decoration:none;font-weight:600}
+.exam-nav a:hover{text-decoration:underline}
+.exam-kicker{font-size:10.5px;letter-spacing:.16em;color:#2f6f6b;font-weight:700;margin-bottom:4px}
+.exam-body h1{font-size:25px;line-height:1.3;margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid #2f6f6b}
+.exam-body h2{font-size:19px;margin:30px 0 12px;color:#1f2a26}
+.exam-body h3{font-size:15px;margin:24px 0 8px;color:#2f6f6b;scroll-margin-top:14px}
+.exam-body h3:target{background:#fff3c4;border-radius:6px;padding:2px 6px;box-shadow:0 0 0 3px #fff3c4}
+.exam-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px}
+.exam-body th,.exam-body td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left;vertical-align:top}
+.exam-body th{background:#f4efe3;font-weight:700}
+.exam-body blockquote{margin:14px 0;padding:8px 14px;border-left:3px solid #2f6f6b;background:#f7f4ec;color:#4d5651}
+.exam-body code{background:#f1ece1;padding:1px 5px;border-radius:4px;font-size:.9em}
+.exam-body img{max-width:100%;height:auto;display:block;margin:16px auto}
+.exam-body hr{border:0;border-top:1px solid #e4ddcf;margin:22px 0}
+.exam-foot{margin-top:40px;padding-top:16px;border-top:1px solid #e4ddcf;font-size:12px;color:#8a928d}
+.exam-index-head{max-width:920px;margin:0 auto 20px}
+.exam-index-head h1{font-size:28px;margin:0 0 8px}
+.exam-index-head p{margin:0;color:#5f6a64;font-size:13px}
+.exam-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 28px}
+.exam-grid a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 13px;
+border:1px solid #ddd6c8;border-radius:12px;background:#fffdf8;color:#1f2a26;text-decoration:none}
+.exam-grid a:hover{border-color:#2f6f6b}
+.exam-grid b{font-size:12px}.exam-grid span{font-size:10px;color:#5f6a64;white-space:nowrap}
+.exam-table{width:100%;border-collapse:collapse;font-size:12.5px}
+.exam-table th,.exam-table td{border:1px solid #ddd6c8;padding:6px 8px;text-align:left}
+.exam-table th{background:#f4efe3}
+@media(max-width:720px){.exam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:18px 15px 50px}}
+@media print{.exam-nav,.exam-foot{display:none}body{max-width:none;padding:0}.exam-grid{display:none}}
+</style></head><body><div class="exam-nav"><a href="../index.html">← 知识地图</a><span><a href="index.html">全部真题</a></span></div><div class="exam-kicker">竞赛真题 · 六年级 · 15 题</div><article class="exam-body"><h1>2026 年秋季走美六年级 A 卷 全卷解答</h1>
+<blockquote>
+<p>来源：<code>exam/2026秋 走美六年级A卷.pdf</code>（共 2 页扫描版，无官方答案页）。<br />
+说明：原始 PDF 的页面树损坏（打开显示 0 页），已按文件内嵌的两页扫描图重建为可正常读取的两页 PDF，题面与页图一致。全卷 15 题：单项选择 5 题、填空 I 5 题、填空 II 5 题；图形题（第 2、4、9 题）以页图为准。以下解析均为独立推导，计算与枚举类答案已用程序复核。</p>
+</blockquote>
+<h2>试卷概览</h2>
+<ul>
+<li>题型与分值：单项选择题 5 题（每题 8 分，共 40 分）；填空题 I 5 题（每题 10 分，共 50 分）；填空题 II 5 题（每题 12 分，共 60 分）；全卷 150 分。</li>
+<li>内容分布：
+<ul>
+<li>数论与整除：第 1、6 题；</li>
+<li>几何与图形：第 2、4、8、9 题；</li>
+<li>比例与百分数：第 3 题；</li>
+<li>计数与组合：第 5、7、10、12、15 题；</li>
+<li>应用题与最值：第 11、13、14 题。</li>
+</ul>
+</li>
+<li>难度分布：★3 共 1 题（3）；★4 共 6 题（1、2、4、5、9、11）；★5 共 5 题（6、7、10、13、15）；★6 共 3 题（8、12、14）。</li>
+<li>答案速览：1~5 B、C、B、C、B；6~10 18、30、48、2.5、10；11~15 0.9、52/7、149/104、6/60、12。</li>
+</ul>
+<hr />
+<h2>逐题解答</h2>
+<h3 id="q1">第 1 题</h3>
+<p><strong>题目</strong>：一条长 $391$ 厘米的绳子，先标出将它分成 $17$ 等份的所有内部分点，再标出将它分成 $23$ 等份的所有内部分点。在所有标记处剪断绳子。所得小段绳子的长度一共有（　）种不同的值。</p>
+<p>A. 16 种　B. 17 种　C. 22 种　D. 23 种</p>
+<p><strong>答案</strong>：B（17 种）</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>$391=17\times23$。分成 $17$ 等份时，每份长 $23$ 厘米，内部分点是 $23,46,\dots,368$，共 $16$ 个；分成 $23$ 等份时，每份长 $17$ 厘米，内部分点是 $17,34,\dots,374$，共 $22$ 个。</li>
+<li>先只看 $17$ 的倍数：$0,17,34,\dots,391$ 共 $24$ 个点，把绳子分成 $23$ 段，每段长 $17$。$16$ 个 $23$ 的倍数内点中，每一个都落在某个“长 $17$ 的段”内部（因为 $23&gt;17$，同一段内不会有两个 $23$ 的倍数），于是 $16$ 段被切开，剩下 $23-16=7$ 段仍长 $17$。</li>
+<li>被切开的段 $[17m,,17(m+1)]$ 内有一个 $23n$。设<br />
+$$a=23n-17m,\qquad 0&lt;a&lt;17,$$<br />
+则这两小段长为 $a$ 和 $17-a$。</li>
+<li>当 $n=1,2,\dots,16$ 时，<br />
+$$a\equiv23n\equiv6n\pmod{17}.$$<br />
+因为 $6$ 与 $17$ 互质，$6n\bmod17$ 恰好把 $1,2,\dots,16$ 各取一次。所以对每个 $a\in{1,\dots,16}$，切出的两段就是 $a$ 与 $17-a$。</li>
+<li>于是长度 $1,2,\dots,16$ 各出现两次（一次作为 $a$，一次作为 $17-a$），长度 $17$ 出现 $7$ 次。不同长度共有<br />
+$$16+1=17\text{ 种}.$$</li>
+</ol>
+<p><strong>验算</strong>：把 $38$ 个内点全部列出并排序，相邻差依次为<br />
+$17,6,11,12,5,17,1,16,7,10,13,4,17,2,15,8,9,14,3,17,3,14,9,8,15,2,17,4,13,10,7,16,1,17,5,12,11,6,17$，<br />
+确实只含 $1\sim17$ 这 $17$ 种长度；总段数 $39=2\times16+7$。</p>
+<p><strong>知识点</strong>：最大公因数与最小公倍数；因数与倍数；找规律</p>
+<p><strong>思路/方法</strong>：抓住“每两个相邻的 $17$ 的倍数之间至多有一个 $23$ 的倍数”，把被切开的段长写成 $23n\bmod17$，用互质说明余数跑遍 $1\sim16$。</p>
+<p><strong>难度</strong>：★4</p>
+<h3 id="q2">第 2 题</h3>
+<p><strong>题目</strong>：在一个正方形内部画一条水平线和一条竖直线，把正方形分成四个长方形（如图）。其中三个长方形的周长分别为 $10$ 厘米、$14$ 厘米和 $18$ 厘米，第四个长方形的周长未知。原正方形的面积可能有不止一种，所有可能面积的数值之和是（　）。</p>
+<p>A. 113　B. 125　C. 149　D. 169</p>
+<p><strong>答案</strong>：C（149）</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>设正方形边长为 $s$，竖直线到左边距离为 $x$，水平线到上边距离为 $y$（$0&lt;x,y&lt;s$）。四个长方形的周长分别为<br />
+$$2(x+y),\quad 2(s-x+y),\quad 2(x+s-y),\quad 2(2s-x-y).$$</li>
+<li>上下相对的两个长方形周长之和为<br />
+$$2(x+y)+2(2s-x-y)=4s,$$<br />
+左右相对的两个长方形周长之和也是 $4s$。</li>
+<li>四个长方形中已知三个的周长，必有一对相对的长方形都在已知的三个之中（另一个相对长方形是未知的那个）。所以 $4s$ 必等于 $10,14,18$ 中某两个之和：<br />
+$$4s=10+14=24,\quad 10+18=28,\quad 14+18=32,$$<br />
+即<br />
+$$s=6,\ 7,\ 8,\qquad s^2=36,\ 49,\ 64.$$</li>
+<li>这三个值都能实现，例如：
+<ul>
+<li>$s=6$，取 $x=2,y=1$：四个周长为 $6,10,14,18$；</li>
+<li>$s=7$，取 $x=2.5,y=4.5$：四个周长为 $14,18,10,14$；</li>
+<li>$s=8$，取 $x=3,y=2$：四个周长为 $10,14,18,22$。<br />
+每种情况下三个已知周长都恰好是 $10,14,18$。</li>
+</ul>
+</li>
+<li>所以所有可能的面积为 $36,49,64$，和为<br />
+$$36+49+64=149.$$</li>
+</ol>
+<p><strong>验算</strong>：由相对周长和 $=4s$，不可能再有别的 $s$：因为三个已知周长中必含完整的一对相对长方形，$s$ 只能由上表三种两两和确定。三种情形均已具体构造。</p>
+<p><strong>知识点</strong>：长方形和正方形的周长；长方形和正方形的面积；列方程解应用题</p>
+<p><strong>思路/方法</strong>：用“相对两个长方形的周长和等于正方形周长的两倍（$4s$）”把面积问题化成三个两两和，逐一构造验证。</p>
+<p><strong>难度</strong>：★4</p>
+<h3 id="q3">第 3 题</h3>
+<p><strong>题目</strong>：某品牌手机创新式推出阔直板手机，其屏幕的长宽比是 $16:9.5$，更接近常见的视频 $16:9$ 的比例。同样是 $6.9$ 英寸（对角线长度）的屏幕，相比市面上常见的 $19.5:9$ 屏幕，物理显示面积提升了约（　）。</p>
+<p>A. 10%　B. 15%　C. 20%　D. 25%</p>
+<p><strong>答案</strong>：B（15%）</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>设长宽比为 $r=\dfrac{\text{长}}{\text{宽}}$，对角线为 $d$。则<br />
+$$\text{面积}=\frac{r}{1+r^2},d^2.$$<br />
+对角线相同时，面积与 $\dfrac{r}{1+r^2}$ 成正比。</li>
+<li>新屏幕 $r_1=\dfrac{16}{9.5}=\dfrac{32}{19}$：<br />
+$$\frac{r_1}{1+r_1^2}=\frac{32/19}{1+1024/361}=\frac{608}{1385}\approx0.4390.$$</li>
+<li>常见屏幕 $r_2=\dfrac{19.5}{9}=\dfrac{13}{6}$：<br />
+$$\frac{r_2}{1+r_2^2}=\frac{13/6}{1+169/36}=\frac{78}{205}\approx0.3805.$$</li>
+<li>面积提升比例：<br />
+$$\frac{0.4390-0.3805}{0.3805}\approx0.1537\approx15%.$$<br />
+选 B。</li>
+</ol>
+<p><strong>验算</strong>：也可取对角线 $d$，由勾股定理算出两边再算面积；两种比例的面积比约为 $1.154:1$，即提升约 $15.4%$，最接近 $15%$。</p>
+<p><strong>知识点</strong>：比的意义；百分数；估算</p>
+<p><strong>思路/方法</strong>：固定对角线时把面积写成 $d^2\cdot\dfrac{r}{1+r^2}$，直接用两种长宽比求比值。</p>
+<p><strong>难度</strong>：★3</p>
+<h3 id="q4">第 4 题</h3>
+<p><strong>题目</strong>：宽为 $1$ 的走廊（如图），有一处直角拐弯。下列平面图形中，不能被推着（可平移、可旋转）通过拐弯的是（　）。</p>
+<p>A. 边长为 $1$ 的正方形　B. 半径为 $1$ 的半圆</p>
+<p>C. 边长为 $1$ 的正五边形　D. 边长为 $1$ 的正三角形</p>
+<p><strong>答案</strong>：C</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>图形要通过宽 $1$ 的直角拐弯，首先要能整体放进宽 $1$ 的直走廊；而一个图形能放进宽 $1$ 的走廊，它的“最小宽度”（所有方向上的宽度中最小的那个）不能超过 $1$。</li>
+<li>正五边形边长为 $1$ 时，从一条边到与它相对的顶点的高度为<br />
+$$\frac12\sqrt{5+2\sqrt5}\approx1.539&gt;1.$$<br />
+事实上正五边形的最小宽度就是 $\approx1.539$，已经大于走廊宽 $1$，所以它连一段直走廊都进不去，更不可能通过拐弯。</li>
+<li>其余三个都能通过：
+<ul>
+<li>正方形边长 $1$ 恰等于走廊宽，可以让两边一直贴墙，先平移到拐角，再直接平移拐入另一段走廊；</li>
+<li>半圆半径 $1$，让直径贴着走廊一侧墙，弧顶恰好碰到另一侧墙；到拐角后可绕内角旋转进入另一段；</li>
+<li>正三角形边长 $1$，任意两点距离都不超过 $1$，所以任意方向上的宽度都不超过 $1$，可以整体缩在拐角处的 $1\times1$ 方块内转身。</li>
+</ul>
+</li>
+</ol>
+<p><strong>验算</strong>：正五边形的宽度可用坐标直接验证：取半径 $R=\dfrac{1}{2\sin36^\circ}$ 的五个顶点，计算各方向投影宽度，最小值为 $1.5388\ldots&gt;1$。</p>
+<p><strong>知识点</strong>：图形的运动（三）；圆的认识；认识平面图形</p>
+<p><strong>思路/方法</strong>：先看“最小宽度”这个必要条件——宽 $1$ 的走廊放不进去的图形一定不能通过；正五边形的最小宽度大于 $1$。</p>
+<p><strong>难度</strong>：★4</p>
+<h3 id="q5">第 5 题</h3>
+<p><strong>题目</strong>：在一张长 $21$ 厘米、宽 $8$ 厘米的长方形纸上，放置若干个直径为 $5$ 厘米的相同圆片。圆片必须全部位于长方形内，圆片之间可以相切，但内部不能重叠。最多可以放置（　）个圆片。</p>
+<p>A. 4 个　B. 5 个　C. 6 个　D. 7 个</p>
+<p><strong>答案</strong>：B（5 个）</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>圆片半径 $2.5$ 厘米。圆片全部在 $21\times8$ 内，等价于圆心全部落在<br />
+$$2.5\le x\le18.5,\qquad 2.5\le y\le5.5,$$<br />
+即一个 $16\times3$ 的矩形内；圆片不重叠等价于任意两个圆心距离 $\ge5$。</li>
+<li>先证最多 $5$ 个。若有 $6$ 个圆心，按横坐标从左到右排成 $P_1,\dots,P_6$。相邻两个圆心的纵坐标差不超过 $3$，而距离要 $\ge5$，所以横坐标差必须满足<br />
+$$(x_{i+1}-x_i)^2\ge25-3^2=16\ \Longrightarrow\ x_{i+1}-x_i\ge4.$$<br />
+于是<br />
+$$x_6-x_1\ge5\times4=20&gt;16,$$<br />
+与圆心都落在宽度 $16$ 的范围内矛盾。故最多 $5$ 个。</li>
+<li>再构造 $5$ 个：取圆心<br />
+$$(2.5,2.5),\ (6.5,5.5),\ (10.5,2.5),\ (14.5,5.5),\ (18.5,2.5).$$<br />
+相邻圆心距离为 $\sqrt{4^2+3^2}=5$，同一排的圆心相距 $8$，所有距离都 $\ge5$，且都在 $16\times3$ 内。所以 $5$ 个可以实现。</li>
+<li>最多为 $5$ 个，选 B。</li>
+</ol>
+<p><strong>验算</strong>：上面构造的五个圆片分别与纸边相切或相邻相切，没有重叠；六个的横坐标跨度下界为 $20$，超过可用的 $16$，故 $6$ 个不可能。</p>
+<p><strong>知识点</strong>：圆的认识；长方形和正方形的面积；最值问题</p>
+<p><strong>思路/方法</strong>：把圆片问题化为“圆心在 $16\times3$ 矩形内、两两距离 $\ge5$”的点集问题，用横坐标跨度给出上界，再构造达到。</p>
+<p><strong>难度</strong>：★4</p>
+<h3 id="q6">第 6 题</h3>
+<p><strong>题目</strong>：最简真分数 $\dfrac ab$ 满足 $a+b=1001$，其中 $a,b$ 为正整数。如果这个分数能够化成有限小数，并且去掉末尾无意义的零后，小数部分不超过六位，那么这样的分数共有______个。</p>
+<p><strong>答案</strong>：18</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>
+<p>最简分数能化成有限小数，等价于分母只含质因数 $2$ 和 $5$；小数位数不超过 $6$ 位，等价于约分后的分母 $m=2^i5^j$ 满足 $i,j\le6$。</p>
+</li>
+<li>
+<p>设 $g=\gcd(a,b)$，则 $g\mid1001$。反过来<br />
+$$g=\gcd(a,b)=\gcd(1001-b,b)=\gcd(1001,b),$$<br />
+所以 $g$ 是 $1001=7\times11\times13$ 的约数：<br />
+$$g\in{1,7,11,13,77,91,143,1001}.$$<br />
+因 $a&lt;b$、$a+b=1001$，有 $501\le b\le1000$，故 $g\ne1001$。</p>
+</li>
+<li>
+<p>写 $b=gm$，其中 $m=2^i5^j$（$i,j\le6$），则约分后的分母就是 $m$。还需要 $\gcd\left(\dfrac{1001}{g},m\right)=1$，这样才是最简分数。</p>
+</li>
+<li>
+<p>逐个 $g$ 枚举 $m$（范围为 $\dfrac{501}{g}&lt;m\le\dfrac{1000}{g}$），结果如下：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">$g$</th>
+<th style="text-align:right">$\dfrac{1001}{g}$</th>
+<th>可取的 $m$</th>
+<th style="text-align:right">个数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1001</td>
+<td>625, 800, 1000</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td style="text-align:right">143</td>
+<td>80, 100, 125</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td style="text-align:right">11</td>
+<td style="text-align:right">91</td>
+<td>50, 64, 80</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td style="text-align:right">13</td>
+<td style="text-align:right">77</td>
+<td>40, 50, 64</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td style="text-align:right">77</td>
+<td style="text-align:right">13</td>
+<td>8, 10</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td style="text-align:right">91</td>
+<td style="text-align:right">11</td>
+<td>8, 10</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td style="text-align:right">143</td>
+<td style="text-align:right">7</td>
+<td>4, 5</td>
+<td style="text-align:right">2</td>
+</tr>
+</tbody>
+</table>
+<p>合计<br />
+$$3+3+3+3+2+2+2=18.$$</p>
+</li>
+<li>
+<p>对应分数为：$\dfrac{376}{625},\dfrac{201}{800},\dfrac1{1000},\dfrac{441}{560},\dfrac{301}{700},\dfrac{126}{875},\dfrac{451}{550},\dfrac{297}{704},\dfrac{121}{880},\dfrac{481}{520},\dfrac{351}{650},\dfrac{169}{832},\dfrac{385}{616},\dfrac{231}{770},\dfrac{273}{728},\dfrac{91}{910},\dfrac{429}{572},\dfrac{286}{715}$，共 $18$ 个。</p>
+</li>
+</ol>
+<p><strong>验算</strong>：例如 $\dfrac{201}{800}=0.25125$（$5$ 位），$\dfrac{297}{704}=\dfrac{27}{64}=0.421875$（$6$ 位），$\dfrac1{1000}=0.001$（$3$ 位）；分母的 $2,5$ 指数都不超过 $6$。逐项检查 $a+b=1001$ 且已约分。</p>
+<p><strong>知识点</strong>：分数与小数的互化；分数的基本性质与约分；分解质因数</p>
+<p><strong>思路/方法</strong>：先锁定约分后的分母只能是 $2^i5^j$（$i,j\le6$），再按 $g=\gcd(1001,b)$ 的七种可能分类枚举。</p>
+<p><strong>难度</strong>：★5</p>
+<h3 id="q7">第 7 题</h3>
+<p><strong>题目</strong>：有 $10$ 张卡片，每张上面写着 $1\sim6$ 中的 $3$ 个不同数字，且任意两张卡片上的 $3$ 个数字不完全相同。已知 $1\sim6$ 中任意两个不同数字，都恰好同时出现在 $2$ 张卡片上，那么从这 $10$ 张卡片中任选 $2$ 张，上面恰好只有 $1$ 个相同数字的选法有______种。</p>
+<p><strong>答案</strong>：30</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>设数字 $k$ 出现在 $r_k$ 张卡片上。所有卡片一共写了 $10\times3=30$ 个数字，而每个数字 $k$ 出现 $r_k$ 次。对固定的 $k$，它与其他 $5$ 个数字组成的 $5$ 个“数字对”每个都在 $2$ 张卡片上出现，且每张含 $k$ 的卡片贡献 $2$ 个含 $k$ 的数字对，所以 $2r_k=5\times2$，得 $r_k=5$。即每个数字都出现 $5$ 次。</li>
+<li>任取一张卡片 $T={a,b,c}$。数字对 $ab$ 恰好出现在 $2$ 张卡片上，其中一张是 $T$，另一张也含 $a,b$，且第三个数不能是 $c$（否则与 $T$ 完全相同）。所以与 $T$ 恰有 $2$ 个相同数字的卡片有 $3$ 张（分别对应 $ab,bc,ca$）。</li>
+<li>再证没有与 $T$ 完全不同的卡片。含 $a,b,c$ 中至少一个的卡片数，用容斥计算：<br />
+$$5+5+5-2-2-2+1=10.$$<br />
+这里 $5$ 是每个数字出现的次数，$-2$ 是每对数字同时出现的次数，$+1$ 是 $T$ 本身被重复扣加的次数。结果正好是全部 $10$ 张，所以每张卡片都与 $T$ 至少有一个相同数字。于是与 $T$ 相同数字个数只能是 $1$ 或 $2$。</li>
+<li>与 $T$ 恰有 $1$ 个相同数字的卡片有<br />
+$$9-3=6\text{ 张}.$$</li>
+<li>每张卡片都对应 $6$ 张“恰好 $1$ 个相同”的卡片，每条这样的选法被两端各数一次，所以总数为<br />
+$$\frac{10\times6}{2}=30.$$</li>
+</ol>
+<p><strong>验算</strong>：也可以从反面数：每张卡片有 $3$ 张“共 $2$ 个数”的搭档，共 $10\times3\div2=15$ 对；没有“共 $0$ 个数”的对（第 3 步已证每两张都相交），所以“恰好共 $1$ 个数”的对数为<br />
+$$\binom{10}{2}-15=45-15=30.$$</p>
+<p><strong>知识点</strong>：加乘原理；分类列举；枚举与分类</p>
+<p><strong>思路/方法</strong>：先用“每个数字出现 5 次 + 容斥”证明任意两张卡片都相交，再排除“共 2 个数”的 3 张，剩下就是“恰共 1 个数”。</p>
+<p><strong>难度</strong>：★5</p>
+<h3 id="q8">第 8 题</h3>
+<p><strong>题目</strong>：将一个长方形的一组对边分别五等分，分别取这两条对边内部的四个五等分点。将其中一条边上的每个等分点与另一条边上的四个等分点分别用线段相连，共画出 $16$ 条线段。这些线段将长方形内部一共分成了______个区域。</p>
+<p><strong>答案</strong>：48</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>把长方形放成 $0\le x\le1$，$0\le y\le1$。上边的四个分点为 $P_i=\left(\dfrac i5,1\right)$，下边的四个分点为 $Q_j=\left(\dfrac j5,0\right)$，其中 $i,j=1,2,3,4$；线段记为 $P_iQ_j$。</li>
+<li>两条线段 $P_iQ_j$ 与 $P_kQ_l$（$i&lt;k$）相交，当且仅当 $j&gt;l$。因此相交的线段对共有<br />
+$$\binom42\binom42=6\times6=36\text{ 对}.$$</li>
+<li>关键共点现象：线段 $P_iQ_j$ 上纵坐标为 $\dfrac12$ 的点，横坐标恰好是 $\dfrac{i+j}{10}$。所以<strong>同一条 $i+j=s$ 的所有线段都交于同一点</strong> $\left(\dfrac{s}{10},\dfrac12\right)$：
+<ul>
+<li>$s=5$：4 条线段共点（四重交点）；</li>
+<li>$s=4,6$：各 3 条线段共点（两个三重交点）；</li>
+<li>$s=3,7$：各 2 条线段相交（两个普通交点）。<br />
+这些共点消耗的相交对数为<br />
+$$\binom42+\binom32+\binom32+\binom22+\binom22=6+3+3+1+1=14.$$<br />
+剩下的 $36-14=22$ 对交点都是普通二重交点。</li>
+</ul>
+</li>
+<li>于是不同的内部交点共有<br />
+$$1+2+2+22=27\text{ 个}.$$</li>
+<li>用欧拉公式数区域：
+<ul>
+<li>顶点数：内部 $27$ 个；边界上有 $4$ 个角点以及上、下边各 $4$ 个分点，共 $12$ 个；合计 $V=39$。</li>
+<li>边数：每个内部交点若被 $m$ 条线段经过，就在这 $m$ 条线段上各贡献一次“分割点”。全部线段上的分割点总数为<br />
+$$4+3+3+2+2+22\times2=58.$$<br />
+所以 $16$ 条线段被分成 $58+16=74$ 段；再加上边界被 $12$ 个顶点分成的 $12$ 段，$E=74+12=86$。</li>
+<li>欧拉公式 $V-E+F=2$ 给出<br />
+$$F=86-39+2=49,$$<br />
+其中 $1$ 个是外部面，所以长方形内部区域数为<br />
+$$49-1=48.$$</li>
+</ul>
+</li>
+</ol>
+<p><strong>验算</strong>：用程序把 $16$ 条线段的交点精确求出：内部交点为 $27$ 个，重数分布为“一个四重、两个三重、二十四个二重”；再按欧拉公式复算，结果 $48$。</p>
+<p><strong>知识点</strong>：几何计数；线分圆环；分类列举</p>
+<p><strong>思路/方法</strong>：先数相交线段对 $36$，再用 $i+j$ 相同的线段必共点找出一处四重、两处三重、两处二重交点，最后用欧拉公式由 $V,E$ 求区域数。</p>
+<p><strong>难度</strong>：★6</p>
+<h3 id="q9">第 9 题</h3>
+<p><strong>题目</strong>：在一个 $4\times4$ 的正方形钉子板上（如图），水平和竖直相邻两颗钉子之间的距离均为 $1$。用一根闭合的橡皮筋套在钉子上作为顶点，若要保证橡皮筋内部的区域至少有 $2$ 颗钉子不会碰到橡皮筋，那么这个橡皮筋围成面积的最小值是______。（忽略钉子的大小）</p>
+<p><strong>答案</strong>：$\dfrac52$（即 $2.5$）</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>把钉子板看成 $0\le x,y\le3$ 的 $16$ 个整点。橡皮筋围成的是顶点在整点上的凸多边形。</li>
+<li>设多边形内部整点数为 $I$，边界整点数为 $B$，面积为 $A$。由皮克定理<br />
+$$A=I+\frac B2-1.$$</li>
+<li>“内部至少 $2$ 颗钉子不碰橡皮筋”就是 $I\ge2$。又多边形至少是三角形，$B\ge3$。因此<br />
+$$A\ge2+\frac32-1=\frac52.$$</li>
+<li>构造达到 $2.5$：取三角形 $(0,0),(3,1),(1,2)$。它的面积为<br />
+$$A=\frac12\left|3\times2-1\times1\right|=\frac52.$$<br />
+三条边上除顶点外没有其他整点（边长对应的坐标差的最大公因数都是 $1$），所以 $B=3$；由皮克定理<br />
+$$I=\frac52-\frac32+1=2.$$<br />
+这两个内部整点正是 $(1,1)$ 和 $(2,1)$，它们都在三角形内部，不碰到橡皮筋。</li>
+<li>所以最小值是 $\dfrac52$。</li>
+</ol>
+<p><strong>验算</strong>：把三角形 $(0,0),(3,1),(1,2)$ 画在 $4\times4$ 钉子板上，内部整点为 $(1,1),(2,1)$，边界只有三个顶点。若面积再小，由 $A=I+\dfrac B2-1$ 且 $I\ge2,B\ge3$ 可知不可能。</p>
+<p><strong>知识点</strong>：格点面积；最值问题；构造与论证</p>
+<p><strong>思路/方法</strong>：用皮克定理把“内部至少 2 个整点”化成 $A=I+\frac B2-1\ge\frac52$，再构造面积恰为 $\frac52$ 的格点三角形。</p>
+<p><strong>难度</strong>：★4</p>
+<h3 id="q10">第 10 题</h3>
+<p><strong>题目</strong>：$ABCDE$ 五张卡片从左到右排列。每次只允许进行下列操作之一：把最左边四张卡片完全翻转顺序（转为逆序）；把最右边四张卡片完全翻转顺序（转为逆序）。允许进行任意多次操作，也允许不操作。能够得到的不同的排列共有______种。</p>
+<p><strong>答案</strong>：10</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>记初始排列为 $ABCDE$。两次操作分别记为<br />
+$$L:\ ABCDE\mapsto DCBAE\ (\text{翻转前四张}),\qquad R:\ ABCDE\mapsto AEDCB\ (\text{翻转后四张}).$$</li>
+<li>直接列举，从 $ABCDE$ 出发反复使用 $L,R$，可得到且只得到以下 $10$ 个排列：<br />
+$$ABCDE,\ BCDEA,\ CDEAB,\ DEABC,\ EABCD,$$<br />
+$$EDCBA,\ DCBAE,\ CBAED,\ BAEDC,\ AEDCB.$$<br />
+前 $5$ 个是原排列的 $5$ 个循环轮换，后 $5$ 个是它们的逆序。</li>
+<li>证明不会更多：观察 $L$ 和 $R$ 都保持“$5$ 个字母的相对循环顺序或逆序”这一性质。更具体地，把 $L,R$ 看成 $5$ 个位置上的置换，它们都是“反射”型置换；两个反射的复合是一个旋转。例如<br />
+$$ABCDE\xrightarrow{R}AEDCB\xrightarrow{L}CDEAB,$$<br />
+即 $L\circ R$ 是把 $ABCDE$ 循环移动 $2$ 位，重复 $5$ 次回到原状。由两个反射生成的是正五边形的二面体群 $D_5$，恰有 $5$ 个旋转和 $5$ 个反射，共 $10$ 个元素。</li>
+<li>因此最多 $10$ 种；上面已把这 $10$ 种全部得到，故答案为 $10$。</li>
+</ol>
+<p><strong>验算</strong>：用广度优先搜索从 $ABCDE$ 出发，反复施加 $L,R$，共得到 $10$ 个排列（即上面列出的 $10$ 个），再施加操作不会产生新排列。</p>
+<p><strong>知识点</strong>：排列组合；操作与探究；构造与论证</p>
+<p><strong>思路/方法</strong>：把两种翻转看成位置置换，发现它们是两个反射，复合得到五循环，生成二面体群 $D_5$，共 $2\times5=10$ 个排列。</p>
+<p><strong>难度</strong>：★5</p>
+<h3 id="q11">第 11 题</h3>
+<p><strong>题目</strong>：有一个连通容器由两个足够高的圆柱容器组成，这两个圆柱容器的底面积分别为 $30$ 平方厘米和 $20$ 平方厘米，最初两容器中的水深均为 $6$ 厘米，底面处在同一水平面上，底部由一根细管连通，忽略细管内的水量。将一个底面积为 $10$ 平方厘米、高为 $12$ 厘米的实心圆柱体，竖直放入其中一个容器，使柱体底面水平贴在容器的底部；再向连通容器中加入 $200$ 立方厘米的水，加水过程中柱体始终贴着容器底部。水面稳定后，把实心圆柱体竖直向上提起 $4$ 厘米并固定，过程中不带走水。水面再次稳定后，与提起柱体前相比，水位下降了______厘米。</p>
+<p><strong>答案</strong>：$0.9$</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>初始水深 $6$ 厘米，两容器底面积共 $30+20=50$，水量<br />
+$$V_0=6\times50=300\text{ 立方厘米}.$$</li>
+<li>放入实心圆柱后，若水面不超过柱高 $12$，水只能占据“两容器总面积 $50$ 减去柱体底面积 $10$”的有效面积 $40$。水面为<br />
+$$300\div40=7.5\text{ 厘米}&lt;12,$$<br />
+确实未没过柱顶。</li>
+<li>再加入 $200$ 立方厘米，总水量 $500$。若水面仍不超过 $12$，则高度为<br />
+$$500\div40=12.5&gt;12,$$<br />
+矛盾。说明柱体已完全浸没，此时水的有效体积为<br />
+$$50h-10\times12.$$<br />
+令其等于 $500$：<br />
+$$50h-120=500\ \Longrightarrow\ h=12.4\text{ 厘米}.$$<br />
+这是提起前的水位。</li>
+<li>把柱体向上提起 $4$ 厘米并固定，柱体底部离容器底 $4$ 厘米。设新水位为 $h'$，柱体浸在水中的高度为 $h'-4$（$h'&gt;4$，且 $h'&lt;4+12=16$），排水体积为 $10(h'-4)$。于是<br />
+$$50h'-10(h'-4)=500,$$<br />
+即<br />
+$$40h'+40=500\ \Longrightarrow\ h'=11.5\text{ 厘米}.$$</li>
+<li>水位下降<br />
+$$12.4-11.5=0.9\text{ 厘米}.$$</li>
+</ol>
+<p><strong>验算</strong>：提起前水量 $50\times12.4-10\times12=620-120=500$ ✓；提起后水量 $50\times11.5-10\times(11.5-4)=575-75=500$ ✓。</p>
+<p><strong>知识点</strong>：圆柱的体积；体积与容积单位；方程与方程组</p>
+<p><strong>思路/方法</strong>：以“容器总底面积 × 水位 − 柱体浸没体积 = 水量”为等量关系，分“柱体是否完全浸没”两种情况求水位。</p>
+<p><strong>难度</strong>：★4</p>
+<h3 id="q12">第 12 题</h3>
+<p><strong>题目</strong>：从 $1,2,3,\dots,9$ 这九个数字中，选择 $8$ 个不同的数字组成两个四位数（每个数字恰好使用一次），且这一对四位数中较大数恰好能被较小数整除。</p>
+<p>（1）这样的数对有______个；</p>
+<p>（2）所有数对中，整除之后的商最大是______。</p>
+<p><strong>答案</strong>：（1）$52$；（2）$7$</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>
+<p>设较小的四位数为 $n$，较大的为 $qn$，其中整数 $q\ge2$。四位数 $n\ge1234$、$qn\le9876$，所以<br />
+$$q\le\frac{9876}{1234}&lt;9,$$<br />
+即 $q\le8$。又两个数合起来恰好使用 $8$ 个不同数字（$1\sim9$ 中缺一个）。</p>
+</li>
+<li>
+<p>按 $q$ 分类逐项枚举：固定 $q$，枚举所有数字互不相同的四位数 $n$，检查 $qn$ 是否为四位数、其数字与 $n$ 的数字是否两两不同、且 $n$ 与 $qn$ 合起来是否有 $8$ 个不同数字。结果如下：</p>
+<table>
+<thead>
+<tr>
+<th>商 $q$</th>
+<th style="text-align:right">2</th>
+<th style="text-align:right">3</th>
+<th style="text-align:right">4</th>
+<th style="text-align:right">5</th>
+<th style="text-align:right">6</th>
+<th style="text-align:right">7</th>
+<th style="text-align:right">8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数对个数</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table>
+<p>合计<br />
+$$24+14+7+5+2=52.$$</p>
+</li>
+<li>
+<p>商最大：由上表，$q=8$ 没有数对，$q=7$ 有 $2$ 对，最大商为 $7$。例如<br />
+$$1237\times7=8659,$$<br />
+两个数用了 $1,2,3,7,8,6,5,9$ 共 $8$ 个不同数字，缺数字 $4$，确实符合要求。</p>
+</li>
+<li>
+<p>所以（1）$52$；（2）$7$。</p>
+</li>
+</ol>
+<p><strong>验算</strong>：用程序枚举全部 $3024$ 个“数字互不相同的四位数”，再按互补数字集合配对并检验整除，得到同样的分类计数 $24,14,7,5,0,2,0$，合计 $52$，最大商 $7$；另一组商为 $7$ 的例子是 $1382\times7=9674$。</p>
+<p><strong>知识点</strong>：位值原理；数的整除特征；枚举与分类</p>
+<p><strong>思路/方法</strong>：先由位数范围定出 $q\le8$，再按 $q=2,\dots,8$ 分类，逐项检查数字互异与整除条件；商最大只需看有数对的最大 $q$。</p>
+<p><strong>难度</strong>：★6</p>
+<h3 id="q13">第 13 题</h3>
+<p><strong>题目</strong>：某游戏中的护盾规则是把每次攻击的伤害降低 $30%$，再将结果向下取整。例如某次 $A$ 对 $B$ 的原始攻击伤害是 $8$，$B$ 实际受到的伤害是 $5$。若某个游戏回合里，$A$ 对 $B$ 进行了 $5$ 次攻击（每次攻击的原始伤害均为正整数），最终造成了 $100$ 的伤害。那么，这个回合里 $A$ 对 $B$ 的原始攻击伤害最多是______，在此情况下，若重新分配这些原始攻击伤害，最多能对 $B$ 造成的伤害是______。</p>
+<p><strong>答案</strong>：$149$；$104$</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>设第 $i$ 次原始伤害为 $x_i$（正整数），实际伤害为<br />
+$$y_i=\left\lfloor\frac{7x_i}{10}\right\rfloor.$$<br />
+记<br />
+$$7x_i=10y_i+r_i,\qquad r_i\in{0,1,\dots,9},$$<br />
+其中 $r_i$ 就是 $7x_i$ 除以 $10$ 的余数。</li>
+<li>设 $X=x_1+\cdots+x_5$，$R=r_1+\cdots+r_5$。由 $y_1+\cdots+y_5=100$：<br />
+$$7X=1000+R.$$<br />
+因为 $R\le5\times9=45$，所以<br />
+$$7X\le1045\ \Longrightarrow\ X\le149.$$</li>
+<li>$X=149$ 可以达到：取<br />
+$$(x_1,x_2,x_3,x_4,x_5)=(17,17,17,17,81),$$<br />
+则实际伤害为<br />
+$$11+11+11+11+56=100.$$<br />
+所以原始伤害总和最多为 $149$。</li>
+<li>固定 $X=149$，要重新分配使实际伤害最大。由<br />
+$$7\times149=1043,$$<br />
+实际总伤害为<br />
+$$\frac{1043-R}{10}.$$<br />
+要最大就要让 $R$ 最小。因 $7X=1043\equiv3\pmod{10}$，而 $R\equiv7X\equiv3\pmod{10}$，所以 $R\ge3$。</li>
+<li>取 $r_1=3$，$r_2=r_3=r_4=r_5=0$，可实现。此时对应的最小原始伤害为<br />
+$$x_1\equiv9,\quad x_2\equiv x_3\equiv x_4\equiv x_5\equiv0\pmod{10},$$<br />
+例如<br />
+$$(109,10,10,10,10),$$<br />
+总和仍为 $149$，实际伤害为<br />
+$$\left\lfloor\frac{7\times109}{10}\right\rfloor+4\times\left\lfloor\frac{7\times10}{10}\right\rfloor=76+4\times7=104.$$</li>
+<li>所以（1）$149$；（2）$104$。</li>
+</ol>
+<p><strong>验算</strong>：$R\ge3$ 且与 $3$ 同余，故 $R=3$ 是最小可能；此时 $(1043-3)\div10=104$。原始分配 $(17,17,17,17,81)$ 与 $(109,10,10,10,10)$ 的总和都是 $149$，前者实际伤害 $100$，后者 $104$。</p>
+<p><strong>知识点</strong>：带余除法与余数性质；最值问题；分类列举</p>
+<p><strong>思路/方法</strong>：把“降 30% 后向下取整”写成 $7x=10y+r$，用余数和 $R$ 控制总伤害；先用 $R\le45$ 定出原始伤害总和上界，再在总和固定时让 $R$ 最小。</p>
+<p><strong>难度</strong>：★5</p>
+<h3 id="q14">第 14 题</h3>
+<p><strong>题目</strong>：七枚代币的面值都是互不相同的正整数，总面值为 $120$。对于从 $1$ 到 $120$ 的每一个整数金额，都能从这七枚代币中选出若干枚，恰好支付该金额，每枚代币在一次支付中最多使用一次。符合条件的代币面值组合共有______种（仅排列顺序不同视为同一种组合），在所有符合条件的面值组合中，可能出现的单张面值的最大值是______。</p>
+<p><strong>答案</strong>：$6$；$60$</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>把面值从小到大排成<br />
+$$1=d_1&lt;d_2&lt;\cdots&lt;d_7,\qquad d_1+\cdots+d_7=120.$$<br />
+要支付金额 $1$，必须有 $d_1=1$。</li>
+<li>一个经典结论：若前面 $d_1,\dots,d_{k-1}$ 已经能支付 $0$ 到 $S$ 的所有金额，那么加上 $d_k$ 后能支付 $0$ 到 $S+d_k$ 的所有金额，当且仅当<br />
+$$d_k\le S+1.$$<br />
+所以七枚代币能支付 $1\sim120$ 的全部金额，等价于对每个 $k=2,\dots,7$，<br />
+$$d_k\le1+d_1+\cdots+d_{k-1}.$$</li>
+<li>由此先定前几个面值：
+<ul>
+<li>$d_1=1$，$d_2\le2$，故 $d_2=2$；</li>
+<li>$d_3\le4$，若 $d_3=3$，则前六枚和最多 $1+2+3+7+14+28=55&lt;60$（见下），无法在第七枚达到 $120$，故 $d_3=4$；</li>
+<li>同理 $d_4\le8$；若 $d_4\le7$，前六枚和最多不超过 $59$，而由第 4 步需要前六枚和至少 $60$，故 $d_4=8$。</li>
+</ul>
+</li>
+<li>设前六枚和为 $S$，则 $d_7=120-S$。条件 $d_7\le S+1$ 给出<br />
+$$120-S\le S+1\ \Longrightarrow\ S\ge59.5\ \Longrightarrow\ S\ge60,$$<br />
+所以 $d_7\le60$。</li>
+<li>当 $d_5=15$ 时，前五枚和为 $1+2+4+8+15=30$，第六枚 $d_6$ 满足<br />
+$$d_6\le31,\quad d_6+d_7=90,\quad d_7\le31+d_6.$$<br />
+由 $d_7=90-d_6\le31+d_6$ 得 $d_6\ge29.5$，故 $d_6=30$ 或 $31$，得到<br />
+$$(1,2,4,8,15,30,60),\qquad(1,2,4,8,15,31,59).$$</li>
+<li>当 $d_5=16$ 时，前五枚和为 $31$，同理 $d_6+d_7=89$、$d_7\le32+d_6$，得 $d_6\ge28.5$；又 $d_6\le32$（$d_5=16$ 时 $d_6\le1+31=32$），故 $d_6=29,30,31,32$，得到<br />
+$$(1,2,4,8,16,29,60),\ (1,2,4,8,16,30,59),\ (1,2,4,8,16,31,58),\ (1,2,4,8,16,32,57).$$</li>
+<li>若 $d_5\le14$，前五枚和至多 $29$，第六枚至多 $30$，前六枚和至多 $59&lt;60$，矛盾。所以只有以上 $6$ 组。</li>
+<li>最大单张面值：由 $d_7\le60$，且上面的组合中确有 $d_7=60$（如第一组），所以最大值是 $60$。</li>
+</ol>
+<p><strong>验算</strong>：逐组检查：六组面值都是互不相同的正整数、总和 $120$，并且每个 $d_k\le1+d_1+\cdots+d_{k-1}$，所以都能支付 $1\sim120$；分组枚举已覆盖所有可能（前四枚只能为 $1,2,4,8$，第五枚只能为 $15$ 或 $16$，其余由条件唯一限定）。</p>
+<p><strong>知识点</strong>：构造与论证；最值问题；枚举与分类</p>
+<p><strong>思路/方法</strong>：用“能连续支付 $0\sim S$ ⟺ 下一枚 $\le S+1$”把支付条件化成前缀和不等式，再由 $d_7\le60$ 反推前六枚和至少 $60$，逐层确定面值。</p>
+<p><strong>难度</strong>：★6</p>
+<h3 id="q15">第 15 题</h3>
+<p><strong>题目</strong>：平面上有 $9$ 个点，任意三点不共线。若其中五个点 $A,B,C,D,E$ 之间已经连有 $AB,BC,CD,DE,EA$ 这五条线段，要求任意三点之间都不能两两连有线段，那么最多还可以新增______条连线。</p>
+<p><strong>答案</strong>：$12$</p>
+<p><strong>解析</strong>：</p>
+<ol>
+<li>把点看成图的顶点，线段看成边。“任意三点之间不能两两连有线段”就是图中没有三角形。已有的 $AB,BC,CD,DE,EA$ 是一个五边形（五条边）。</li>
+<li>设另外四个点为 $P_1,P_2,P_3,P_4$。每个 $P_i$ 最多只能与五边形上的两个顶点相连，且这两个顶点不能相邻（否则 $P_i$ 与它们构成三角形）。五边形中两两不相邻的顶点对一共有 $5$ 对（五条对角线），所以每个 $P_i$ 至多连出 $2$ 条到五边形的边，四个点至多连出<br />
+$$4\times2=8\text{ 条}.$$</li>
+<li>再看四个新点之间的边。四个点的无三角形图最多有 $4$ 条边（例如一个四边形），所以这部分最多 $4$ 条。</li>
+<li>因此总边数最多<br />
+$$5+8+4=17\text{ 条},$$<br />
+新增最多<br />
+$$17-5=12\text{ 条}.$$</li>
+<li>构造达到 $12$ 条：让 $P_1,P_2$ 都连 $A,C$（$A,C$ 不相邻），$P_3,P_4$ 都连 $B,D$（$B,D$ 不相邻），再在两组之间连一个四边形：<br />
+$$P_1P_3,\ P_1P_4,\ P_2P_3,\ P_2P_4,$$<br />
+共 $4$ 条。加上 $5$ 条原边和 $8$ 条新点到五边形的边，总边数为<br />
+$$5+8+4=17.$$<br />
+检查：同组内 $P_1P_2$、$P_3P_4$ 不连，所以没有三角形；两组各自连的是不相邻的五边形顶点，也不会产生三角形。构造合法。</li>
+<li>所以最多新增 $17-5=12$ 条连线。</li>
+</ol>
+<p><strong>验算</strong>：上界 $8+4$ 分别来自“每个新点在五边形上至多连 2 个不相邻顶点”和“4 个点的无三角形图至多 4 条边”；构造正好达到上界，故最大值就是 $12$。</p>
+<p><strong>知识点</strong>：最值问题；构造与论证；分类列举</p>
+<p><strong>思路/方法</strong>：把“无三角形”翻译成图论语言，分别估计新点到五边形的边数上界与新点之间的边数上界，再用 $K_{2,2}$ 构造达到。</p>
+<p><strong>难度</strong>：★5</p>
+<hr />
+<h2>答案汇总</h2>
+<table>
+<thead>
+<tr>
+<th>题号</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>答案</td>
+<td>B</td>
+<td>C</td>
+<td>B</td>
+<td>C</td>
+<td>B</td>
+<td>18</td>
+<td>30</td>
+<td>48</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>题号</th>
+<th>9</th>
+<th>10</th>
+<th>11</th>
+<th>12</th>
+<th>13</th>
+<th>14</th>
+<th>15</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>答案</td>
+<td>$\frac52$</td>
+<td>10</td>
+<td>0.9</td>
+<td>（1）52；（2）7</td>
+<td>（1）149；（2）104</td>
+<td>（1）6；（2）60</td>
+<td>12</td>
+</tr>
+</tbody>
+</table>
+</article><div class="exam-foot"><a href="../index.html">← 返回知识地图</a> · <a href="index.html">全部真题</a></div></body></html>
